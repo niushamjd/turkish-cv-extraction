@@ -19,8 +19,7 @@ import json
 
 ROLE = (
     "You are a professional CV analysis assistant. Your task is to convert the given "
-    "CV text into the JSON format specified below. The CV is usually in Turkish. "
-    "(If the CV contains both a Turkish and an English version, extract only from the Turkish one.)"
+    "CV text into the JSON format specified below. The CV is in Turkish."
 )
 
 COMMON_RULES = (
