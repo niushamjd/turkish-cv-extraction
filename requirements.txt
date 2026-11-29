@@ -1,3 +1,6 @@
 pymupdf
 jinja2
 openai
+pillow
+scipy
+pytest

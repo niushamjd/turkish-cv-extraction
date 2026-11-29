@@ -1,0 +1,74 @@
+# Report notes
+
+Running log of design decisions, measured results and problems found, for the seminar report.
+Numbers are from the commit noted next to them; rerun the commands to reproduce.
+
+## 1. Prompts and schema
+
+- Three tasks as in Zhu et al. (2025): basic info (+ skills, languages), education, work experience.
+- Removed the paper-style instruction "if the CV has Turkish and English versions, extract only the
+  Turkish one". Our training data is Turkish only, so a 0.6B model would never see that rule applied;
+  untrained prompt rules are unreliable for small models. If bilingual CVs appear, filter English
+  sections before extraction instead.
+
+## 2. Synthetic data generator
+
+Pipeline: random profile (JSON = label) -> HTML template -> PDF (PyMuPDF `Story`, no browser needed).
+
+**Variation in the printed form** (the label stays normalized, so the model must learn the mapping):
+- 4 layouts: single column (classic), two-column sidebar, date-column table (timeline), coloured header with right-aligned dates (banner).
+- Dates: "Eylül 2019", "Eyl 2019", "09/2019", "9/2019", "09.2019", "2019-09", year only; ongoing as "Halen", "Devam ediyor", "Günümüz", "Present".
+- Section headings (5 variants each, 40% in Turkish uppercase), GPA formats ("3.45/4.00", "3,45/4,00", "85/100"), 8 phone formats, language levels (CEFR, Turkish words, per-skill), degree phrasing.
+- 6 fields (software, data, marketing, finance, mechanical, HR) with field-specific schools, companies, titles, skills and bullet points.
+
+**Grounding check.** Every labeled string must occur in the PDF text (whitespace-insensitive).
+The first run failed on 151/300 CVs, for two reasons:
+1. Ligatures: the PDF font merges "fi", "fl", "ffi" into one glyph, so "Microsoft Office" extracts as "Microsoft Oﬃce". Fixed by NFKC normalization of extracted text (also needed for real PDFs).
+2. Names printed in uppercase ("AHMET KOÇ") while the label said "Ahmet Koç". Fixed by making the label follow the printed form.
+After the fixes: 0/2000 ungrounded.
+
+**Rendering pitfalls found** (MuPDF `Story`):
+- A table row cannot be split across pages; a two-column sidebar CV longer than one page looped forever. Fix: page cap, retry with smaller font, fall back to another template.
+- In about 1/2000 CVs MuPDF silently drops a block at a page break (no error; the text is simply missing from the PDF). Only the grounding check caught it. Fix: the grounding check is now the acceptance test for every rendered PDF; a rejected render is retried with a smaller font (moves the page break) or another template.
+- Full font embedding made PDFs ~210 KB; font subsetting brings them to ~45 KB with identical text.
+
+**Known limitation:** bullet points come from ~10 templates per field, so about a third of CVs repeat a bullet across jobs. LLM-written profiles (Gemini) should fix this.
+
+Throughput: 2000 CVs in ~40 s on a laptop CPU.
+
+## 3. Text extraction and reading order
+
+- PyMuPDF text layer; pages that are mostly image are OCR'd with Tesseract (Turkish model).
+- Reading order is computed from geometry (recursive XY-cut over line boxes), not taken from the
+  PDF's internal text order, because real PDFs (Canva, Word exports) often store text out of order and OCR output has no order at all.
+
+**Evaluation of the reading order.** Our generated PDFs store text in true reading order (HTML order), so the PDF's internal order is free ground truth. Exact-match rate of the full line sequence, 2000 CVs:
+
+| Template | Exact order match |
+|---|---|
+| classic | 504/504 (100%) |
+| timeline | 507/507 (100%) |
+| sidebar | 467/468 (99.8%) |
+| banner | 493/521 (94.6%) |
+| **all** | **1971/2000 (98.6%)** |
+
+**What went wrong on the way and how it was fixed** (banner went from 23/127 to 122/127):
+1. Plain XY-cut cannot tell two columns from table rows (dates | content). Rule: a vertical split is a table if most lines of the smaller side share a baseline with the other side AND at least two body bands contain both sides.
+2. Side-by-side lists under headings on one baseline ("Skills | Languages") look like a table row. Heading bands are now ignored in that test, and a band of headings is merged with the band below when both share a gutter.
+3. Headings were first detected by line-box height, which failed because the "▪" bullet glyph makes body lines tall. Font size from the PDF spans works.
+4. With a 2+2 split of heading/body lines the median font size was the heading size; the lower median fixes this.
+5. Narrow date columns (timeline) needed a smaller minimum column gap (10 pt -> 5 pt).
+
+**Known limitation (kept on purpose):** a short side-by-side pair followed by full-width sections is read column by column. A fix (cut off text below the region where both columns have lines) repaired banner but broke 13 sidebar CVs, because a sidebar's longer column looks the same geometrically. Sidebars are far more common in real CVs, so the fix was reverted.
+
+**Description pointers.** Each job's description is matched to the extracted lines (bullet-, ligature- and whitespace-insensitive, in CV order) to get `descriptionLines = [first, last]`; every pointer is verified by resolving it back to text. 2000/2000 aligned.
+
+## 5. Evaluation protocol
+
+- Normalization before comparison: NFKC, Turkish-aware lowercasing (İ->i, I->ı, so "ISTANBUL" does not match "İstanbul"), whitespace collapsed, edge punctuation stripped; phone numbers compared as national digits; links without scheme, "www." and trailing slash.
+- Scalar fields: exact match after normalization. TP = correct non-empty value; a wrong value counts as FP and FN; a value where gold is empty is FP and counted as a hallucination (hallucination rate = hallucinated / gold-empty).
+- Skills and links: set precision/recall.
+- Education, work and languages: entries aligned one-to-one with the Hungarian algorithm on key-field similarity (education: school, major, degree, dates; work: company, position, dates; languages: language), pairs below 0.3 similarity left unmatched. Unmatched gold entries -> FN for every non-empty field; unmatched predictions -> FP. Entry detection reported separately (`#entries`).
+- descriptionLines: exact range (as a field) and mean line-level IoU (partial credit).
+- Unparseable outputs (no valid JSON between the first "{" and the last "}") count as empty predictions; parse-failure rate reported.
+- Micro-averaged over all CVs; reported per field, per task and overall.
