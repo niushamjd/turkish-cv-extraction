@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import random
 from pathlib import Path
+from typing import Callable
 
 import fitz
 from jinja2 import Environment, FileSystemLoader
@@ -159,14 +160,17 @@ class LayoutError(RuntimeError):
 ONE_PAGE = {"sidebar", "banner"}
 
 
-def render_pdf(profile: dict, path: Path, rng: random.Random, template: str | None = None) -> dict:
-    """Render to `path`. A one-page template that overflows is retried with a smaller font,
-    then replaced by "classic"; the returned dict says which template was actually used."""
+def render_pdf(profile: dict, path: Path, rng: random.Random, template: str | None = None,
+               accept: Callable[[Path], bool] | None = None) -> dict:
+    """Render to `path`. A layout that fails is retried with smaller fonts (which moves the page
+    breaks), then with the other multi-page templates; the returned dict says what was used.
+    `accept(path)` can reject a finished PDF: MuPDF's Story occasionally drops a block at a page
+    break without any error, which only a check of the text against the label reveals."""
     template = template or rng.choice(TEMPLATES)
     cv = view_model(profile, rng)
-    attempts = [(template, cv["size"])]
-    if template in ONE_PAGE:
-        attempts += [(template, cv["size"] - 1), (template, cv["size"] - 1.5), ("classic", cv["size"])]
+    size = cv["size"]
+    attempts = [(template, s) for s in (size, size - 0.5, size - 1, size - 1.5)]
+    attempts += [(t, size) for t in TEMPLATES if t not in ONE_PAGE and t != template]
     for tpl, size in attempts:
         html = _env.get_template(f"{tpl}.html").render(cv={**cv, "size": size})
         try:
@@ -174,6 +178,8 @@ def render_pdf(profile: dict, path: Path, rng: random.Random, template: str | No
         except LayoutError:
             continue
         if tpl == "sidebar" and pages > 1:
+            continue
+        if accept and not accept(path):
             continue
         return {"template": tpl, "pages": pages, "font_size": size, "html": html}
     raise LayoutError(f"{profile['id']}: no template could lay this CV out")

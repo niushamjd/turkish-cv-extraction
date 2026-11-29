@@ -56,7 +56,8 @@ def main() -> None:
             cv_id = f"cv_{args.seed:02d}_{i:05d}"
             profile = random_profile(random.Random(seed), cv_id)
             pdf = args.out / f"{cv_id}.pdf"
-            meta = render_pdf(profile, pdf, random.Random(seed + 7), args.template)
+            meta = render_pdf(profile, pdf, random.Random(seed + 7), args.template,
+                              accept=lambda path, p=profile: not check_grounded(p, path))
             missing = check_grounded(profile, pdf)
             if missing:
                 problems += 1

@@ -148,13 +148,15 @@ def _education(rng: random.Random, field: str, grad_year: int, months: bool) -> 
     return entries
 
 
-def _bullets(rng: random.Random, field: str, skills: list[str], n: int) -> list[str]:
+def _bullets(rng: random.Random, field: str, skills: list[str], n: int, used: set[str]) -> list[str]:
+    """n bullet lines, preferring templates not yet used in this CV (repeats only when the pool runs out)."""
     spec = P.FIELDS[field]
     tools = [s for s in skills if s in spec["skills"]] or spec["skills"]
-    out = []
-    for tpl in rng.sample(spec["bullets"], min(n, len(spec["bullets"]))):
-        out.append(tpl.format(tool=rng.choice(tools)) + rng.choice(["", "", "", "."]))
-    return out
+    fresh = [b for b in spec["bullets"] if b not in used]
+    pool = rng.sample(fresh, min(n, len(fresh)))
+    pool += rng.sample([b for b in spec["bullets"] if b not in pool], n - len(pool))
+    used.update(pool)
+    return [tpl.format(tool=rng.choice(tools)) + rng.choice(["", "", "", "."]) for tpl in pool]
 
 
 def _work(rng: random.Random, field: str, grad_year: int, skills: list[str], months: bool) -> list[dict]:
@@ -164,14 +166,15 @@ def _work(rng: random.Random, field: str, grad_year: int, skills: list[str], mon
     with_loc = rng.random() < 0.5
     desc_style = rng.choice(["bullets", "bullets", "bullets", "sentence", "none"])
     jobs = []
+    used: set[str] = set()
 
     def entry(company, position, start, end, ongoing):
         if desc_style == "none" or rng.random() < 0.1:
             desc = []
         elif desc_style == "sentence":
-            desc = [" ".join(b.rstrip(".") + "." for b in _bullets(rng, field, skills, rng.randint(1, 2)))]
+            desc = [" ".join(b.rstrip(".") + "." for b in _bullets(rng, field, skills, rng.randint(1, 2), used))]
         else:
-            desc = _bullets(rng, field, skills, rng.randint(2, 5))
+            desc = _bullets(rng, field, skills, rng.randint(2, 5), used)
         return {
             "company": company, "position": position,
             "startDate": _ym(*start, prec), "endDate": "present" if ongoing else _ym(*end, prec),
@@ -202,6 +205,10 @@ def _work(rng: random.Random, field: str, grad_year: int, skills: list[str], mon
 
     jobs.reverse()
     return jobs
+
+
+def _capitalize(s: str) -> str:
+    return tr_upper(s[:1]) + s[1:]
 
 
 def random_profile(rng: random.Random, cv_id: str) -> dict:
@@ -255,7 +262,7 @@ def random_profile(rng: random.Random, cv_id: str) -> dict:
     extra = {
         "field": field,
         "locationText": loc_text,
-        "summary": rng.choice(P.SUMMARIES).format(years=years, field_word=P.FIELD_WORDS[field])
+        "summary": _capitalize(rng.choice(P.SUMMARIES).format(years=years, field_word=P.FIELD_WORDS[field]))
         if work and rng.random() < 0.6 else "",
         "certificates": rng.sample(P.CERTIFICATES[field], rng.randint(1, 2)) if rng.random() < 0.35 else [],
         "hobbies": rng.sample(P.HOBBIES, rng.randint(2, 4)) if rng.random() < 0.3 else [],
