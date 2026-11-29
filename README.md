@@ -25,7 +25,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
    - [x] rule-based profiles, 4 templates, grounding check
    - [ ] LLM-written profiles for more varied text
 3. [x] Text extraction (PyMuPDF text layer + OCR for image-only PDFs) and reading-order step
-   - [ ] install Tesseract (`brew install tesseract tesseract-lang`) and test OCR on scanned CVs
+   - [x] Tesseract OCR (`brew install tesseract` + `tur.traineddata`), tested on scanned CVs (`synth/scan.py`, `experiments/ocr_quality.py`)
 4. [ ] Baselines 1 to 3 (Tesseract + rules, naive LLM, VLM)
 5. [x] Evaluation: Hungarian alignment + per-field matching, Turkish-aware lowercasing
 6. [ ] LoRA fine-tuning of Qwen3-0.6B with MLX
