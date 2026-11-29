@@ -16,7 +16,7 @@ from __future__ import annotations
 import random
 
 from synth import pools as P
-from turkish import ascii_fold, tr_lower
+from turkish import ascii_fold, tr_lower, tr_upper
 
 NOW = (2026, 11)  # (year, month) used as "today" for ongoing entries
 DEGREE_WORDS = {"HighSchool": "Lise", "Associate": "Önlisans", "Bachelor": "Lisans",
@@ -240,7 +240,7 @@ def random_profile(rng: random.Random, cv_id: str) -> dict:
 
     label = {
         "basicInfo": {
-            "name": name,
+            "name": name if rng.random() < 0.8 else tr_upper(name),  # printed as written
             "email": _email(rng, first, last),
             "phone": _phone(rng) if rng.random() < 0.95 else "",
             "currentLocation": city if has_loc else "",

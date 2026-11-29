@@ -1,0 +1,54 @@
+{% macro bullets(cv, items) %}
+{% if items %}
+{% if cv.bullet_char == "ul" %}
+<ul style="margin-top:2px;margin-bottom:4px">{% for b in items %}<li>{{ b }}</li>{% endfor %}</ul>
+{% else %}
+{% for b in items %}<p style="margin:0 0 1px 10px">{{ cv.bullet_char }} {{ b }}</p>{% endfor %}
+{% endif %}
+{% endif %}
+{% endmacro %}
+
+{% macro heading(cv, text, rule=True) %}
+<h3 style="color:{{ cv.accent }};font-size:{{ cv.size + 3 }}pt;margin:10px 0 3px 0">{{ text }}</h3>
+{% if rule %}<hr style="color:{{ cv.accent }};margin:0 0 4px 0"/>{% endif %}
+{% endmacro %}
+
+{% macro contact_lines(cv) %}
+{% if cv.contact_labels %}
+{% if cv.email %}<p style="margin:0">E-posta: {{ cv.email }}</p>{% endif %}
+{% if cv.phone %}<p style="margin:0">Telefon: {{ cv.phone }}</p>{% endif %}
+{% if cv.location %}<p style="margin:0">Adres: {{ cv.location }}</p>{% endif %}
+{% for l in cv.links %}<p style="margin:0">{{ l }}</p>{% endfor %}
+{% else %}
+{% for c in cv.contact %}<p style="margin:0">{{ c }}</p>{% endfor %}
+{% endif %}
+{% endmacro %}
+
+{% macro skills(cv) %}
+{% if cv.skills_inline %}<p style="margin:0">{{ cv.skills | join(cv.skills_sep) }}</p>
+{% else %}{{ bullets(cv, cv.skills) }}{% endif %}
+{% endmacro %}
+
+{% macro list_lines(items) %}
+{% for x in items %}<p style="margin:0">{{ x }}</p>{% endfor %}
+{% endmacro %}
+
+{% macro work_entry(cv, w) %}
+<p style="margin:6px 0 0 0"><b>{{ w.position }}</b></p>
+<p style="margin:0">{{ w.company }}{% if w.location %}, {{ w.location }}{% endif %}</p>
+<p style="margin:0;color:#666666"><i>{{ w.dates }}</i></p>
+{{ bullets(cv, w.bullets) }}
+{% endmacro %}
+
+{% macro edu_entry(cv, e) %}
+<p style="margin:6px 0 0 0"><b>{{ e.school }}</b>{% if e.location %}, {{ e.location }}{% endif %}</p>
+{% if e.degree_line %}<p style="margin:0">{{ e.degree_line }}</p>{% endif %}
+<p style="margin:0;color:#666666"><i>{{ e.dates }}</i></p>
+{% if e.gpa %}<p style="margin:0">{{ e.gpa }}</p>{% endif %}
+{% endmacro %}
+
+{% macro extras(cv) %}
+{% if cv.certs %}{{ heading(cv, cv.h.certificates) }}{{ list_lines(cv.certs) }}{% endif %}
+{% if cv.hobbies %}{{ heading(cv, cv.h.hobbies) }}<p style="margin:0">{{ cv.hobbies | join(", ") }}</p>{% endif %}
+{% if cv.references %}{{ heading(cv, cv.h.references) }}<p style="margin:0">İstenildiğinde verilecektir.</p>{% endif %}
+{% endmacro %}

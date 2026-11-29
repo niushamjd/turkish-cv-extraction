@@ -1,0 +1,42 @@
+{% import "_macros.html" as m %}
+<body style="font-family:{{ cv.font }};font-size:{{ cv.size }}pt">
+<h1 style="font-size:{{ cv.size + 11 }}pt;margin:0;text-align:center">{{ cv.name }}</h1>
+{% if cv.headline %}<p style="text-align:center;margin:0">{{ cv.headline }}</p>{% endif %}
+<p style="text-align:center;margin:2px 0 0 0;color:#444444">{{ cv.contact | join(" • ") }}</p>
+{% if cv.summary %}{{ m.heading(cv, cv.h.summary) }}<p style="margin:0">{{ cv.summary }}</p>{% endif %}
+{% for sec in cv.order %}
+{% if sec == "work" and cv.work %}
+{{ m.heading(cv, cv.h.work) }}
+<table style="width:100%">
+{% for w in cv.work %}
+<tr>
+<td style="width:24%;vertical-align:top;padding:4px 6px 4px 0;color:#555555">{{ w.dates }}</td>
+<td style="vertical-align:top;padding:4px 0">
+<b>{{ w.company }}</b>{% if w.location %} – {{ w.location }}{% endif %}<br/>
+<i>{{ w.position }}</i>
+{{ m.bullets(cv, w.bullets) }}
+</td>
+</tr>
+{% endfor %}
+</table>
+{% endif %}
+{% if sec == "edu" and cv.edu %}
+{{ m.heading(cv, cv.h.education) }}
+<table style="width:100%">
+{% for e in cv.edu %}
+<tr>
+<td style="width:24%;vertical-align:top;padding:4px 6px 4px 0;color:#555555">{{ e.dates }}</td>
+<td style="vertical-align:top;padding:4px 0">
+<b>{{ e.school }}</b>{% if e.location %} – {{ e.location }}{% endif %}
+{% if e.degree_line %}<br/>{{ e.degree_line }}{% endif %}
+{% if e.gpa %}<br/>{{ e.gpa }}{% endif %}
+</td>
+</tr>
+{% endfor %}
+</table>
+{% endif %}
+{% endfor %}
+{% if cv.skills %}{{ m.heading(cv, cv.h.skills) }}{{ m.skills(cv) }}{% endif %}
+{% if cv.langs %}{{ m.heading(cv, cv.h.languages) }}<p style="margin:0">{{ cv.langs | join(", ") }}</p>{% endif %}
+{{ m.extras(cv) }}
+</body>

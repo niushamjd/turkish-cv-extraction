@@ -1,0 +1,14 @@
+{% import "_macros.html" as m %}
+<body style="font-family:{{ cv.font }};font-size:{{ cv.size }}pt">
+<h1 style="font-size:{{ cv.size + 12 }}pt;margin:0">{{ cv.name }}</h1>
+{% if cv.headline %}<p style="font-size:{{ cv.size + 2 }}pt;color:{{ cv.accent }};margin:0 0 4px 0">{{ cv.headline }}</p>{% endif %}
+<p style="margin:0">{{ cv.contact | join(" | ") }}</p>
+{% if cv.summary %}{{ m.heading(cv, cv.h.summary) }}<p style="margin:0">{{ cv.summary }}</p>{% endif %}
+{% for sec in cv.order %}
+{% if sec == "work" and cv.work %}{{ m.heading(cv, cv.h.work) }}{% for w in cv.work %}{{ m.work_entry(cv, w) }}{% endfor %}{% endif %}
+{% if sec == "edu" and cv.edu %}{{ m.heading(cv, cv.h.education) }}{% for e in cv.edu %}{{ m.edu_entry(cv, e) }}{% endfor %}{% endif %}
+{% endfor %}
+{% if cv.skills %}{{ m.heading(cv, cv.h.skills) }}{{ m.skills(cv) }}{% endif %}
+{% if cv.langs %}{{ m.heading(cv, cv.h.languages) }}{{ m.list_lines(cv.langs) }}{% endif %}
+{{ m.extras(cv) }}
+</body>

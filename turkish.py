@@ -31,3 +31,9 @@ def ascii_fold(s: str) -> str:
     """Strip Turkish diacritics, e.g. for email addresses ("Şükrü Öztürk" -> "Sukru Ozturk")."""
     s = s.translate(_ASCII)
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def normalize_pdf_text(s: str) -> str:
+    """Undo PDF typography: NFKC expands ligatures ("ﬁ" -> "fi", "ﬃ" -> "ffi") and composes
+    Turkish letters that some PDFs store as base + combining mark ("ş" -> "ş")."""
+    return unicodedata.normalize("NFKC", s)
