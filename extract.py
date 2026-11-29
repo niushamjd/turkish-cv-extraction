@@ -38,9 +38,9 @@ class Line:
         return self.y1
 
 
-def page_lines(page: fitz.Page, textpage: fitz.TextPage | None = None) -> list[Line]:
+def page_lines(page: fitz.Page) -> list[Line]:
     out = []
-    data = page.get_text("dict", textpage=textpage, flags=fitz.TEXTFLAGS_TEXT & ~fitz.TEXT_PRESERVE_LIGATURES)
+    data = page.get_text("dict", flags=fitz.TEXTFLAGS_TEXT & ~fitz.TEXT_PRESERVE_LIGATURES)
     for block in data["blocks"]:
         for line in block.get("lines", []):
             text = normalize_pdf_text("".join(s["text"] for s in line["spans"]))
@@ -144,22 +144,82 @@ def extract_lines(pdf_path: str | Path, ocr: bool = True, order: str = "xycut") 
     lines: list[str] = []
     with fitz.open(pdf_path) as doc:
         for page in doc:
-            tp = None
             if ocr and len(page.get_text().strip()) < OCR_MIN_CHARS and page.get_images():
-                tp = ocr_textpage(page)
-            pl = page_lines(page, tp)
+                pl = ocr_page_lines(page)
+            else:
+                pl = page_lines(page)
             if order == "xycut":
                 pl = xy_cut(pl)
             lines += [l.text for l in pl]
     return lines
 
 
-def ocr_textpage(page: fitz.Page, dpi: int = 300) -> fitz.TextPage:
-    """OCR a page with Tesseract (needs `brew install tesseract tesseract-lang` for Turkish)."""
+# ---------------------------------------------------------------- OCR
+
+OCR_DENOISE = 0  # median filter size before OCR (0 = off)
+OCR_MIN_CONF = 40  # short words below this Tesseract confidence (0-100) are noise from rules/backgrounds
+_EMAIL_AT = re.compile(r"([\w.+-]+)\s?\(?[©®@]\s?([\w-]+(?:\.[\w-]+)+)")
+_PERCENT = re.compile(r"»\s?(?=\d)")
+_PLUS90 = re.compile(r"(?<![\w+])(?:4\s?|-\s?|\+\s)90(?=\s?\(?[2-5]\d\d\)?[\s-]?\d{3})")  # "+90" read as "490", "4 90", "- 90"
+_OCR_BULLET = re.compile(r"^[«»*•▪■◆●oe]{1,2}\s+(?=\S)")
+
+
+def _clean_ocr_text(text: str) -> str:
+    text = _EMAIL_AT.sub(r"\1@\2", text)      # Tesseract reads "@" as "©" / "(©" and adds spaces
+    text = _PERCENT.sub("%", text)              # "%40" comes out as "»40"
+    text = _PLUS90.sub("+90", text)             # Turkish country code: the "+" is misread
+    return _OCR_BULLET.sub("• ", text)        # bullet glyphs come out as "«*", "*", "e", ...
+
+
+def ocr_page_lines(page: fitz.Page, dpi: int = 300, lang: str = "tur", denoise: int = OCR_DENOISE) -> list[Line]:
+    """OCR a page with the Tesseract CLI and rebuild lines from confident words.
+
+    PyMuPDF's built-in OCR hides word confidences; without them, fragments from horizontal
+    rules and coloured backgrounds end up as tiny "lines" inside column gutters and break the
+    reading order. Needs `brew install tesseract` plus tur.traineddata.
+    """
+    import csv
+    import io
+    import subprocess
+
+    pix = page.get_pixmap(dpi=dpi, colorspace=fitz.csGRAY)
+    png = pix.tobytes("png")
+    if denoise:
+        from PIL import Image, ImageFilter
+
+        img = Image.open(io.BytesIO(png)).filter(ImageFilter.MedianFilter(denoise))
+        buf = io.BytesIO()
+        img.save(buf, "PNG")
+        png = buf.getvalue()
     try:
-        return page.get_textpage_ocr(language="tur", dpi=dpi, full=True)
-    except RuntimeError as e:
-        raise RuntimeError("OCR needs Tesseract with Turkish data: brew install tesseract tesseract-lang") from e
+        tsv = subprocess.run(["tesseract", "stdin", "stdout", "-l", lang, "--psm", "3", "tsv"],
+                             input=png, capture_output=True, check=True).stdout.decode("utf-8")
+    except FileNotFoundError as e:
+        raise RuntimeError("OCR needs Tesseract: brew install tesseract (+ tur.traineddata)") from e
+
+    scale = 72 / dpi
+    groups: dict[tuple, list[dict]] = {}
+    for row in csv.DictReader(io.StringIO(tsv), delimiter="\t", quoting=csv.QUOTE_NONE):
+        if row["level"] != "5" or not row["text"].strip():
+            continue
+        # Garbage fragments are short; long low-confidence words (emails, URLs) are usually real.
+        if float(row["conf"]) < OCR_MIN_CONF and len(row["text"].strip()) <= 3:
+            continue
+        key = (row["block_num"], row["par_num"], row["line_num"])
+        groups.setdefault(key, []).append(row)
+
+    out = []
+    for words in groups.values():
+        x0 = min(int(w["left"]) for w in words) * scale
+        y0 = min(int(w["top"]) for w in words) * scale
+        x1 = max(int(w["left"]) + int(w["width"]) for w in words) * scale
+        y1 = max(int(w["top"]) + int(w["height"]) for w in words) * scale
+        text = _clean_ocr_text(normalize_pdf_text(" ".join(w["text"] for w in words)))
+        if sum(ch.isalnum() for ch in text) < 2 and not text.startswith("•"):
+            continue  # stray marks
+        heights = sorted(int(w["height"]) for w in words)
+        out.append(Line(x0, y0, x1, y1, text, size=heights[len(heights) // 2] * scale))
+    return out
 
 
 if __name__ == "__main__":

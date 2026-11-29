@@ -72,3 +72,26 @@ Throughput: 2000 CVs in ~40 s on a laptop CPU.
 - descriptionLines: exact range (as a field) and mean line-level IoU (partial credit).
 - Unparseable outputs (no valid JSON between the first "{" and the last "}") count as empty predictions; parse-failure rate reported.
 - Micro-averaged over all CVs; reported per field, per task and overall.
+
+## 3b. OCR path (scanned CVs)
+
+Setup: `synth/scan.py` rasterizes generated CVs and wraps the images in PDFs without a text layer, at three levels: clean (200 dpi), light (150 dpi, ±0.6° rotation, slight blur, JPEG q70), heavy (110 dpi, ±1.5°, more blur, speckle noise, JPEG q40; still readable by a human). OCR: Tesseract 5, Turkish model (`tur.traineddata`, standard), 300 dpi, psm 3. `experiments/ocr_quality.py` compares against the text layer of the same CV, 100 CVs per level, ~1.4 s/CV:
+
+| Level | CER (reading order incl.) | Label values recoverable | Email | Phone | Description pointers alignable (exact) |
+|---|---|---|---|---|---|
+| clean | 3.3% | 89.3% | 34% | 77% | 33% |
+| light | 3.7% | 89.0% | 30% | 56% | 32% |
+| heavy | 42.2% | 39.6% | 1% | 13% | 23% |
+
+"Label values recoverable" = share of labeled strings found verbatim (whitespace-insensitive) in the OCR text, an upper bound for a model that copies from OCR output. Company, position and school are ~99% on clean/light scans; contact fields are the weak spot.
+
+**Problems found and fixes:**
+1. PyMuPDF's built-in OCR (`get_textpage_ocr`) gave 21.6% CER on light scans. Horizontal rules under headings and the grey sidebar background produce 1-2 pt wide garbage "lines" ("BA", "LELE", ";") that land in the column gutter, so XY-cut no longer finds the columns and reads the sidebar interleaved. Fix: call Tesseract directly (TSV output) to get word confidences, drop short (≤3 chars) words with confidence < 40, rebuild lines from Tesseract's block/paragraph/line ids. CER on light scans 21.6% -> 3.7%.
+2. A plain confidence filter also removed real emails: Tesseract gives "marslan(©hotmail.com" confidence 1.7. Hence the filter only applies to short tokens.
+3. Systematic character confusions, repaired with narrow rules (unit-tested so they cannot alter correct text): "@" -> "©"/"(©" inside an email pattern; "%40" -> "»40"; "+90" -> "490", "4 90", "- 90" (only when a valid Turkish area/operator code follows). The "+90" rule raised phone recovery on clean scans from 32% to 77%.
+4. Not fixed (left for the LLM / VLM): further "@" variants ("yildizPgmail.com", "sari(dDhotmail.com", "isikkOgmail.com"), "_" read as space, and white text on the coloured banner header, which Tesseract skips entirely.
+5. A median filter before OCR (3 or 5 px) only moved heavy-scan CER from 54% to 47% and slightly hurt clean scans; off by default. Heavy-scan results are the motivation for the VLM baseline, which reads the image directly.
+
+Exact pointer alignment fails on most OCR'd CVs because one wrong character in a description breaks the exact match; training labels are therefore built from the text-layer version of each CV. If scanned CVs are added to training, a fuzzy alignment is needed.
+
+**Generator bug found by the OCR experiment:** emails were built with Turkish lowercasing after ASCII folding, so "Işık" became "ısik" with a dotless ı ("eren.ısik14@yandex.com"), which is not a valid email address. Fixed (plain ASCII lowercasing for emails/handles); 0/2000 non-ASCII emails after the fix.

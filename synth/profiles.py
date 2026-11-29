@@ -16,7 +16,7 @@ from __future__ import annotations
 import random
 
 from synth import pools as P
-from turkish import ascii_fold, tr_lower, tr_upper
+from turkish import ascii_fold, tr_upper
 
 NOW = (2026, 11)  # (year, month) used as "today" for ongoing entries
 DEGREE_WORDS = {"HighSchool": "Lise", "Associate": "Önlisans", "Bachelor": "Lisans",
@@ -45,8 +45,8 @@ def _name(rng: random.Random) -> tuple[str, str, str]:
 
 
 def _email(rng: random.Random, first: str, last: str) -> str:
-    f = tr_lower(ascii_fold(first.split()[0]))
-    l = tr_lower(ascii_fold(last))
+    f = ascii_fold(first.split()[0]).lower()
+    l = ascii_fold(last).lower()
     user = rng.choice([f"{f}.{l}", f"{f}{l}", f"{f[0]}{l}", f"{f}_{l}", f"{f}.{l}{rng.randint(1, 99)}",
                        f"{f}{l}{rng.randint(80, 99)}"])
     domain = rng.choices(["gmail.com", "hotmail.com", "outlook.com", "yandex.com", "icloud.com", "yahoo.com"],
@@ -65,7 +65,7 @@ def _phone(rng: random.Random) -> str:
 
 
 def _links(rng: random.Random, first: str, last: str, field: str) -> list[str]:
-    handle = tr_lower(ascii_fold(first.split()[0] + last))
+    handle = ascii_fold(first.split()[0] + last).lower()
     prefix = rng.choice(["", "", "https://", "https://www.", "www."])
     links = []
     if rng.random() < 0.7:
