@@ -1,0 +1,109 @@
+{
+  "id": "cv_00_00481",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Ünal",
+        "email": "gulunal@hotmail.com",
+        "phone": "0505 594 38 41",
+        "currentLocation": "Mersin",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/gulunal"
+        ]
+      },
+      "skills": [
+        "SAP FI",
+        "Bütçeleme",
+        "Finansal Modelleme",
+        "Excel",
+        "Nakit Akış Yönetimi",
+        "SQL",
+        "Logo Tiger",
+        "Proje Yönetimi",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Uluslararası Ticaret ve Finansman",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "gpa": "2.31/4",
+          "location": "Mersin"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Anadolu Efes",
+          "position": "Stajyer",
+          "startDate": "2024-07",
+          "endDate": "2024-08",
+          "location": "Kocaeli",
+          "description": "- Bütçeleme ile finansal raporların hazırlanması ve yönetime sunulması\n- Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\n- Nakit akış tahminlerinin hazırlanması ve takibi\n- UFRS'ye uygun konsolide finansal tabloların hazırlanması"
+        },
+        {
+          "company": "Ziraat Bankası",
+          "position": "Stajyer",
+          "startDate": "2025-07",
+          "endDate": "2025-08",
+          "location": "İzmir",
+          "description": "- Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\n- Vergi beyannamelerinin hazırlanması ve mevzuat takibi.\n- Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\n- Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gül Ünal\",\n    \"email\": \"gulunal@hotmail.com\",\n    \"phone\": \"0505 594 38 41\",\n    \"currentLocation\": \"Mersin\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/gulunal\"\n    ]\n  },\n  \"skills\": [\n    \"SAP FI\",\n    \"Bütçeleme\",\n    \"Finansal Modelleme\",\n    \"Excel\",\n    \"Nakit Akış Yönetimi\",\n    \"SQL\",\n    \"Logo Tiger\",\n    \"Proje Yönetimi\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Uluslararası Ticaret ve Finansman\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"2.31/4\",\n      \"location\": \"Mersin\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2024-08\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Bütçeleme ile finansal raporların hazırlanması ve yönetime sunulması\\n- Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\\n- Nakit akış tahminlerinin hazırlanması ve takibi\\n- UFRS'ye uygun konsolide finansal tabloların hazırlanması\"\n    },\n    {\n      \"company\": \"Ziraat Bankası\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\\n- Vergi beyannamelerinin hazırlanması ve mevzuat takibi.\\n- Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\\n- Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.47,
+    "education": 12.16,
+    "work": 14.9,
+    "total": 40.53
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 203,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 98,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 294,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -38,6 +38,10 @@ class Line:
         return self.y1
 
 
+# Word's Symbol-font bullets come out as private-use glyphs (U+F0B7, U+F0A7, ...) on their own line
+_ICON_ONLY = re.compile(r"[\ue000-\uf8ff•▪●◦·\-–]+")
+
+
 def page_lines(page: fitz.Page) -> list[Line]:
     out = []
     data = page.get_text("dict", flags=fitz.TEXTFLAGS_TEXT & ~fitz.TEXT_PRESERVE_LIGATURES)
@@ -45,7 +49,7 @@ def page_lines(page: fitz.Page) -> list[Line]:
         for line in block.get("lines", []):
             text = normalize_pdf_text("".join(s["text"] for s in line["spans"]))
             text = re.sub(r"\s+", " ", text).strip()
-            if text:
+            if text and not _ICON_ONLY.fullmatch(text):
                 out.append(Line(*line["bbox"], text, max(s["size"] for s in line["spans"])))
     return out
 

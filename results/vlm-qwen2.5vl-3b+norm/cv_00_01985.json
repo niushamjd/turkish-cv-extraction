@@ -1,0 +1,132 @@
+{
+  "id": "cv_00_01985",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "CANSU KEMAL ÜNAL",
+        "email": "cansu.unal42@gmail.com",
+        "phone": "0553-386-97-81",
+        "currentLocation": "Ankara",
+        "headline": "Veri Bilimci",
+        "links": [
+          "github.com/cansuunal"
+        ]
+      },
+      "skills": [
+        "Hadoop",
+        "SQL",
+        "PyTorch",
+        "Power BI",
+        "İstatistiksel Modelleme",
+        "Spark",
+        "Looker"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2015",
+          "endDate": "2020",
+          "gpa": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2022",
+          "endDate": "present",
+          "location": "Ankara",
+          "description": [
+            "Veri kalitesi kontrollerinin otomatikleştirilmesi.",
+            "Kampanya etkinliğini ölçmek için A/B testlerinin tasarlaması ve analizi",
+            "Looker kullanılarak yönetim için yönelik haftalık raporların ve dashboardların hazırlanması"
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2021",
+          "endDate": "2022",
+          "location": "",
+          "description": [
+            "Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması",
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması"
+          ]
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2020",
+          "endDate": "2021",
+          "location": "",
+          "description": [
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı",
+            "İstatistiksel Modelleme ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı"
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Veri Analist",
+          "startDate": "2019",
+          "endDate": "2019",
+          "location": "",
+          "description": [
+            "Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi",
+            "Türkçe metinler için SQL tabanlı duygusal analizi modeli geliştirilmesi",
+            "SQL ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"CANSU KEMAL ÜNAL\",\n    \"email\": \"cansu.unal42@gmail.com\",\n    \"phone\": \"0553-386-97-81\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Bilimci\",\n    \"links\": [\n      \"github.com/cansuunal\"\n    ]\n  },\n  \"skills\": [\n    \"Hadoop\",\n    \"SQL\",\n    \"PyTorch\",\n    \"Power BI\",\n    \"İstatistiksel Modelleme\",\n    \"Spark\",\n    \"Looker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"Present\",\n      \"location\": \"Ankara\",\n      \"description\": [\n        \"Veri kalitesi kontrollerinin otomatikleştirilmesi.\",\n        \"Kampanya etkinliğini ölçmek için A/B testlerinin tasarlaması ve analizi\",\n        \"Looker kullanılarak yönetim için yönelik haftalık raporların ve dashboardların hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"description\": [\n        \"Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması\",\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\"\n      ]\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"description\": [\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\",\n        \"İstatistiksel Modelleme ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı\"\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Veri Analist\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"description\": [\n        \"Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\",\n        \"Türkçe metinler için SQL tabanlı duygusal analizi modeli geliştirilmesi\",\n        \"SQL ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.97,
+    "education": 11.86,
+    "work": 17.69,
+    "total": 42.52
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 170,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 84,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 497,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

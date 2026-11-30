@@ -1,0 +1,159 @@
+{
+  "id": "cv_00_01655",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İrem Arslan",
+        "email": "irem_arslan@gmail.com",
+        "phone": "0 (541) 687 80 32",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/iremarslan"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2005-09",
+          "endDate": "2010-06",
+          "gpa": "3.70/4.00"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-12",
+          "endDate": "2025-03",
+          "location": "İstanbul, Türkiye",
+          "description": [
+            "Rakip analizi ve pazar araştırmalarının yürütülmesi",
+            "Canva kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu",
+            "Canva ile web sitesi trafiğinin analiz edilip raporlanması",
+            "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi",
+            "Marka sosyal medya hesaplarının içerik takviminin hazırlanması"
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Kıdemli Marka Yönetisi",
+          "startDate": "2018-07",
+          "endDate": "2021-06",
+          "location": "İstanbul, Türkiye",
+          "description": [
+            "Influencer iş birliklerinin yürütülmesi",
+            "Organik trafiğin bir yılda %60 artırılması",
+            "Marka sosyal medya hesaplarının içerik takviminin hazırlanması",
+            "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi"
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Kıdemli Marka Yönetisi",
+          "startDate": "2016-04",
+          "endDate": "2018-01",
+          "location": "İstanbul, Türkiye",
+          "description": ""
+        },
+        {
+          "company": "Medianova",
+          "position": "Kıdemli Marka Yönetisi",
+          "startDate": "2014-11",
+          "endDate": "2015-10",
+          "location": "İstanbul, Türkiye",
+          "description": [
+            "Yeni ürün lanzmanı için 360 derece iletişim planının hazırlanması",
+            "Rakip analizi ve pazar araştırmalarının yürütülmesi",
+            "SEO kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu",
+            "Marka sosyal medya hesaplarının içerik takviminin hazırlanması"
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2010-11",
+          "endDate": "2014-09",
+          "location": "İstanbul, Türkiye",
+          "description": ""
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2009-06",
+          "endDate": "2009-08",
+          "location": "İstanbul, Türkiye",
+          "description": [
+            "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi",
+            "Meta Ads ile web sitesi trafiğinin analiz edilip raporlanması",
+            "Organik trafiğin bir yılda %60 artırılması",
+            "Ajanslarla koordinasyon ve kreatif brief hazırlanması"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"İrem Arslan\",\n    \"email\": \"irem_arslan@gmail.com\",\n    \"phone\": \"0 (541) 687 80 32\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/iremarslan\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"09/2005\",\n      \"endDate\": \"06/2010\",\n      \"gpa\": \"3.70/4.00\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"09/2002\",\n      \"endDate\": \"06/2006\",\n      \"gpa\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"12/2021\",\n      \"endDate\": \"03/2025\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": [\n        \"Rakip analizi ve pazar araştırmalarının yürütülmesi\",\n        \"Canva kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\",\n        \"Canva ile web sitesi trafiğinin analiz edilip raporlanması\",\n        \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\",\n        \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Kıdemli Marka Yönetisi\",\n      \"startDate\": \"07/2018\",\n      \"endDate\": \"06/2021\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": [\n        \"Influencer iş birliklerinin yürütülmesi\",\n        \"Organik trafiğin bir yılda %60 artırılması\",\n        \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\",\n        \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\"\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Kıdemli Marka Yönetisi\",\n      \"startDate\": \"04/2016\",\n      \"endDate\": \"01/2018\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Kıdemli Marka Yönetisi\",\n      \"startDate\": \"11/2014\",\n      \"endDate\": \"10/2015\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": [\n        \"Yeni ürün lanzmanı için 360 derece iletişim planının hazırlanması\",\n        \"Rakip analizi ve pazar araştırmalarının yürütülmesi\",\n        \"SEO kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\",\n        \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"11/2010\",\n      \"endDate\": \"09/2014\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"06/2009\",\n      \"endDate\": \"08/2009\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": [\n        \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\",\n        \"Meta Ads ile web sitesi trafiğinin analiz edilip raporlanması\",\n        \"Organik trafiğin bir yılda %60 artırılması\",\n        \"Ajanslarla koordinasyon ve kreatif brief hazırlanması\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.75,
+    "education": 12.92,
+    "work": 21.75,
+    "total": 47.42
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 154,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 151,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 761,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

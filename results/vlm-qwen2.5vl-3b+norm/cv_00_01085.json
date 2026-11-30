@@ -1,0 +1,112 @@
+{
+  "id": "cv_00_01085",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Gündoğdu",
+        "email": "omergundogdu@hotmail.com",
+        "phone": "+90 538 409 5652",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/omergundogdu"
+        ]
+      },
+      "skills": [
+        "SAP F1",
+        "Bütçeleme",
+        "Logo Tiger",
+        "SQL",
+        "Bloomberg",
+        "Proje Yönetimi",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2019",
+          "endDate": "",
+          "gpa": "",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2019-09",
+          "endDate": "2023-08",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İş Bankası",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2023-01",
+          "endDate": "2024-12",
+          "location": "İstanbul",
+          "description": ""
+        },
+        {
+          "company": "EY Türkiye",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2023-01",
+          "endDate": "2024-12",
+          "location": "İstanbul",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ömer Gündoğdu\",\n    \"email\": \"omergundogdu@hotmail.com\",\n    \"phone\": \"+90 538 409 5652\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/omergundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"SAP F1\",\n    \"Bütçeleme\",\n    \"Logo Tiger\",\n    \"SQL\",\n    \"Bloomberg\",\n    \"Proje Yönetimi\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Fen Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2023-08\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"İstanbul\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"EY Türkiye\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"İstanbul\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.06,
+    "education": 12.82,
+    "work": 12.71,
+    "total": 38.59
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 176,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 147,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 148,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "cv_00_00239",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hüseyin Uçar",
+        "email": "huseyin.ucar65@gmail.com",
+        "phone": "",
+        "currentLocation": "İstanbul",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "linkedin.com/in/huseyinucar"
+        ]
+      },
+      "skills": [
+        "Python",
+        "İngilizce",
+        "Kotlin",
+        "SQL",
+        "Spring Boot",
+        "Swift",
+        "JavaScript",
+        "Redis",
+        "CI/CD",
+        "AWS",
+        "C#",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2002-09",
+          "endDate": "2007-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "1998-09",
+          "endDate": "2002-08",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016",
+          "endDate": "present",
+          "location": "İstanbul",
+          "description": "- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması.\n- Kotlin ile REST API'lerin tasarlanması ve geliştirilmesi"
+        },
+        {
+          "company": "Peak Games",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2014",
+          "endDate": "2016",
+          "location": "Antalya",
+          "description": "- Redis ile REST API'lerin tasarlanması ve geliştirilmesi.\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi.\n- Agile/Scrum metodolojisıyla iki haftalık sprintlerde çalışma\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- AWS kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi"
+        },
+        {
+          "company": "Papara",
+          "position": "Backend Developer",
+          "startDate": "2010",
+          "endDate": "2014",
+          "location": "İstanbul",
+          "description": "- Agile/Scrum metodolojisıyla iki haftalık sprintlerde çalışma.\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı."
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2007",
+          "endDate": "2010",
+          "location": "Bursa",
+          "description": "- Swift kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- JavaScript ile REST API'lerin tasarlanması ve geliştirilmesi"
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Stajyer",
+          "startDate": "2005",
+          "endDate": "2005",
+          "location": "Bursa",
+          "description": "- Mevcut sistemlerin Redis alt yapısına taşınması ve performans iyileştirmeleri\n- CI/CD ile CI/CD süreçlerinin kurulması ve otomasyonu.\n- Kotlin tabanlı web arayüzlerinin geliştirilmesi\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması."
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2006",
+          "endDate": "2006",
+          "location": "Bursa",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hüseyin Uçar\",\n    \"email\": \"huseyin.ucar65@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/huseyinucar\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"İngilizce\",\n    \"Kotlin\",\n    \"SQL\",\n    \"Spring Boot\",\n    \"Swift\",\n    \"JavaScript\",\n    \"Redis\",\n    \"CI/CD\",\n    \"AWS\",\n    \"C#\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2007-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"1998-09\",\n      \"endDate\": \"2002-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"Devam Ediyor\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması.\\n- Kotlin ile REST API'lerin tasarlanması ve geliştirilmesi\"\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2016\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Redis ile REST API'lerin tasarlanması ve geliştirilmesi.\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi.\\n- Agile/Scrum metodolojisıyla iki haftalık sprintlerde çalışma\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- AWS kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\"\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Agile/Scrum metodolojisıyla iki haftalık sprintlerde çalışma.\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı.\"\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2007\",\n      \"endDate\": \"2010\",\n      \"location\": \"Bursa\",\n      \"description\": \"- Swift kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- JavaScript ile REST API'lerin tasarlanması ve geliştirilmesi\"\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005\",\n      \"endDate\": \"2005\",\n      \"location\": \"Bursa\",\n      \"description\": \"- Mevcut sistemlerin Redis alt yapısına taşınması ve performans iyileştirmeleri\\n- CI/CD ile CI/CD süreçlerinin kurulması ve otomasyonu.\\n- Kotlin tabanlı web arayüzlerinin geliştirilmesi\\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması.\"\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2006\",\n      \"location\": \"Bursa\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.41,
+    "education": 24.07,
+    "work": 33.86,
+    "total": 82.34
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 181,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 153,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 789,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "cv_00_01408",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şeyma Erdoğan",
+        "email": "seymaedogogan@gmail.com",
+        "phone": "05062333357",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/seymaedogogan"
+        ]
+      },
+      "skills": [
+        "Google Analytics",
+        "SEM",
+        "HubSpot",
+        "Marka Yönetimi",
+        "Meta Ads",
+        "Hootsuite",
+        "Google Ads"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Universitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "location": "Ankara"
+        },
+        {
+          "school": "Gazi Universitesi",
+          "degree": "Master",
+          "major": "Kurumsal İletişim",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "location": "Ankara"
+        },
+        {
+          "school": "Eskişehir Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-06",
+          "endDate": "2022-06",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "İçerik Editörü",
+          "startDate": "2026-08",
+          "endDate": "present",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2024-06",
+          "endDate": "2024-08",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2025-07",
+          "endDate": "2025-08",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Şeyma Erdoğan\",\n    \"email\": \"seymaedogogan@gmail.com\",\n    \"phone\": \"05062333357\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/seymaedogogan\"\n    ]\n  },\n  \"skills\": [\n    \"Google Analytics\",\n    \"SEM\",\n    \"HubSpot\",\n    \"Marka Yönetimi\",\n    \"Meta Ads\",\n    \"Hootsuite\",\n    \"Google Ads\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gazi Universitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"09.2021\",\n      \"endDate\": \"06.2026\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Gazi Universitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Kurumsal İletişim\",\n      \"startDate\": \"09.2026\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Eskişehir Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"06.2022\",\n      \"endDate\": \"06.2022\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"08.2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06.2024\",\n      \"endDate\": \"08.2024\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"07.2025\",\n      \"endDate\": \"08.2025\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.71,
+    "education": 14.09,
+    "work": 13.42,
+    "total": 41.22
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 180,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 214,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 191,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

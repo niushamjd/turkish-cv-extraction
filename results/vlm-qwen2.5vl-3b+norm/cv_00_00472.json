@@ -1,0 +1,152 @@
+{
+  "id": "cv_00_00472",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Doğan",
+        "email": "omerdogan86@outlook.com",
+        "phone": "0 (531) 286 33 15",
+        "currentLocation": "Kocaeli",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/omerdogan"
+        ]
+      },
+      "skills": [
+        "AutoCAD",
+        "SolidWorks",
+        "PLC",
+        "Takım Çalışması",
+        "Problem Çözme",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "2.41",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2005-06",
+          "endDate": "",
+          "gpa": "82/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan",
+          "position": "Kidemli Proje Mühendisi",
+          "startDate": "2020-04",
+          "endDate": "2024-01",
+          "location": "Kocaeli",
+          "description": "- Tedarikçi kalite denetimlerinin yapılması. Prototip üretimi ve test süreçlerinin koordinasyonu."
+        },
+        {
+          "company": "Otokar",
+          "position": "Kidemli Proje Mühendisi",
+          "startDate": "2016-11",
+          "endDate": "2020-03",
+          "location": "Ankara",
+          "description": "- Prototip üretimi ve test süreçlerinin koordinasyonu. Tedarikçi kalite denetimlerinin yapılması."
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Kidemli Proje Mühendisi",
+          "startDate": "2015-03",
+          "endDate": "2016-09",
+          "location": "Antalya",
+          "description": "- Bakım planlarının hazırlanması ve arıza sürelerinin azaltılması. 5S kullanılarak yapısal analizlerin gerçekleştirilmesi."
+        },
+        {
+          "company": "Roketsan",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2013-07",
+          "endDate": "2014-10",
+          "location": "Kocaeli",
+          "description": "- Yeni üretim hatı kurulum projesinin yürütülmesi. GD&T ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması."
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Üretim Mühendisi",
+          "startDate": "2009-12",
+          "endDate": "2013-07",
+          "location": "Antalya",
+          "description": "- Tedarikçi kalite denetimlerinin yapılması. Üretim hatıda SolidWorks çalışmalarıyla verimliliğin %12 artırılması."
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Stajyeri",
+          "startDate": "2008-06",
+          "endDate": "2008-08",
+          "location": "İzmir",
+          "description": "- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması. Kalite problemlerinin kök neden analizi (8D) ile çözülmesi."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ömer Doğan\",\n    \"email\": \"omerdogan86@outlook.com\",\n    \"phone\": \"0 (531) 286 33 15\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/omerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"AutoCAD\",\n    \"SolidWorks\",\n    \"PLC\",\n    \"Takım Çalışması\",\n    \"Problem Çözme\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"Eyl 2009\",\n      \"endDate\": \"Haz 2011\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"Eyl 2005\",\n      \"endDate\": \"Haz 2009\",\n      \"gpa\": \"2.41\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"Haz 2005\",\n      \"endDate\": \"\",\n      \"gpa\": \"82/100\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kidemli Proje Mühendisi\",\n      \"startDate\": \"Nis 2020\",\n      \"endDate\": \"Oca 2024\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Tedarikçi kalite denetimlerinin yapılması. Prototip üretimi ve test süreçlerinin koordinasyonu.\"\n    },\n    {\n      \"company\": \"Otokar\",\n      \"position\": \"Kidemli Proje Mühendisi\",\n      \"startDate\": \"Kas 2016\",\n      \"endDate\": \"Mar 2020\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Prototip üretimi ve test süreçlerinin koordinasyonu. Tedarikçi kalite denetimlerinin yapılması.\"\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Kidemli Proje Mühendisi\",\n      \"startDate\": \"Mar 2015\",\n      \"endDate\": \"Eyl 2016\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Bakım planlarının hazırlanması ve arıza sürelerinin azaltılması. 5S kullanılarak yapısal analizlerin gerçekleştirilmesi.\"\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"Tem 2013\",\n      \"endDate\": \"Eki 2014\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Yeni üretim hatı kurulum projesinin yürütülmesi. GD&T ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması.\"\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"Ara 2009\",\n      \"endDate\": \"Tem 2013\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Tedarikçi kalite denetimlerinin yapılması. Üretim hatıda SolidWorks çalışmalarıyla verimliliğin %12 artırılması.\"\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"Haz 2008\",\n      \"endDate\": \"Ağu 2008\",\n      \"location\": \"İzmir\",\n      \"description\": \"- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması. Kalite problemlerinin kök neden analizi (8D) ile çözülmesi.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.89,
+    "education": 25.77,
+    "work": 31.79,
+    "total": 81.45
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 168,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 239,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 626,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

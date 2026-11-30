@@ -1,0 +1,164 @@
+{
+  "id": "cv_00_00035",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Özdemir",
+        "email": "berkozdemir99@gmail.com",
+        "phone": "+90 506 200 7641",
+        "currentLocation": "Sakarya, Türkiye",
+        "headline": ""
+      },
+      "skills": [
+        "Problem çözme",
+        "Analitik düşünme",
+        "İletişim",
+        "Google Analytics",
+        "Hootsuite",
+        "SEO",
+        "Microsoft Office",
+        "Jira",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Master",
+          "major": "İşletme",
+          "startDate": "2016-09",
+          "endDate": "2018-09",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İletişim",
+          "startDate": "2011-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2006-09",
+          "endDate": "2010-06",
+          "gpa": "",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Procter & Gamble",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2023-02",
+          "endDate": "2023-12",
+          "location": "Antalya",
+          "description": [
+            "Google Analytics kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu",
+            "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi",
+            "Marka sosyal medya hesaplarının içerik takviminin hazırlanması",
+            "Hootsuite ile web sitesi trafiğinin analiz edilip raporlanması"
+          ]
+        },
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-03",
+          "endDate": "2022-02",
+          "location": "Antalya",
+          "description": [
+            "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi",
+            "Marka sosyal medya hesaplarının içerik takviminin hazırlanması"
+          ]
+        },
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "İçerik Editörü",
+          "startDate": "2017-01",
+          "endDate": "2020-12",
+          "location": "Antalya",
+          "description": [
+            "Yeni ürün lanzmanı için 360 derece iletişim planının hazırlanması",
+            "Meta Ads ile web sitesi trafiğinin analiz edilip raporlanması",
+            "Influencer iş birliklerinin yürütülmesi"
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2015-08",
+          "endDate": "2016-10",
+          "location": "Kocaeli",
+          "description": ""
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2014-07",
+          "endDate": "2014-08",
+          "location": "Kocaeli",
+          "description": [
+            "Rakip analizi ve pazar araştırmalarının yürütülmesi",
+            "Ajanslarla koordinasyon ve kreatif brief hazırlanması",
+            "Organik trafiğin bir yılda %60 artırılması"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Berk Özdemir\",\n    \"email\": \"berkozdemir99@gmail.com\",\n    \"phone\": \"+90 506 200 7641\",\n    \"currentLocation\": \"Sakarya, Türkiye\",\n    \"headline\": \"\"\n  },\n  \"skills\": [\n    \"Problem çözme\",\n    \"Analitik düşünme\",\n    \"İletişim\",\n    \"Google Analytics\",\n    \"Hootsuite\",\n    \"SEO\",\n    \"Microsoft Office\",\n    \"Jira\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"MBA\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2018-09\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İletişim\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2023-02\",\n      \"endDate\": \"2023-12\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Google Analytics kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\",\n        \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\",\n        \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\",\n        \"Hootsuite ile web sitesi trafiğinin analiz edilip raporlanması\"\n      ]\n    },\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2022-02\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\",\n        \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2020-12\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Yeni ürün lanzmanı için 360 derece iletişim planının hazırlanması\",\n        \"Meta Ads ile web sitesi trafiğinin analiz edilip raporlanması\",\n        \"Influencer iş birliklerinin yürütülmesi\"\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2015-08\",\n      \"endDate\": \"2016-10\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2014-08\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"Rakip analizi ve pazar araştırmalarının yürütülmesi\",\n        \"Ajanslarla koordinasyon ve kreatif brief hazırlanması\",\n        \"Organik trafiğin bir yılda %60 artırılması\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 14.01,
+    "education": 14.65,
+    "work": 19.86,
+    "total": 48.519999999999996
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 190,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 231,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 583,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

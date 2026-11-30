@@ -77,11 +77,18 @@ Hungarian algorithm before fields are compared, so order does not matter. A wron
 FP + FN; a value where the CV has none counts as a hallucination. Descriptions count as correct at
 ≥ 0.95 similarity after removing bullets and whitespace.
 
+## Post-normalization (optional, report both numbers)
+
+`python -m postprocess results/<method>` writes `results/<method>+norm/` with dates and degrees
+rewritten into the schema format (it never adds values). Score it like any method. Please report
+the raw and the +norm number, so we see how much is reading and how much is formatting.
+
 ## Results so far
 
 | Method | Folder | Who |
 |---|---|---|
 | Qwen2.5-VL-3B (4-bit, MLX, local): overall F1 0.678, 45 s/CV median | `results/vlm-qwen2.5vl-3b/` | Niyousha |
+| same + `postprocess.py` (dates, degrees): overall F1 0.832 | `results/vlm-qwen2.5vl-3b+norm/` | Niyousha |
 | Gemini (text, indexed lines) | `results/gemini-.../` | İpek |
 | Tesseract OCR + LLM | to do | |
 

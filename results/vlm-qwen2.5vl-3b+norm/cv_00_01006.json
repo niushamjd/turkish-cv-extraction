@@ -1,0 +1,123 @@
+{
+  "id": "cv_00_01006",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ayşe Ekinçi",
+        "email": "ayse.ekinci97@gmail.com",
+        "phone": "+90 531 501 2015",
+        "currentLocation": "Ankara",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "linkedin.com/in/ayseekinci",
+          "github.com/ayseekinci"
+        ]
+      },
+      "skills": [
+        "Makine Öğrenmesi",
+        "Power BI",
+        "NumPy",
+        "SQL",
+        "Airflow",
+        "BigQuery",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2022-06",
+          "endDate": "present",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Türk Telekom",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2020-08",
+          "endDate": "2021-12",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2016-10",
+          "endDate": "2020-07",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ayşe Ekinçi\",\n    \"email\": \"ayse.ekinci97@gmail.com\",\n    \"phone\": \"+90 531 501 2015\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/ayseekinci\",\n      \"github.com/ayseekinci\"\n    ]\n  },\n  \"skills\": [\n    \"Makine Öğrenmesi\",\n    \"Power BI\",\n    \"NumPy\",\n    \"SQL\",\n    \"Airflow\",\n    \"BigQuery\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09/2012\",\n      \"endDate\": \"06/2016\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"06/2022\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Türk Telekom\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"08/2020\",\n      \"endDate\": \"12/2021\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"10/2016\",\n      \"endDate\": \"07/2020\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"07/2015\",\n      \"endDate\": \"09/2015\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.57,
+    "education": 11.96,
+    "work": 14.41,
+    "total": 39.94
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 206,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 88,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 266,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

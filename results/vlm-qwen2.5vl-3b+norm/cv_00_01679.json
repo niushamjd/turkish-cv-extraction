@@ -1,0 +1,144 @@
+{
+  "id": "cv_00_01679",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Burak Öztürk",
+        "email": "burak.ozturk@gmail.com",
+        "phone": "+90 536 298 6926",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/burakozturk"
+        ]
+      },
+      "skills": [
+        "Java",
+        "RabbitMQ",
+        "Git",
+        "REST API",
+        "React",
+        "Python",
+        "TypeScript",
+        ".NET Core"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "87/100",
+          "location": "Buca / İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Dokuz Eylül Üniversitesi",
+          "position": "Yazılım Mühendisi",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "location": "Buca / İzmir",
+          "description": "RabbitMQ ile REST API'lerin tasarlanması ve geliştirilmesi\nRabbitMQ ile CI/CD süreçlerinin kurulmasi ve otomasyonu\nBirim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi"
+        },
+        {
+          "company": "Obsss",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2022-07",
+          "endDate": "present",
+          "location": "Halen",
+          "description": "RabbitMQ ile REST API'lerin tasarlanması ve geliştirilmesi\nRabbitMQ ile CI/CD süreçlerinin kurulmasi ve otomasyonu\nBirim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi"
+        },
+        {
+          "company": "Param",
+          "position": "Yazılım Mimarı",
+          "startDate": "2022-03",
+          "endDate": "2026-03",
+          "location": "",
+          "description": "Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\nCanlı ortamda yașanan hataların analizi ve giderilmesi\n.NET Core tabanlı web arayüzlerinin geliştirilmesi\nMüşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\nVeritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması"
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2018-03",
+          "endDate": "2022-03",
+          "location": "",
+          "description": "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı.\nMüşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\nCanlı ortamda yașanan hataların analizi ve giderilmesi\nReact tabanlı web arayüzlerinin geliştirilmesi\nMevcut sistemlerin Java altyapısına taşınması ve performans iyileştirmeleri"
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2013-12",
+          "endDate": "2017-09",
+          "location": "",
+          "description": "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilerementorluk\nMevcut sistemlerin RabbitMQ altyapısına taşınması ve performans iyileştirmeleri\nREST API ile REST API'lerin tasarlanması ve geliştirilmesi"
+        },
+        {
+          "company": "Peak Games",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2011-08",
+          "endDate": "2011-08",
+          "location": "",
+          "description": "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\nAgile/Scrum metodolojisiyle iki haftalık sprintlerde çalışma"
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2012-07",
+          "endDate": "2012-08",
+          "location": "",
+          "description": "Git ile CI/CD süreçlerinin kurulmasi ve otomasyonu\nREST API kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\nGit tabanlı web arayüzlerinin geliştirilmesi\nBirim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Burak Öztürk\",\n    \"email\": \"burak.ozturk@gmail.com\",\n    \"phone\": \"+90 536 298 6926\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/burakozturk\"\n    ]\n  },\n  \"skills\": [\n    \"Java\",\n    \"RabbitMQ\",\n    \"Git\",\n    \"REST API\",\n    \"React\",\n    \"Python\",\n    \"TypeScript\",\n    \".NET Core\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"87/100\",\n      \"location\": \"Buca / İzmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Dokuz Eylül Üniversitesi\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"location\": \"Buca / İzmir\",\n      \"description\": \"RabbitMQ ile REST API'lerin tasarlanması ve geliştirilmesi\\nRabbitMQ ile CI/CD süreçlerinin kurulmasi ve otomasyonu\\nBirim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\"\n    },\n    {\n      \"company\": \"Obsss\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2022-07\",\n      \"endDate\": \"present\",\n      \"location\": \"Halen\",\n      \"description\": \"RabbitMQ ile REST API'lerin tasarlanması ve geliştirilmesi\\nRabbitMQ ile CI/CD süreçlerinin kurulmasi ve otomasyonu\\nBirim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\"\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2022-03\",\n      \"endDate\": \"2026-03\",\n      \"location\": \"\",\n      \"description\": \"Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\\nCanlı ortamda yașanan hataların analizi ve giderilmesi\\n.NET Core tabanlı web arayüzlerinin geliştirilmesi\\nMüşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\nVeritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\"\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2018-03\",\n      \"endDate\": \"2022-03\",\n      \"location\": \"\",\n      \"description\": \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı.\\nMüşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\nCanlı ortamda yașanan hataların analizi ve giderilmesi\\nReact tabanlı web arayüzlerinin geliştirilmesi\\nMevcut sistemlerin Java altyapısına taşınması ve performans iyileştirmeleri\"\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2013-12\",\n      \"endDate\": \"2017-09\",\n      \"location\": \"\",\n      \"description\": \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilerementorluk\\nMevcut sistemlerin RabbitMQ altyapısına taşınması ve performans iyileştirmeleri\\nREST API ile REST API'lerin tasarlanması ve geliştirilmesi\"\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2011-08\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"\",\n      \"description\": \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\\nAgile/Scrum metodolojisiyle iki haftalık sprintlerde çalışma\"\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012-07\",\n      \"endDate\": \"2012-08\",\n      \"location\": \"\",\n      \"description\": \"Git ile CI/CD süreçlerinin kurulmasi ve otomasyonu\\nREST API kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\nGit tabanlı web arayüzlerinin geliştirilmesi\\nBirim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.85,
+    "education": 22.91,
+    "work": 37.1,
+    "total": 83.86
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 173,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 101,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 1008,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "cv_00_00142",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Özkan",
+        "email": "tolgaozkan95@outlook.com",
+        "phone": "+90 538 822 6396",
+        "currentLocation": "Samsun",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/tolgaozkan"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "3.69/4",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "position": "Reklamcılık",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "location": "Samsun",
+          "description": "- Pazarlama analizi ve pazar araştırmalarının yürütülmesi.\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\n- E-posta Pazarlaması kampanyalarının planlanması, yönetimi ve bütçeoptimizasyonu\n- Organik trafiğin bir yılda %60 artırılması\n- E-posta Pazarlaması ile web sitesi trafiğinin analiz ediliip raporlanması."
+        },
+        {
+          "company": "Turkcell",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2024-08",
+          "endDate": "2025-08",
+          "location": "",
+          "description": "- Organik trafiğin bir yılda %60 artırılması\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması"
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2023-04",
+          "endDate": "2024-03",
+          "location": "",
+          "description": "- Marka sosyal medya hesaplarının içerik takviminin hazırlanması.\n- SEM kampanyalarının planlanması, yönetimi ve bütçeoptimizasyonu.\n- Influencer iş birliklerinin yürütülmesi."
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-03",
+          "endDate": "2023-03",
+          "location": "",
+          "description": "- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\n- Rakip analizi ve pazar araştırmalarının yürütülmesi"
+        },
+        {
+          "company": "Medianova",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2021-02",
+          "endDate": "2021-02",
+          "location": "",
+          "description": "- E-posta Pazarlaması ile web sitesi trafiğinin analiz ediliip raporlanması\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Özkan\",\n    \"email\": \"tolgaozkan95@outlook.com\",\n    \"phone\": \"+90 538 822 6396\",\n    \"currentLocation\": \"Samsun\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/tolgaozkan\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"3.69/4\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"position\": \"Reklamcılık\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"location\": \"Samsun\",\n      \"description\": \"- Pazarlama analizi ve pazar araştırmalarının yürütülmesi.\\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\\n- E-posta Pazarlaması kampanyalarının planlanması, yönetimi ve bütçeoptimizasyonu\\n- Organik trafiğin bir yılda %60 artırılması\\n- E-posta Pazarlaması ile web sitesi trafiğinin analiz ediliip raporlanması.\"\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2024-08\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"description\": \"- Organik trafiğin bir yılda %60 artırılması\\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\"\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2023-04\",\n      \"endDate\": \"2024-03\",\n      \"location\": \"\",\n      \"description\": \"- Marka sosyal medya hesaplarının içerik takviminin hazırlanması.\\n- SEM kampanyalarının planlanması, yönetimi ve bütçeoptimizasyonu.\\n- Influencer iş birliklerinin yürütülmesi.\"\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2023-03\",\n      \"location\": \"\",\n      \"description\": \"- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\"\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2021-02\",\n      \"endDate\": \"2021-02\",\n      \"location\": \"\",\n      \"description\": \"- E-posta Pazarlaması ile web sitesi trafiğinin analiz ediliip raporlanması\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.42,
+    "education": 12.14,
+    "work": 19.44,
+    "total": 44.0
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 131,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 101,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 611,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

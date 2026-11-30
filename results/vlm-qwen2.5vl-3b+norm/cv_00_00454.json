@@ -1,0 +1,161 @@
+{
+  "id": "cv_00_00454",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Koç",
+        "email": "omerkoc96@hotmail.com",
+        "phone": "+90 541 987 34 92",
+        "currentLocation": "Maltepe / İstanbul",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://www.linkedin.com/in/omerkoc"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Flutter",
+        "JavaScript",
+        "PostgreSQL",
+        "Linux",
+        "Java",
+        "Kotlin",
+        "AWS",
+        "C#"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Japonca",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Bilgisayar Mühendisliği",
+          "major": "Yükseklisans",
+          "startDate": "2019-09",
+          "endDate": "2022-09",
+          "gpa": "2.66",
+          "location": "Sakarya"
+        },
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Bilgisayar Bilimleri",
+          "major": "Lisans",
+          "startDate": "2015-09",
+          "endDate": "2019-09",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2023-04",
+          "endDate": "present",
+          "location": "Maltepe / İstanbul",
+          "description": [
+            "Mevcut sistemlerininLinuxaltyapisina taşınması ve performans iyileştirmeleri",
+            "Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'ın  izerine çkarılması"
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2022-04",
+          "endDate": "2023-03",
+          "location": "Maltepe / İstanbul",
+          "description": [
+            "Mevcut sistemlerininLinuxaltyapisina taşınması ve performans iyileştirmeleri",
+            "Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'ın  izerine çkarılması"
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2020-02",
+          "endDate": "2023-04",
+          "location": "İstanbul",
+          "description": [
+            "Ödeme sistemlerininentegrasyonlarının geliştirilmesi ve bakımı",
+            "AWS tabanlı web arayüzlerinin geliştirilmesi"
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2017-07",
+          "endDate": "2017-06",
+          "location": "İstanbul",
+          "description": [
+            "Flutter ile REST API'lerin tasarlanması ve geliştirilmesi",
+            "Canlı ortamda yaşanan hatalarin analizi ve giderilmesi",
+            "Agile/Scrum metodolojisiyle iki haftalık sprintlerde çalışma",
+            "Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi",
+            "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk"
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2018-06",
+          "endDate": "2018-05",
+          "location": "İstanbul",
+          "description": [
+            "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması",
+            "JavaScript kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi",
+            "C# ile CI/CD süreçlerinin kurulması ve otomasyonu"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ömer Koç\",\n    \"email\": \"omerkoc96@hotmail.com\",\n    \"phone\": \"+90 541 987 34 92\",\n    \"currentLocation\": \"Maltepe / İstanbul\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://www.linkedin.com/in/omerkoc\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Flutter\",\n    \"JavaScript\",\n    \"PostgreSQL\",\n    \"Linux\",\n    \"Java\",\n    \"Kotlin\",\n    \"AWS\",\n    \"C#\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Bilgisayar Mühendisliği\",\n      \"major\": \"Yükseklisans\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2022-09\",\n      \"gpa\": \"2.66\",\n      \"location\": \"Sakarya\"\n    },\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Bilgisayar Bilimleri\",\n      \"major\": \"Lisans\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-09\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2023-04\",\n      \"endDate\": \"present\",\n      \"location\": \"Maltepe / İstanbul\",\n      \"description\": [\n        \"Mevcut sistemlerininLinuxaltyapisina taşınması ve performans iyileştirmeleri\",\n        \"Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'ın  izerine çkarılması\"\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2022-04\",\n      \"endDate\": \"2023-03\",\n      \"location\": \"Maltepe / İstanbul\",\n      \"description\": [\n        \"Mevcut sistemlerininLinuxaltyapisina taşınması ve performans iyileştirmeleri\",\n        \"Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'ın  izerine çkarılması\"\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2020-02\",\n      \"endDate\": \"2023-04\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Ödeme sistemlerininentegrasyonlarının geliştirilmesi ve bakımı\",\n        \"AWS tabanlı web arayüzlerinin geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2017-07\",\n      \"endDate\": \"2017-06\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Flutter ile REST API'lerin tasarlanması ve geliştirilmesi\",\n        \"Canlı ortamda yaşanan hatalarin analizi ve giderilmesi\",\n        \"Agile/Scrum metodolojisiyle iki haftalık sprintlerde çalışma\",\n        \"Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\",\n        \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\"\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-05\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\",\n        \"JavaScript kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\",\n        \"C# ile CI/CD süreçlerinin kurulması ve otomasyonu\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.45,
+    "education": 13.35,
+    "work": 20.99,
+    "total": 47.79
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 197,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 176,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 702,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

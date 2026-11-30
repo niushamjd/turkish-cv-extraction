@@ -1,0 +1,154 @@
+{
+  "id": "cv_00_01734",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Koç",
+        "email": "duygu.koc@gmail.com",
+        "phone": "+90 532 746 39 25",
+        "currentLocation": "İzmir",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://www.linkedin.com/in/duygukoc",
+          "github.com/duygukoc"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Node.js",
+        "Java",
+        "Kubernetes",
+        "Kotlin",
+        "Linux",
+        "Docker",
+        "Microservices",
+        "TypeScript",
+        "Go",
+        "Etkili İletişim",
+        "Microsoft Office",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2006-09",
+          "endDate": "2010",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Takım Lideri",
+          "startDate": "2021-10",
+          "endDate": "2023-11",
+          "location": "İzmir",
+          "description": "- Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'in üzerine çıkarilmasi.\n- Agile/Scrum metodolojisiyle iki haftalik sprintlerde calisma"
+        },
+        {
+          "company": "Trendyol",
+          "position": "Yazilim Mimari",
+          "startDate": "2020-02",
+          "endDate": "2021-06",
+          "location": "Istanbul",
+          "description": "- TypeScript kullanarak mikroservis tabanli siparis yetim sisteminin calistirilmesi\n- Kotlin ile REST API'lerin tasarlanmasi ve calistirilmesi"
+        },
+        {
+          "company": "Obss",
+          "position": "Yazilim Mimari",
+          "startDate": "2016-09",
+          "endDate": "2019-12",
+          "location": "Kocaeli",
+          "description": "- Microservices ile CI/CD sureclerinin kurulmasi ve otomasyonu.\n- Docker tabanli web arayuzlerinin calistirilmesi\n- Mevcut sistemlerin Java altyapisina taasinasini ve performans iyilestirmeleri"
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazilim Geliştirici",
+          "startDate": "2013-09",
+          "endDate": "2016-04",
+          "location": "Ankara",
+          "description": "- Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi.\n- Go tabanli web arayuzlerinin calistirilmesi\n- Docker ile REST API'lerin tasarlanmasi ve calistirilmesi\n- Veritabanı sorgularinin optimize edilerek yanit surelerinin %40 azaltilmasi"
+        },
+        {
+          "company": "Mobven",
+          "position": "Jr. Yazilim Muhendisi",
+          "startDate": "2010-08",
+          "endDate": "2013-08",
+          "location": "Bursa",
+          "description": "- Mevcut sistemlerin Kotlin altyapisina taasinasini ve performans iyilestirmeleri.\n- Kod inceleme (code review) sureclerine katlim ve gencc gelisitircilere mentorluk"
+        },
+        {
+          "company": "Getir",
+          "position": "Stajyer Yazilim Geliştirici",
+          "startDate": "2008-06",
+          "endDate": "2008-07",
+          "location": "Ankara",
+          "description": "- Odem sistemleri entegrasyonlarinin calistirilmesi ve bakimi\n- Microservices kullanarak mikroservis tabanli siparis yetim sisteminin calistirilmesi\n- Canli ortamda yasanan hatalarin analizi ve giderilmesi\n- Microservices ile CI/CD sureclerinin kurulmasi ve otomasyonu"
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Yazilim Geliştirici",
+          "startDate": "2009-06",
+          "endDate": "2009-07",
+          "location": "Antalya",
+          "description": "- Agile/Scrum metodolojisiyle iki haftalik sprintlerde calisma\n- Muserte taleplerine yonelik yeni ozelliklerin analiz edilip hayata geceirilmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Duygu Koç\",\n    \"email\": \"duygu.koc@gmail.com\",\n    \"phone\": \"+90 532 746 39 25\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://www.linkedin.com/in/duygukoc\",\n      \"github.com/duygukoc\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Node.js\",\n    \"Java\",\n    \"Kubernetes\",\n    \"Kotlin\",\n    \"Linux\",\n    \"Docker\",\n    \"Microservices\",\n    \"TypeScript\",\n    \"Go\",\n    \"Etkili İletişim\",\n    \"Microsoft Office\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"Eki 2021\",\n      \"endDate\": \"Kas 2023\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'in üzerine çıkarilmasi.\\n- Agile/Scrum metodolojisiyle iki haftalik sprintlerde calisma\"\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazilim Mimari\",\n      \"startDate\": \"Sub 2020\",\n      \"endDate\": \"Haz 2021\",\n      \"location\": \"Istanbul\",\n      \"description\": \"- TypeScript kullanarak mikroservis tabanli siparis yetim sisteminin calistirilmesi\\n- Kotlin ile REST API'lerin tasarlanmasi ve calistirilmesi\"\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazilim Mimari\",\n      \"startDate\": \"Eyl 2016\",\n      \"endDate\": \"Ara 2019\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Microservices ile CI/CD sureclerinin kurulmasi ve otomasyonu.\\n- Docker tabanli web arayuzlerinin calistirilmesi\\n- Mevcut sistemlerin Java altyapisina taasinasini ve performans iyilestirmeleri\"\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazilim Geliştirici\",\n      \"startDate\": \"Eyl 2013\",\n      \"endDate\": \"Nis 2016\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi.\\n- Go tabanli web arayuzlerinin calistirilmesi\\n- Docker ile REST API'lerin tasarlanmasi ve calistirilmesi\\n- Veritabanı sorgularinin optimize edilerek yanit surelerinin %40 azaltilmasi\"\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Jr. Yazilim Muhendisi\",\n      \"startDate\": \"Agu 2010\",\n      \"endDate\": \"Agu 2013\",\n      \"location\": \"Bursa\",\n      \"description\": \"- Mevcut sistemlerin Kotlin altyapisina taasinasini ve performans iyilestirmeleri.\\n- Kod inceleme (code review) sureclerine katlim ve gencc gelisitircilere mentorluk\"\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Stajyer Yazilim Geliştirici\",\n      \"startDate\": \"Haz 2008\",\n      \"endDate\": \"Tem 2008\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Odem sistemleri entegrasyonlarinin calistirilmesi ve bakimi\\n- Microservices kullanarak mikroservis tabanli siparis yetim sisteminin calistirilmesi\\n- Canli ortamda yasanan hatalarin analizi ve giderilmesi\\n- Microservices ile CI/CD sureclerinin kurulmasi ve otomasyonu\"\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Yazilim Geliştirici\",\n      \"startDate\": \"Haz 2009\",\n      \"endDate\": \"Tem 2009\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Agile/Scrum metodolojisiyle iki haftalik sprintlerde calisma\\n- Muserte taleplerine yonelik yeni ozelliklerin analiz edilip hayata geceirilmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.85,
+    "education": 22.41,
+    "work": 35.76,
+    "total": 83.02
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 240,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 72,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 924,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

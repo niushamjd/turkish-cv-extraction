@@ -1,0 +1,98 @@
+{
+  "id": "cv_00_01951",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gökhan Uçar",
+        "email": "gokhan.ucar@gmail.com",
+        "phone": "05533191991",
+        "currentLocation": "Beşiktaş, İstanbul",
+        "headline": "Backend Geliştirici",
+        "links": [
+          "gokhan.ucar@gmail.com",
+          "linkedin.com/in/gokhanucar",
+          "gokhanucar.dev"
+        ]
+      },
+      "skills": [
+        "Go",
+        ".NET Core",
+        "REST API",
+        "RabbitMQ",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        },
+        {
+          "language": "Almanca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2020-09",
+          "endDate": "2024-06",
+          "gpa": "3.62 / 4.00"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Insider",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2024-09",
+          "endDate": "present",
+          "location": "",
+          "description": "- Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'in üzerine çıkarilmasi\n- .NET Core ile REST API'lerin tasarlanmasi ve geliştirilmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gökhan Uçar\",\n    \"email\": \"gokhan.ucar@gmail.com\",\n    \"phone\": \"05533191991\",\n    \"currentLocation\": \"Beşiktaş, İstanbul\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": [\n      \"gokhan.ucar@gmail.com\",\n      \"linkedin.com/in/gokhanucar\",\n      \"gokhanucar.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Go\",\n    \".NET Core\",\n    \"REST API\",\n    \"RabbitMQ\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"09/2020\",\n      \"endDate\": \"06/2024\",\n      \"gpa\": \"3.62 / 4.00\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"09/2024\",\n      \"endDate\": \"Present\",\n      \"location\": \"\",\n      \"description\": \"- Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'in üzerine çıkarilmasi\\n- .NET Core ile REST API'lerin tasarlanmasi ve geliştirilmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.48,
+    "education": 12.08,
+    "work": 12.23,
+    "total": 37.79
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 205,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 98,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 118,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

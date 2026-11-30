@@ -1,0 +1,143 @@
+{
+  "id": "cv_00_01767",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Özkan",
+        "email": "tolga.ozkan85@gmail.com",
+        "phone": "+90 537 982 64 98",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Power BI",
+        "Bütçeleme",
+        "VUK",
+        "SAP FI",
+        "Nakit Akış Yönetimi",
+        "Finansal Modelleme",
+        "UFRS",
+        "Excel",
+        "Logo Tiger",
+        "Netsis",
+        "SQL",
+        "Maliyet Muhasebesi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ozyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2011-06",
+          "endDate": "",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finans Müdürü",
+          "startDate": "2023-11",
+          "endDate": "present",
+          "location": "İzmir",
+          "description": "- Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\n- Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\n- Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi"
+        },
+        {
+          "company": "Halkbank",
+          "position": "Finans Müdürü",
+          "startDate": "2022-01",
+          "endDate": "2023-11",
+          "location": "Bursa",
+          "description": "- Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\n- Vergi beyannamelerinin hazırlanması ve mevzuat takibi\n- Yatırım projeleri için fizibite ve finansal modelleme çalışımları"
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2019-07",
+          "endDate": "2021-08",
+          "location": "Antalya",
+          "description": "- Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\n- Finansal Modelleme ile finansal raporların hazırlanması ve yönetime sunulması\n- Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi"
+        },
+        {
+          "company": "Halkbank",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2016-07",
+          "endDate": "2019-06",
+          "location": "Kocaeli",
+          "description": "- UFRS'ye uygun konsolide finansal tabloların hazırlanması\n- Vergi beyannamelerinin hazırlanması ve mevzuat takibi\n- Yatırım projeleri için fizibite ve finansal modelleme çalışımları."
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetim Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "Antalya",
+          "description": "- Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\n- Nakit akış tahminlerinin hazırlanması ve takibi\n- Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Özkan\",\n    \"email\": \"tolga.ozkan85@gmail.com\",\n    \"phone\": \"+90 537 982 64 98\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"Bütçeleme\",\n    \"VUK\",\n    \"SAP FI\",\n    \"Nakit Akış Yönetimi\",\n    \"Finansal Modelleme\",\n    \"UFRS\",\n    \"Excel\",\n    \"Logo Tiger\",\n    \"Netsis\",\n    \"SQL\",\n    \"Maliyet Muhasebesi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ozyeğin Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2011-06\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2023-11\",\n      \"endDate\": \"Devam ediyor\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\\n- Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\\n- Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\"\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2023-11\",\n      \"location\": \"Bursa\",\n      \"description\": \"- Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\\n- Vergi beyannamelerinin hazırlanması ve mevzuat takibi\\n- Yatırım projeleri için fizibite ve finansal modelleme çalışımları\"\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2019-07\",\n      \"endDate\": \"2021-08\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\\n- Finansal Modelleme ile finansal raporların hazırlanması ve yönetime sunulması\\n- Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\"\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2019-06\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- UFRS'ye uygun konsolide finansal tabloların hazırlanması\\n- Vergi beyannamelerinin hazırlanması ve mevzuat takibi\\n- Yatırım projeleri için fizibite ve finansal modelleme çalışımları.\"\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\\n- Nakit akış tahminlerinin hazırlanması ve takibi\\n- Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.68,
+    "education": 12.96,
+    "work": 19.83,
+    "total": 46.47
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 216,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 153,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 631,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

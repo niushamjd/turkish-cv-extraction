@@ -1,0 +1,106 @@
+{
+  "id": "cv_00_01014",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Fatma Uzun",
+        "email": "fatmauzun@gmail.com",
+        "phone": "05338876614",
+        "currentLocation": "İstanbul",
+        "headline": "1 yıllık deneyime sahip, dijital pazarlama alanında çalışan, takım çalışmasına yatkın ve sürekli öğrenmeye açık bir profesyonelim.",
+        "links": [
+          "www.linkedin.com/in/fatmauzun"
+        ]
+      },
+      "skills": [
+        "Adobe Photoshop",
+        "Google Analytics",
+        "HubSpot",
+        "Canva",
+        "E-posta Pazarlaması",
+        "Excel",
+        "Meta Ads",
+        "Google Ads",
+        "İçerik Pazarlaması",
+        "Marka Yönetimi",
+        "Hootsuite",
+        "CRM"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "major": "Teknik Bilimler Meslek Yüksekokulu",
+          "startDate": "2023-09",
+          "endDate": "2025-06",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Holding",
+          "position": "İçerik Editörü",
+          "startDate": "2025-08",
+          "endDate": "present",
+          "location": "",
+          "description": [
+            "Hootsuite kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu",
+            "Rakip analizi ve pazartaraştarmalarının yürütülmesi",
+            "Ajanslarla koordinasyon ve kreatif brief haziranması"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Fatma Uzun\",\n    \"email\": \"fatmauzun@gmail.com\",\n    \"phone\": \"05338876614\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"1 yıllık deneyime sahip, dijital pazarlama alanında çalışan, takım çalışmasına yatkın ve sürekli öğrenmeye açık bir profesyonelim.\",\n    \"links\": [\n      \"www.linkedin.com/in/fatmauzun\"\n    ]\n  },\n  \"skills\": [\n    \"Adobe Photoshop\",\n    \"Google Analytics\",\n    \"HubSpot\",\n    \"Canva\",\n    \"E-posta Pazarlaması\",\n    \"Excel\",\n    \"Meta Ads\",\n    \"Google Ads\",\n    \"İçerik Pazarlaması\",\n    \"Marka Yönetimi\",\n    \"Hootsuite\",\n    \"CRM\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"major\": \"Teknik Bilimler Meslek Yüksekokulu\",\n      \"startDate\": \"09/2023\",\n      \"endDate\": \"06/2025\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"08/2025\",\n      \"endDate\": \"günümüz\",\n      \"location\": \"\",\n      \"description\": [\n        \"Hootsuite kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\",\n        \"Rakip analizi ve pazartaraştarmalarının yürütülmesi\",\n        \"Ajanslarla koordinasyon ve kreatif brief haziranması\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 14.17,
+    "education": 11.96,
+    "work": 12.54,
+    "total": 38.67
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 254,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 87,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 137,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

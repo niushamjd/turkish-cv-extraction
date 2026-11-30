@@ -1,0 +1,121 @@
+{
+  "id": "cv_00_00650",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Okan Işık",
+        "email": "okanisik@gmail.com",
+        "phone": "+90 546 881 14 14",
+        "currentLocation": "İstanbul",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "https://linkedin.com/in/okanisik"
+        ]
+      },
+      "skills": [
+        "Flutter",
+        "TypeScript",
+        "REST API",
+        "MongoDB",
+        "C#",
+        "Node.js",
+        "RabbitMQ",
+        "Redis",
+        "Python",
+        "Kotlin",
+        "AWS",
+        "Linux"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2007-09",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Kocaeli Üniversitesi",
+          "position": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "location": "İstanbul",
+          "description": "Yazılım geliştirme alanında 14 yıldır çalışıyorum. Problem çözme, analitik düşünme ve iletişim becerilerim güçlüldür."
+        },
+        {
+          "company": "Ulağ Üniversitesi",
+          "position": "Bilgisayar Bilimleri",
+          "startDate": "2007-09",
+          "endDate": "2012-06",
+          "location": "Bursa",
+          "description": "Flutter\nTypeScript\nREST API\nMongoDB\nC#\nNode.js\nRabbitMQ\nRedis\nPython\nKotlin\nAWS\nLinux"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Okan Işık\",\n    \"email\": \"okanisik@gmail.com\",\n    \"phone\": \"+90 546 881 14 14\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"https://linkedin.com/in/okanisik\"\n    ]\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"TypeScript\",\n    \"REST API\",\n    \"MongoDB\",\n    \"C#\",\n    \"Node.js\",\n    \"RabbitMQ\",\n    \"Redis\",\n    \"Python\",\n    \"Kotlin\",\n    \"AWS\",\n    \"Linux\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09/2013\",\n      \"endDate\": \"06/2015\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"09/2007\",\n      \"endDate\": \"06/2012\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Kocaeli Üniversitesi\",\n      \"position\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09/2013\",\n      \"endDate\": \"06/2015\",\n      \"location\": \"İstanbul\",\n      \"description\": \"Yazılım geliştirme alanında 14 yıldır çalışıyorum. Problem çözme, analitik düşünme ve iletişim becerilerim güçlüldür.\"\n    },\n    {\n      \"company\": \"Ulağ Üniversitesi\",\n      \"position\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"09/2007\",\n      \"endDate\": \"06/2012\",\n      \"location\": \"Bursa\",\n      \"description\": \"Flutter\\nTypeScript\\nREST API\\nMongoDB\\nC#\\nNode.js\\nRabbitMQ\\nRedis\\nPython\\nKotlin\\nAWS\\nLinux\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.62,
+    "education": 13.23,
+    "work": 13.73,
+    "total": 40.58
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 214,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 171,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 218,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

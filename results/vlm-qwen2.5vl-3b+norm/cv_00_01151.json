@@ -1,0 +1,169 @@
+{
+  "id": "cv_00_01151",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Can Erkan",
+        "email": "can_erkan@gmail.com",
+        "phone": "05062571317",
+        "currentLocation": "Papara, İstanbul",
+        "headline": "",
+        "links": [
+          "https://github.com/canerkan",
+          "https://linkedin.com/in/canerkan"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Linux",
+        "Kubernetes",
+        "AWS",
+        "Docker",
+        "Flutter",
+        "Go",
+        "Swift"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Master",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2007-09",
+          "endDate": "2011-06",
+          "gpa": "90/100",
+          "location": ""
+        },
+        {
+          "school": "Trabzon Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "2006-06",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Papara, İstanbul",
+          "position": "Takım Lideri",
+          "startDate": "2022-05",
+          "endDate": "present",
+          "location": "İstanbul",
+          "description": [
+            "Canlı ortamda yaşanan hataların analizi ve giderilmesi",
+            "Mevcut sistemlerin AWS altyapisına taşınması ve performans iyileştirmeleri"
+          ]
+        },
+        {
+          "company": "Havelsan, Ankara",
+          "position": "Senior Backend Developer",
+          "startDate": "2019-04",
+          "endDate": "2022-03",
+          "location": "Ankara",
+          "description": [
+            "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı",
+            "Mevcut sistemlerin Go altyapisına taşınması ve performans iyileştirmeleri",
+            "Go ile REST API'lerin tasarlanması ve geliştirilmesi",
+            "Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerinde çıkarılması"
+          ]
+        },
+        {
+          "company": "Papara,İstanbul",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2016-02",
+          "endDate": "2019-03",
+          "location": "İstanbul",
+          "description": [
+            "Mevcut sistemlerin Linux altyapisına taşınması ve performans iyileştirmeleri",
+            "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması",
+            "Flutter ile REST API'lerin tasarlanması ve geliştirilmesi",
+            "Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerinde çıkarılması"
+          ]
+        },
+        {
+          "company": "Param, Antalya",
+          "position": "Backend Developer",
+          "startDate": "2014-06",
+          "endDate": "2016-01",
+          "location": "Antalya",
+          "description": [
+            "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk",
+            "Canlı ortamda yaşanan hataların analizi ve giderilmesi"
+          ]
+        },
+        {
+          "company": "Param, Antalya",
+          "position": "Backend Developer",
+          "startDate": "2012-02",
+          "endDate": "2014-06",
+          "location": "Antalya",
+          "description": [
+            "Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi",
+            "Swift ile CI/CD süreçlerinin kurulması ve otomasyonu",
+            "Agile/Scrum metodolojisile iki haftalık sprintlerde çalışma",
+            "Swift kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi",
+            "Spring Boot tabanlı web arayüzlerinin geliştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Can Erkan\",\n    \"email\": \"can_erkan@gmail.com\",\n    \"phone\": \"05062571317\",\n    \"currentLocation\": \"Papara, İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://github.com/canerkan\",\n      \"https://linkedin.com/in/canerkan\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Linux\",\n    \"Kubernetes\",\n    \"AWS\",\n    \"Docker\",\n    \"Flutter\",\n    \"Go\",\n    \"Swift\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Yükseklisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"90/100\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Trabzon Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2006-06\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Papara, İstanbul\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Canlı ortamda yaşanan hataların analizi ve giderilmesi\",\n        \"Mevcut sistemlerin AWS altyapisına taşınması ve performans iyileştirmeleri\"\n      ]\n    },\n    {\n      \"company\": \"Havelsan, Ankara\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2019-04\",\n      \"endDate\": \"2022-03\",\n      \"location\": \"Ankara\",\n      \"description\": [\n        \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\",\n        \"Mevcut sistemlerin Go altyapisına taşınması ve performans iyileştirmeleri\",\n        \"Go ile REST API'lerin tasarlanması ve geliştirilmesi\",\n        \"Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerinde çıkarılması\"\n      ]\n    },\n    {\n      \"company\": \"Papara,İstanbul\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2016-02\",\n      \"endDate\": \"2019-03\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Mevcut sistemlerin Linux altyapisına taşınması ve performans iyileştirmeleri\",\n        \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\",\n        \"Flutter ile REST API'lerin tasarlanması ve geliştirilmesi\",\n        \"Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerinde çıkarılması\"\n      ]\n    },\n    {\n      \"company\": \"Param, Antalya\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2014-06\",\n      \"endDate\": \"2016-01\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\",\n        \"Canlı ortamda yaşanan hataların analizi ve giderilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Param, Antalya\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2012-02\",\n      \"endDate\": \"2014-06\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\",\n        \"Swift ile CI/CD süreçlerinin kurulması ve otomasyonu\",\n        \"Agile/Scrum metodolojisile iki haftalık sprintlerde çalışma\",\n        \"Swift kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\",\n        \"Spring Boot tabanlı web arayüzlerinin geliştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.04,
+    "education": 14.16,
+    "work": 21.44,
+    "total": 48.64
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 172,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 239,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 743,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

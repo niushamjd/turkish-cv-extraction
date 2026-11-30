@@ -1,0 +1,112 @@
+{
+  "id": "cv_00_01136",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şeyma Yıldırım",
+        "email": "seyma.yildirim@yandex.com",
+        "phone": "0539-746-86-19",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "github.com/seymayildirim",
+          "linkedin.com/in/seymayildirim"
+        ]
+      },
+      "skills": [
+        "Swift",
+        "REST API",
+        "Microservices",
+        "Java",
+        "MongoDB",
+        "Linux",
+        "Proje Yönetimi",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2019-09",
+          "endDate": "2023-06",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Obs, Antalya",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2023-08",
+          "endDate": "present",
+          "location": "Antalya",
+          "description": "Devam Ediyor"
+        },
+        {
+          "company": "Turkcell Teknoloji, Ankara",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2022-07",
+          "endDate": "2022-08",
+          "location": "Ankara",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Şeyma Yıldırım\",\n    \"email\": \"seyma.yildirim@yandex.com\",\n    \"phone\": \"0539-746-86-19\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"github.com/seymayildirim\",\n      \"linkedin.com/in/seymayildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Swift\",\n    \"REST API\",\n    \"Microservices\",\n    \"Java\",\n    \"MongoDB\",\n    \"Linux\",\n    \"Proje Yönetimi\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2023-06\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Obs, Antalya\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"08.2023\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"description\": \"Devam Ediyor\"\n    },\n    {\n      \"company\": \"Turkcell Teknoloji, Ankara\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"07.2022\",\n      \"endDate\": \"08.2022\",\n      \"location\": \"Ankara\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 14.06,
+    "education": 11.94,
+    "work": 12.82,
+    "total": 38.82
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 242,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 86,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 156,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

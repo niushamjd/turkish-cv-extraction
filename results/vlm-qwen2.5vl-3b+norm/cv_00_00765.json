@@ -1,0 +1,132 @@
+{
+  "id": "cv_00_00765",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "GİZEM DOĞAN",
+        "email": "gizemdogan@outlook.com",
+        "phone": "+905054674865",
+        "currentLocation": "Kadıköy, İstanbul",
+        "headline": "Yazılım Geliştirme Alanında 17 Yıllık Profesyonel Deneyimi",
+        "links": []
+      },
+      "skills": [
+        "Problem Çözme",
+        "Analitik Düşünme",
+        "İletişim",
+        "Frontend Geliştirici",
+        "Jr. Yazılım Mühendisi",
+        "Stajyer",
+        "Kafka",
+        "Docker",
+        "Java",
+        "Spring Boot",
+        "Problem Çözme",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2010-09",
+          "endDate": "2012-06",
+          "gpa": "2.74/4.00",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "2.43/4.00",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2000-09",
+          "endDate": "2004-06",
+          "gpa": "",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Obs",
+          "position": "Frontend Geliştirici",
+          "startDate": "2012-08",
+          "endDate": "present",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Param",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2009-08",
+          "endDate": "2012-05",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2008-06",
+          "endDate": "2008-07",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"GİZEM DOĞAN\",\n    \"email\": \"gizemdogan@outlook.com\",\n    \"phone\": \"+905054674865\",\n    \"currentLocation\": \"Kadıköy, İstanbul\",\n    \"headline\": \"Yazılım Geliştirme Alanında 17 Yıllık Profesyonel Deneyimi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Problem Çözme\",\n    \"Analitik Düşünme\",\n    \"İletişim\",\n    \"Frontend Geliştirici\",\n    \"Jr. Yazılım Mühendisi\",\n    \"Stajyer\",\n    \"Kafka\",\n    \"Docker\",\n    \"Java\",\n    \"Spring Boot\",\n    \"Problem Çözme\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09.2010\",\n      \"endDate\": \"06.2012\",\n      \"gpa\": \"2.74/4.00\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"09.2005\",\n      \"endDate\": \"06.2009\",\n      \"gpa\": \"2.43/4.00\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"09.2000\",\n      \"endDate\": \"06.2004\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Obs\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"08.2012\",\n      \"endDate\": \"Devam Ediyor\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"08.2009\",\n      \"endDate\": \"05.2012\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06.2008\",\n      \"endDate\": \"07.2008\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.8,
+    "education": 14.62,
+    "work": 13.37,
+    "total": 41.79
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 229,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 272,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 195,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

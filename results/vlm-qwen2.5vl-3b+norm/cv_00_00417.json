@@ -1,0 +1,102 @@
+{
+  "id": "cv_00_00417",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Naz Özkan",
+        "email": "berk.ozkan52@gmail.com",
+        "phone": "0 (552) 147 19 63",
+        "currentLocation": "Antalya",
+        "headline": "",
+        "links": []
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "75/100",
+          "location": "Bursa"
+        },
+        {
+          "school": "Adana Fen Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2022",
+          "endDate": "",
+          "gpa": "",
+          "location": "Adana"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Uludağ Üniversitesi",
+          "position": "İşletme (Lisans)",
+          "startDate": "2023",
+          "endDate": "present",
+          "location": "Bursa",
+          "description": "Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. insan kaynakları alanında kariyerimi ilerletmek istiyorum."
+        },
+        {
+          "company": "Adana Fen Lisesi",
+          "position": "",
+          "startDate": "2022",
+          "endDate": "",
+          "location": "Adana",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Berk Naz Özkan\",\n    \"email\": \"berk.ozkan52@gmail.com\",\n    \"phone\": \"0 (552) 147 19 63\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"75/100\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Adana Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Adana\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Uludağ Üniversitesi\",\n      \"position\": \"İşletme (Lisans)\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"description\": \"Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. insan kaynakları alanında kariyerimi ilerletmek istiyorum.\"\n    },\n    {\n      \"company\": \"Adana Fen Lisesi\",\n      \"position\": \"\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"\",\n      \"location\": \"Adana\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.3,
+    "education": 12.86,
+    "work": 13.09,
+    "total": 38.25
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 118,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 143,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 164,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "cv_00_00749",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Yiğit Arslan",
+        "email": "yigit.arslan49@gmail.com",
+        "phone": "+90 544 228 99 77",
+        "currentLocation": "İstanbul",
+        "headline": "Üretim Mühendisi",
+        "links": [
+          "linkedin.com/in/yigitarslan"
+        ]
+      },
+      "skills": [
+        "Minitab",
+        "5S",
+        "ISO 9001",
+        "FMEA"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Japonca",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tofaş",
+          "position": "Kidemli Proje Mühendisi",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "location": "Antalya",
+          "description": ""
+        },
+        {
+          "company": "Şişecam",
+          "position": "Fabrika Müdürü",
+          "startDate": "2023-08",
+          "endDate": "2026-06",
+          "location": "İstanbul",
+          "description": "- Tedarikçi kalite denetimlerinin yapılması\n- 5S ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\n- Üretim hattında ISO 9001 çalışmalıyla verimliliğin %12 artırılması\n- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\n- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi"
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2021-08",
+          "endDate": "2023-04",
+          "location": "İzmir",
+          "description": "- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\n- Prototip üretimi ve test süreçlerinin koordinasyonu"
+        },
+        {
+          "company": "Kordsa",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2020-02",
+          "endDate": "2021-05",
+          "location": "Kocaeli",
+          "description": "- Üretim hattında Minitab çalışmalıyla verimliliğin %12 artırılması.\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması.\n- Minitab kullanılarak yapısal analizlerin gerçekleştirilmesi"
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Stajyer",
+          "startDate": "2018-06",
+          "endDate": "2018-07",
+          "location": "Antalya",
+          "description": "- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\n- Yeni üretim hattı kurulum projesinin yürütülmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Yiğit Arslan\",\n    \"email\": \"yigit.arslan49@gmail.com\",\n    \"phone\": \"+90 544 228 99 77\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/yigitarslan\"\n    ]\n  },\n  \"skills\": [\n    \"Minitab\",\n    \"5S\",\n    \"ISO 9001\",\n    \"FMEA\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"09/2015\",\n      \"endDate\": \"06/2019\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Kidemli Proje Mühendisi\",\n      \"startDate\": \"09/2026\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"08/2023\",\n      \"endDate\": \"06/2026\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Tedarikçi kalite denetimlerinin yapılması\\n- 5S ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\\n- Üretim hattında ISO 9001 çalışmalıyla verimliliğin %12 artırılması\\n- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\\n- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\"\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"08/2021\",\n      \"endDate\": \"04/2023\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\\n- Prototip üretimi ve test süreçlerinin koordinasyonu\"\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"02/2020\",\n      \"endDate\": \"05/2021\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Üretim hattında Minitab çalışmalıyla verimliliğin %12 artırılması.\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması.\\n- Minitab kullanılarak yapısal analizlerin gerçekleştirilmesi\"\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06/2018\",\n      \"endDate\": \"07/2018\",\n      \"location\": \"Antalya\",\n      \"description\": \"- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\\n- Yeni üretim hattı kurulum projesinin yürütülmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.52,
+    "education": 11.92,
+    "work": 19.08,
+    "total": 44.519999999999996
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 210,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 87,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 586,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

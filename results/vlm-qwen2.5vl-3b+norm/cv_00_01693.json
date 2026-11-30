@@ -1,0 +1,105 @@
+{
+  "id": "cv_00_01693",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cansu Erkan",
+        "email": "cansu.erkan@outlook.com",
+        "phone": "0 (536) 670 98 84",
+        "currentLocation": "Bursa",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/cansuerkan"
+        ]
+      },
+      "skills": [
+        "Eğitim ve Gelişim",
+        "Workday",
+        "İş Hukuku",
+        "SAP HR",
+        "Mülakat Teknikleri",
+        "LinkedIn Recruiter",
+        "Excel",
+        "Yetkinlik Bazlı Mülakat",
+        "İşe Alım",
+        "Performans Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Upper-Intermediate"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pikoloji",
+          "startDate": "2021",
+          "endDate": "2026",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Holding",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "present",
+          "endDate": "",
+          "location": "Bursa",
+          "description": [
+            "Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi",
+            "Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Cansu Erkan\",\n    \"email\": \"cansu.erkan@outlook.com\",\n    \"phone\": \"0 (536) 670 98 84\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/cansuerkan\"\n    ]\n  },\n  \"skills\": [\n    \"Eğitim ve Gelişim\",\n    \"Workday\",\n    \"İş Hukuku\",\n    \"SAP HR\",\n    \"Mülakat Teknikleri\",\n    \"LinkedIn Recruiter\",\n    \"Excel\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"İşe Alım\",\n    \"Performans Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-Intermediate\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Pikoloji\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2026-present\",\n      \"endDate\": \"\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi\",\n        \"Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.86,
+    "education": 11.82,
+    "work": 12.38,
+    "total": 38.06
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 230,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 77,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 122,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

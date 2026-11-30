@@ -1,0 +1,147 @@
+{
+  "id": "cv_00_01228",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Güneş",
+        "email": "gul.gunes10@gmail.com",
+        "phone": "05397311287",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "C#",
+        "Docker",
+        "Kafka",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu",
+          "degree": "",
+          "major": "",
+          "startDate": "2018-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Fen Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": "Tekirdağ"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Yazılım Mimarı",
+          "startDate": "2025-02",
+          "endDate": "present",
+          "location": "İzmir",
+          "description": [
+            "Agile/Scrum metodolojisiniyle iki haftalık sprintlerde çalışma",
+            "Docker kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi",
+            "Python ile REST API'lerin tasarlaması ve geliştirilmesi",
+            "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı",
+            "Canlı ortamda yaşanan hataların analizi ve giderilmesi"
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2021-01",
+          "endDate": "2024-11",
+          "location": "Bursa",
+          "description": [
+            "Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'in üzerine çıkarilmasi",
+            "Python tabanlı web arayüzlerinin geliştirilmesi",
+            "Docker ile CI/CD süreçlerinin kurulmasi ve otomasyonu"
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2018-07",
+          "endDate": "2018-08",
+          "location": "İstanbul",
+          "description": [
+            "Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi",
+            "Kafka kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi",
+            "Canlı ortamda yaşanan hataların analizi ve giderilmesi"
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Stajyer",
+          "startDate": "2019-06",
+          "endDate": "2019-07",
+          "location": "İstanbul",
+          "description": [
+            "Mevcut sistemlerin Python altyapısına taşınması ve performans iyileştirmeleri",
+            "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması",
+            "Docker ile REST API'lerin tasarlaması ve geliştirilmesi",
+            "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı",
+            "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gül Güneş\",\n    \"email\": \"gul.gunes10@gmail.com\",\n    \"phone\": \"05397311287\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"C#\",\n    \"Docker\",\n    \"Kafka\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"A1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"09/2018\",\n      \"endDate\": \"06/2020\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"09/2013\",\n      \"endDate\": \"06/2017\",\n      \"gpa\": \"\",\n      \"location\": \"Tekirdağ\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2025-02\",\n      \"endDate\": \"Present\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Agile/Scrum metodolojisiniyle iki haftalık sprintlerde çalışma\",\n        \"Docker kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\",\n        \"Python ile REST API'lerin tasarlaması ve geliştirilmesi\",\n        \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\",\n        \"Canlı ortamda yaşanan hataların analizi ve giderilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2024-11\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Birim ve entegrasyon testlerinin yazılması, kod kapsaminin %80'in üzerine çıkarilmasi\",\n        \"Python tabanlı web arayüzlerinin geliştirilmesi\",\n        \"Docker ile CI/CD süreçlerinin kurulmasi ve otomasyonu\"\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\",\n        \"Kafka kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\",\n        \"Canlı ortamda yaşanan hataların analizi ve giderilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2019-06\",\n      \"endDate\": \"2019-07\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Mevcut sistemlerin Python altyapısına taşınması ve performans iyileştirmeleri\",\n        \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\",\n        \"Docker ile REST API'lerin tasarlaması ve geliştirilmesi\",\n        \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\",\n        \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.78,
+    "education": 12.93,
+    "work": 20.05,
+    "total": 45.76
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 155,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 155,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 644,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

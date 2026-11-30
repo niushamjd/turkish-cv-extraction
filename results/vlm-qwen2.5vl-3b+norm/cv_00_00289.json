@@ -1,0 +1,130 @@
+{
+  "id": "cv_00_00289",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hülya Tekin",
+        "email": "hulya.tekin68@gmail.com",
+        "phone": "0530 503 64 26",
+        "currentLocation": "İzmir, Türkiye",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/hulyatekin"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Japonca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "location": "İzmir, Türkiye"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Selçuk Üniversitesi",
+          "position": "Makine Mühendisi",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "location": "",
+          "description": "- İş güvenliği ve güvenliği kurallarına uygun çalışma ortamının sağlanması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\n- Prototip üretimi ve test süreçlerinin koordinasyonu\n- Yeni üretim hati kurulum projesinin yürütülmesi."
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Fabrika Müdürü",
+          "startDate": "2016-07",
+          "endDate": "2018-03",
+          "location": "Antalya",
+          "description": "- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\n- Prototip üretimi ve test süreçlerinin koordinasyonu\n- Yeni üretim hati kurulum projesinin yürütülmesi."
+        },
+        {
+          "company": "Roketsan",
+          "position": "Kidemli Proje Mühendisi",
+          "startDate": "2013-01",
+          "endDate": "2016-01",
+          "location": "Kocaeli",
+          "description": "- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\n- AutoCAD ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması"
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Müdürü",
+          "startDate": "2009-09",
+          "endDate": "2012-10",
+          "location": "İzmir",
+          "description": "- Prototip üretimi ve test süreçlerinin koordinasyonu\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\n- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\n- Yeni üretim hati kurulum projesinin yürütülmesi."
+        },
+        {
+          "company": "Aselsan",
+          "position": "Makine Mühendisi",
+          "startDate": "2008-08",
+          "endDate": "2009-09",
+          "location": "İstanbul",
+          "description": "- GD&T kullanılarak yapısal analizlerin gerçekleştirilmesi\n- Tedarikçi kalite denetimlerinin yapılaması\n- AutoCAD ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\n- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması"
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Üretim Mühendisi",
+          "startDate": "2006-09",
+          "endDate": "2008-03",
+          "location": "Antalya",
+          "description": "- Üretim hatinda 5S çalışmalaryla verimlilgin %12 artirilmasi\n- Yeni üretim hati kurulum projesinin yurutulmesi\n- Kalite problemlerinin kök neden analizi (8D) ile cozulmesi."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hülya Tekin\",\n    \"email\": \"hulya.tekin68@gmail.com\",\n    \"phone\": \"0530 503 64 26\",\n    \"currentLocation\": \"İzmir, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/hulyatekin\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"A1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"09/2002\",\n      \"endDate\": \"06/2006\",\n      \"location\": \"İzmir, Türkiye\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Selçuk Üniversitesi\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"09/2002\",\n      \"endDate\": \"06/2006\",\n      \"location\": \"\",\n      \"description\": \"- İş güvenliği ve güvenliği kurallarına uygun çalışma ortamının sağlanması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\\n- Prototip üretimi ve test süreçlerinin koordinasyonu\\n- Yeni üretim hati kurulum projesinin yürütülmesi.\"\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"07/2016\",\n      \"endDate\": \"03/2018\",\n      \"location\": \"Antalya\",\n      \"description\": \"- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\\n- Prototip üretimi ve test süreçlerinin koordinasyonu\\n- Yeni üretim hati kurulum projesinin yürütülmesi.\"\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kidemli Proje Mühendisi\",\n      \"startDate\": \"01/2013\",\n      \"endDate\": \"01/2016\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\\n- AutoCAD ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\"\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"09/2009\",\n      \"endDate\": \"10/2012\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Prototip üretimi ve test süreçlerinin koordinasyonu\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\\n- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\\n- Yeni üretim hati kurulum projesinin yürütülmesi.\"\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"08/2008\",\n      \"endDate\": \"09/2009\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- GD&T kullanılarak yapısal analizlerin gerçekleştirilmesi\\n- Tedarikçi kalite denetimlerinin yapılaması\\n- AutoCAD ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\\n- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\"\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"09/2006\",\n      \"endDate\": \"03/2008\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Üretim hatinda 5S çalışmalaryla verimlilgin %12 artirilmasi\\n- Yeni üretim hati kurulum projesinin yurutulmesi\\n- Kalite problemlerinin kök neden analizi (8D) ile cozulmesi.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.61,
+    "education": 22.77,
+    "work": 34.47,
+    "total": 80.85
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 154,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 87,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 833,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

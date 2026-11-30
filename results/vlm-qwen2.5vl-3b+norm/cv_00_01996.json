@@ -1,0 +1,134 @@
+{
+  "id": "cv_00_01996",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Şimşek",
+        "email": "eren.simsek@yandex.com",
+        "phone": "0546-589-54-70",
+        "currentLocation": "Beşiktaş / İstanbul",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/erensimsek"
+        ]
+      },
+      "skills": [
+        "Google Ads",
+        "CRM",
+        "Google Analytics",
+        "HubSpot",
+        "Hootsuite",
+        "Canva",
+        "Excel",
+        "Adobe Photoshop",
+        "Marka Yönetimi",
+        "SEO"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "84/100",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2025-02",
+          "endDate": "present",
+          "location": "",
+          "description": "- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi"
+        },
+        {
+          "company": "Koton",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2022-12",
+          "endDate": "2024-12",
+          "location": "",
+          "description": "- Influencer iş birliklerinin yürütülmesi.\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması.\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması"
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2018-08",
+          "endDate": "2022-07",
+          "location": "",
+          "description": "- Organik trafiğin bir yılda %60 artırılması.\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\n- Influencer iş birliklerinin yürütülmesi\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması"
+        },
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2014-02",
+          "endDate": "2018-02",
+          "location": "",
+          "description": "- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\n- Rakip analizi ve pazar araştırmalarının yürütülmesi"
+        },
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Stajeri",
+          "startDate": "2012-06",
+          "endDate": "2012-08",
+          "location": "",
+          "description": "- Hootsuite ile web sitesi trafiğinin analiz edilip raporlanması\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\n- Google Analytics kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Eren Şimşek\",\n    \"email\": \"eren.simsek@yandex.com\",\n    \"phone\": \"0546-589-54-70\",\n    \"currentLocation\": \"Beşiktaş / İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/erensimsek\"\n    ]\n  },\n  \"skills\": [\n    \"Google Ads\",\n    \"CRM\",\n    \"Google Analytics\",\n    \"HubSpot\",\n    \"Hootsuite\",\n    \"Canva\",\n    \"Excel\",\n    \"Adobe Photoshop\",\n    \"Marka Yönetimi\",\n    \"SEO\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Önlisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"09/2011\",\n      \"endDate\": \"06/2013\",\n      \"gpa\": \"84/100\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"02/2025\",\n      \"endDate\": \"Günümüz\",\n      \"location\": \"\",\n      \"description\": \"- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\"\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"12/2022\",\n      \"endDate\": \"12/2024\",\n      \"location\": \"\",\n      \"description\": \"- Influencer iş birliklerinin yürütülmesi.\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması.\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\"\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"08/2018\",\n      \"endDate\": \"07/2022\",\n      \"location\": \"\",\n      \"description\": \"- Organik trafiğin bir yılda %60 artırılması.\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\\n- Influencer iş birliklerinin yürütülmesi\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\"\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"02/2014\",\n      \"endDate\": \"02/2018\",\n      \"location\": \"\",\n      \"description\": \"- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\"\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Stajeri\",\n      \"startDate\": \"06/2012\",\n      \"endDate\": \"08/2012\",\n      \"location\": \"\",\n      \"description\": \"- Hootsuite ile web sitesi trafiğinin analiz edilip raporlanması\\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\\n- Google Analytics kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.39,
+    "education": 12.22,
+    "work": 18.97,
+    "total": 44.58
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 203,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 108,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 581,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

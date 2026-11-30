@@ -1,0 +1,104 @@
+{
+  "id": "cv_00_00184",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Erdoğan",
+        "email": "pinar.erdogan39@hotmail.com",
+        "phone": "0 (533) 880 95 61",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "https://github.com/pinarerdogan",
+          "https://www.linkedin.com/in/pinarerdogan"
+        ]
+      },
+      "skills": [
+        "Git",
+        "RabbitMQ",
+        "Linux",
+        "Python",
+        "JavaScript",
+        "Microservices",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        },
+        {
+          "language": "İspanyolca",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Universitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "91",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Üniversitesi",
+          "position": "Lisans - Bilgisayar Bilimleri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "location": "İstanbul",
+          "description": "Not Ortalaması: 91"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Pınar Erdoğan\",\n    \"email\": \"pinar.erdogan39@hotmail.com\",\n    \"phone\": \"0 (533) 880 95 61\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://github.com/pinarerdogan\",\n      \"https://www.linkedin.com/in/pinarerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Git\",\n    \"RabbitMQ\",\n    \"Linux\",\n    \"Python\",\n    \"JavaScript\",\n    \"Microservices\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Universitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"91\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Üniversitesi\",\n      \"position\": \"Lisans - Bilgisayar Bilimleri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"location\": \"İstanbul\",\n      \"description\": \"Not Ortalaması: 91\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.99,
+    "education": 12.4,
+    "work": 12.05,
+    "total": 38.44
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 218,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 94,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 92,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

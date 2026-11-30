@@ -1,0 +1,156 @@
+{
+  "id": "cv_00_01068",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cansu Güler",
+        "email": "cansuguler84outlook.com",
+        "phone": "0532-171-26-45",
+        "currentLocation": "Samsun / Türkiye",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/cansuguler",
+          "cansuguler.com"
+        ]
+      },
+      "skills": [
+        "Spark",
+        "BigQuery",
+        "Power BI",
+        "SQL",
+        "Tableau",
+        "Python",
+        "Looker",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2019-03",
+          "endDate": "2023-03",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Master",
+          "major": "İstatistik",
+          "startDate": "2024-03",
+          "endDate": "2026-03",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Pegasus Hava Yolları",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2025",
+          "endDate": "2025",
+          "location": "",
+          "description": [
+            "Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörüü sağlanması",
+            "Veri kalitesi kontrollerinin otomatikleştirilmesi",
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması"
+          ]
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Veri Mühendisi",
+          "startDate": "2023",
+          "endDate": "2024",
+          "location": "",
+          "description": [
+            "Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörüü sağlanması",
+            "Türkçe metinler için SQL tabanlı duygü analizi modeli geliştirilmesi",
+            "SQL ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı"
+          ]
+        },
+        {
+          "company": "Migros",
+          "position": "Stajyer",
+          "startDate": "2021",
+          "endDate": "2021",
+          "location": "",
+          "description": [
+            "Spark ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı",
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı",
+            "Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi",
+            "Tableau ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi"
+          ]
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Stajyer",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "",
+          "description": [
+            "Python kullanılarak yönetime yönelik haftalık raporların ve dashboardların hazırlanması",
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması",
+            "Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi",
+            "Veri kalitesi kontrollerinin otomatikleştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Cansu Güler\",\n    \"email\": \"cansuguler84outlook.com\",\n    \"phone\": \"0532-171-26-45\",\n    \"currentLocation\": \"Samsun / Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/cansuguler\",\n      \"cansuguler.com\"\n    ]\n  },\n  \"skills\": [\n    \"Spark\",\n    \"BigQuery\",\n    \"Power BI\",\n    \"SQL\",\n    \"Tableau\",\n    \"Python\",\n    \"Looker\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2019-03\",\n      \"endDate\": \"2023-03\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2024-03\",\n      \"endDate\": \"2026-03\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Pegasus Hava Yolları\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"Devam ediyor\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"description\": [\n        \"Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörüü sağlanması\",\n        \"Veri kalitesi kontrollerinin otomatikleştirilmesi\",\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\"\n      ]\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"description\": [\n        \"Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörüü sağlanması\",\n        \"Türkçe metinler için SQL tabanlı duygü analizi modeli geliştirilmesi\",\n        \"SQL ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı\"\n      ]\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"description\": [\n        \"Spark ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı\",\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\",\n        \"Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi\",\n        \"Tableau ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"description\": [\n        \"Python kullanılarak yönetime yönelik haftalık raporların ve dashboardların hazırlanması\",\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\",\n        \"Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\",\n        \"Veri kalitesi kontrollerinin otomatikleştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.71,
+    "education": 23.69,
+    "work": 31.02,
+    "total": 78.42
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 177,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 159,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 626,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

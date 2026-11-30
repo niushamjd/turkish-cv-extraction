@@ -129,3 +129,26 @@ Setup: `mlx-community/Qwen2.5-VL-3B-Instruct-4bit` via mlx-vlm 0.8.1 on an M1 Pr
 Interpretation: the 3B VLM extracts the right text but ignores the output conventions, which is what task-specific fine-tuning should fix. A cheap follow-up is rule-based post-normalization of dates and degrees, to separate reading errors from formatting errors.
 
 **Evaluation fix found with these results:** fields of predicted entries with no gold match were counted as hallucinations, giving meaningless rates like 100% for `education.school`. They now count only as FP (and in `#entries`); the hallucination rate covers fields the CV leaves empty. F1 is unaffected; overall hallucination rate 23.3% -> 17.5%.
+
+### 6b. Rule-based post-normalization of dates and degrees
+
+`postprocess.py` rewrites only the format of values the model already extracted: dates to `YYYY-MM` / `YYYY` / `present` (Turkish full and short month names, ASCII-folded spellings, `MM/YYYY`, `MM.YYYY`, `DD/MM/YYYY`, "Halen"/"Devam ediyor"/"Günümüz"; a lone year in "Yaz 2025" is kept as the year), degrees to the schema labels ("Yüksek Lisans"/"MBA" -> Master, "Önlisans" -> Associate, "Lisans" -> Bachelor, "Lise" -> HighSchool, "Doktora" -> PhD; checked in that order since several contain "lisans"). Unrecognized values are left unchanged. Scored as a separate method (`results/vlm-qwen2.5vl-3b+norm/`) so raw and cleaned numbers are both reported.
+
+| | raw | +norm |
+|---|---|---|
+| education.degree | 0.00 | 0.79 |
+| education start / end date | 0.24-0.43 | 0.83 / 0.79 |
+| work start / end date | 0.24-0.43 | 0.80 / 0.82 |
+| education | 0.544 | 0.817 |
+| work | 0.623 | 0.835 |
+| **overall** | **0.678** | **0.832** (P 0.849, R 0.815) |
+
+So most of the education/work gap was formatting, not reading. The remaining date errors are model errors that no rule can fix: a month invented when only the year is printed (often "-01" or "-12"), wrong years, start/end swapped. The hallucination rate is unchanged (17.5%), as expected. Rules like these are brittle on unseen formats, which is the argument for fine-tuning rather than ever-longer rule lists.
+
+## 7. First real CVs (4, anonymized, in `data/real/`, git-ignored)
+
+All four are digital PDFs (no OCR needed): 1, 1, 3 and 3 pages. First look at text extraction:
+
+- **Fix:** Word's Symbol-font bullets come out as private-use glyphs (U+F0B7) on their own line: 27 junk lines in one CV. `page_lines` now drops lines consisting only of such icons (106 -> 79 lines). The frozen benchmark lines are unchanged (checked on all 100 test CVs).
+- **Reading-order failure** on a two-column CV (left: experience, right: education/skills/projects): XY-cut interleaves the columns, e.g. the "EĞİTİM" heading lands between two experience bullets. Not yet fixed. Synthetic layouts did not have this column structure, so this is an argument for real CVs in the test set.
+- **Formats not in the generator:** Europass layout, dates as `DD/MM/YYYY` ("01/02/2022 – 01/07/2022"), seasons and durations instead of dates ("Yaz 2025", "4 yıl"), an open range written "EKİ 2024-", academic sections (thesis, conference talks). Worth adding to the synthetic generator.

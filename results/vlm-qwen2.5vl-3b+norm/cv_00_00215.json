@@ -1,0 +1,117 @@
+{
+  "id": "cv_00_00215",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": null,
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bilgisayar Programcılığı",
+          "major": "Önlisans",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "2.58",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Senior Backend Developer",
+          "startDate": "2020-11",
+          "endDate": "2024-10",
+          "location": "",
+          "description": "- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk"
+        },
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2017-07",
+          "endDate": "2020-08",
+          "location": "",
+          "description": "- SQL kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\n- Mevcut sistemlerin Go altyapısına taşınması ve performans iyileştirmeleri.\n- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma"
+        },
+        {
+          "company": "Mobven",
+          "position": "Takım Lideri",
+          "startDate": "2014-12",
+          "endDate": "2017-07",
+          "location": "",
+          "description": "- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Docker tabanlı web arayüzlerinin geliştirilmesi"
+        },
+        {
+          "company": "Param",
+          "position": "Backend Developer",
+          "startDate": "2011-09",
+          "endDate": "2014-07",
+          "location": "",
+          "description": "- Go ile CI/CD süreçlerinin kuruluması ve otomasyonu\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Docker kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi"
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2009-02",
+          "endDate": "2011-03",
+          "location": "",
+          "description": "- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi"
+        },
+        {
+          "company": "Obs",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2006-07",
+          "endDate": "2006-08",
+          "location": "",
+          "description": "- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\n- SQL tabanlı web arayüzlerinin geliştirilmesi\n- Kubernetes kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Mevcut sistemlerin Spring Boot altyapısına taşınması ve performans iyileştirmeleri\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi"
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2007-07",
+          "endDate": "2007-09",
+          "location": "",
+          "description": "- Kubernetes ile REST API'lerin tasarılanması ve geliştirilmesi\n- Docker ile CI/CD süreçlerinin kuruluması ve otomasyonu\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ali Kara\",\n    \"email\": \"akara@yandex.com\",\n    \"phone\": \"0535 753 12 55\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/aliikara\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"SQL\",\n    \"Linux\",\n    \"Python\",\n    \".NET Core\",\n    \"Kafka\",\n    \"TypeScript\",\n    \"Spring\",\n    \"Boot\",\n    \"Go\",\n    \"Microservices\",\n    \"Git\",\n    \"Kubernetes\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İleri\",\n     ",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bilgisayar Programcılığı\",\n      \"major\": \"Önlisans\",\n      \"startDate\": \"09/2001\",\n      \"endDate\": \"06/2005\",\n      \"gpa\": \"2.58\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"11/2020\",\n      \"endDate\": \"10/2024\",\n      \"location\": \"\",\n      \"description\": \"- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\"\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"07/2017\",\n      \"endDate\": \"08/2020\",\n      \"location\": \"\",\n      \"description\": \"- SQL kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\\n- Mevcut sistemlerin Go altyapısına taşınması ve performans iyileştirmeleri.\\n- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\"\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"12/2014\",\n      \"endDate\": \"07/2017\",\n      \"location\": \"\",\n      \"description\": \"- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Docker tabanlı web arayüzlerinin geliştirilmesi\"\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"09/2011\",\n      \"endDate\": \"07/2014\",\n      \"location\": \"\",\n      \"description\": \"- Go ile CI/CD süreçlerinin kuruluması ve otomasyonu\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Docker kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\"\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"02/2009\",\n      \"endDate\": \"03/2011\",\n      \"location\": \"\",\n      \"description\": \"- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\"\n    },\n    {\n      \"company\": \"Obs\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"07/2006\",\n      \"endDate\": \"08/2006\",\n      \"location\": \"\",\n      \"description\": \"- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\\n- SQL tabanlı web arayüzlerinin geliştirilmesi\\n- Kubernetes kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Mevcut sistemlerin Spring Boot altyapısına taşınması ve performans iyileştirmeleri\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\"\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"07/2007\",\n      \"endDate\": \"09/2007\",\n      \"location\": \"\",\n      \"description\": \"- Kubernetes ile REST API'lerin tasarılanması ve geliştirilmesi\\n- Docker ile CI/CD süreçlerinin kuruluması ve otomasyonu\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 53.72,
+    "education": 23.18,
+    "work": 37.0,
+    "total": 113.9
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 2048,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": true
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 97,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 962,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

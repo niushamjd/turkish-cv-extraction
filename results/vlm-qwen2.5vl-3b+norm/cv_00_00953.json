@@ -1,0 +1,169 @@
+{
+  "id": "cv_00_00953",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gizem Kara",
+        "email": "gizem.kara14@hotmail.com",
+        "phone": "0506-195-41-43",
+        "currentLocation": "Ankara",
+        "headline": "Backend Geliştirici",
+        "links": [
+          "https://github.com/gizemkara"
+        ]
+      },
+      "skills": [
+        "Docker",
+        "Linux",
+        "Redis",
+        "C#",
+        "SQL",
+        "TypeScript",
+        "PostgreSQL",
+        "Java",
+        "Node.js",
+        "AWS",
+        "Go",
+        "Microservices"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        },
+        {
+          "language": "Almanca",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Çakır Anadolu Lisesi",
+          "degree": "",
+          "major": "Lise",
+          "startDate": "2000-09",
+          "endDate": "2004-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Backend Developer",
+          "startDate": "2009-02",
+          "endDate": "2011-08",
+          "location": "Ankara",
+          "description": [
+            "Microservices kullanarak mikroservis tabanlı sipariş yönetim sistemini geliştirilmesi.",
+            "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk"
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2007-06",
+          "endDate": "2007-07",
+          "location": "Antalya",
+          "description": [
+            "Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi",
+            "SQL ile REST API'lerin tasarlanmasi ve geliştirilmesi",
+            "Mevcut sistemlerin Microservices altyapisina taşinmasi ve performans iyileştirmeleri",
+            "Canlı ortamda yasanan hatalarin analizi ve giderilmesi",
+            "Agile/Scrum metodolojisyle iki haftalik sprintlerde calisma."
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Mimar",
+          "startDate": "2012-09",
+          "endDate": "2013-05",
+          "location": "Kocaeli",
+          "description": [
+            "Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi",
+            "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi",
+            "Canlı ortamda yasanan hatalarin analizi ve giderilmesi"
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2011-10",
+          "endDate": "2012-06",
+          "location": "Kocaeli",
+          "description": [
+            "SQL tabanlı web arayüzlerinin geliştirilmesi",
+            "Java ile CI/CD süreçlerinin kurulmasi ve otomasyonu",
+            "Veritabanı sorgularının optimize edilerek yaniit surlerinin %40 azaltilmasi"
+          ]
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Mimar",
+          "startDate": "2013-06",
+          "endDate": "2016-10",
+          "location": "İstanbul",
+          "description": [
+            "C# ile CI/CD süreçlerinin kurulmasi ve otomasyonu",
+            "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk",
+            "Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi",
+            "Redis kullanarak mikroservis tabanlı sipariş yönetim sistemini geliştirilmesi"
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Kidemli Yazılım Mühendisi",
+          "startDate": "2016-11",
+          "endDate": "2019-11",
+          "location": "Kocaeli",
+          "description": [
+            "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi",
+            "Node.js kullanarak mikroservis tabanlı sipariş yönetim sistemini geliştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gizem Kara\",\n    \"email\": \"gizem.kara14@hotmail.com\",\n    \"phone\": \"0506-195-41-43\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": [\n      \"https://github.com/gizemkara\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"Linux\",\n    \"Redis\",\n    \"C#\",\n    \"SQL\",\n    \"TypeScript\",\n    \"PostgreSQL\",\n    \"Java\",\n    \"Node.js\",\n    \"AWS\",\n    \"Go\",\n    \"Microservices\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Çakır Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"Lise\",\n      \"startDate\": \"Eyl 2000\",\n      \"endDate\": \"Haz 2004\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"Şub 2009\",\n      \"endDate\": \"Ağu 2011\",\n      \"location\": \"Ankara\",\n      \"description\": [\n        \"Microservices kullanarak mikroservis tabanlı sipariş yönetim sistemini geliştirilmesi.\",\n        \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\"\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"Haz 2007\",\n      \"endDate\": \"Tem 2007\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\",\n        \"SQL ile REST API'lerin tasarlanmasi ve geliştirilmesi\",\n        \"Mevcut sistemlerin Microservices altyapisina taşinmasi ve performans iyileştirmeleri\",\n        \"Canlı ortamda yasanan hatalarin analizi ve giderilmesi\",\n        \"Agile/Scrum metodolojisyle iki haftalik sprintlerde calisma.\"\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Mimar\",\n      \"startDate\": \"Eyl 2012\",\n      \"endDate\": \"May 2013\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\",\n        \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi\",\n        \"Canlı ortamda yasanan hatalarin analizi ve giderilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"Eki 2011\",\n      \"endDate\": \"Haz 2012\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"SQL tabanlı web arayüzlerinin geliştirilmesi\",\n        \"Java ile CI/CD süreçlerinin kurulmasi ve otomasyonu\",\n        \"Veritabanı sorgularının optimize edilerek yaniit surlerinin %40 azaltilmasi\"\n      ]\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Mimar\",\n      \"startDate\": \"Haz 2013\",\n      \"endDate\": \"Eki 2016\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"C# ile CI/CD süreçlerinin kurulmasi ve otomasyonu\",\n        \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\",\n        \"Birim ve entegrasyon testlerinin yazilmasi, kod kapsaminin %80'in üzerine çıkarilmasi\",\n        \"Redis kullanarak mikroservis tabanlı sipariş yönetim sistemini geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Kidemli Yazılım Mühendisi\",\n      \"startDate\": \"Kas 2016\",\n      \"endDate\": \"Kas 2019\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi\",\n        \"Node.js kullanarak mikroservis tabanlı sipariş yönetim sistemini geliştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.2,
+    "education": 22.49,
+    "work": 35.5,
+    "total": 82.19
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 210,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 82,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 877,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

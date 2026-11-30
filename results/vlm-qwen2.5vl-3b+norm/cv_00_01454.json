@@ -1,0 +1,137 @@
+{
+  "id": "cv_00_01454",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Uğur Ateş",
+        "email": "uates@gmail.com",
+        "phone": "0 (544) 817 60 30",
+        "currentLocation": "Ankara",
+        "headline": "Finansal Analist",
+        "links": [
+          "linkedin.com/in/ugurates"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Master",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2024-09",
+          "endDate": "2026-06",
+          "gpa": "3.45/4",
+          "location": "Ankara"
+        },
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Uluslararası Ticaret ve Finansman",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": "Trabzon"
+        },
+        {
+          "school": "Erkan Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2014-09",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": "Konya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2025-05",
+          "endDate": "2025-05",
+          "location": "Bursa",
+          "description": [
+            "SQL ile finansal raporların hazırlanması ve yönetimine sunulması",
+            "Nakit akış tahminlerinin hazırlanması ve takibi"
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Finansal Analist",
+          "startDate": "2022-07",
+          "endDate": "2025-03",
+          "location": "Bursa",
+          "description": [
+            "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları",
+            "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi",
+            "UFRS'ye uygun konsolide finansal tabloların hazırlanması",
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+            "Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma"
+          ]
+        },
+        {
+          "company": "Vakıfbank",
+          "position": "Denetim Stajyeri",
+          "startDate": "2021-07",
+          "endDate": "2021-07",
+          "location": "Kocaeli",
+          "description": [
+            "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+            "Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Uğur Ateş\",\n    \"email\": \"uates@gmail.com\",\n    \"phone\": \"0 (544) 817 60 30\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": [\n      \"linkedin.com/in/ugurates\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"3.45/4\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Uluslararası Ticaret ve Finansman\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"Trabzon\"\n    },\n    {\n      \"school\": \"Erkan Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2025-05\",\n      \"endDate\": \"2025-05\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"SQL ile finansal raporların hazırlanması ve yönetimine sunulması\",\n        \"Nakit akış tahminlerinin hazırlanması ve takibi\"\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2022-07\",\n      \"endDate\": \"2025-03\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\",\n        \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\",\n        \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\",\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n        \"Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\"\n      ]\n    },\n    {\n      \"company\": \"Vakıfbank\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2021-07\",\n      \"endDate\": \"2021-07\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n        \"Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.47,
+    "education": 14.87,
+    "work": 16.63,
+    "total": 44.97
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 149,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 255,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 404,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

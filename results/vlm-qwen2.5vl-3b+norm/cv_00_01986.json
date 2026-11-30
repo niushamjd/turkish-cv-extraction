@@ -1,0 +1,171 @@
+{
+  "id": "cv_00_01986",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Guler",
+        "email": "ali_guler@gmail.com",
+        "phone": "+90 538 410 35 64",
+        "currentLocation": "Ankara",
+        "headline": "Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. üretim ve mühendislik alanında kariyerimi ilerletmek istiyorum.",
+        "links": [
+          "https://linkedin.com/in/aliaguler"
+        ]
+      },
+      "skills": [
+        "MATLAB",
+        "AutoCAD",
+        "CATIA",
+        "Lean Manufacturing",
+        "ISO 9001",
+        "Minitab",
+        "Kaizen"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kayseri Fen Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "1999-09",
+          "endDate": "2003-06",
+          "gpa": "",
+          "location": "Kayseri"
+        },
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Otomotiv Mühendisliği",
+          "startDate": "2003-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "TUSAŞ",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2021-01",
+          "endDate": "2025-01",
+          "location": "İstanbul",
+          "description": [
+            "MATLAB kullanılarak yapısal analizlerin gerçekleştirilmesi",
+            "Prototip üretimi ve test süreçlerinin koordinasyonu",
+            "Kalite problemlerinin kök neden analizi (8D) ile çözülmesi"
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2017-03",
+          "endDate": "2020-12",
+          "location": "Kocaeli",
+          "description": [
+            "Yeni üretim hatı kurulum projesinin yürütülmesi",
+            "Tedarikçi kalite denetimlerinin yapılması",
+            "AutoCAD kullanılarak yapısal analizlerin gerçekleştirilmesi"
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Üretim Müdürü",
+          "startDate": "2014-04",
+          "endDate": "2016-11",
+          "location": "Bursa",
+          "description": [
+            "Yeni üretim hatı kurulum projesinin yürütülmesi",
+            "ISO 9001 kullanılarak yapısal analizlerin gerçekleştirilmesi"
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Proses Mühendisi",
+          "startDate": "2010-07",
+          "endDate": "2014-04",
+          "location": "İzmir",
+          "description": [
+            "Prototip üretimi ve test süreçlerinin koordinasyonu",
+            "MATLAB kullanılarak yapısal analizlerin gerçekleştirilmesi",
+            "Tedarikçi kalite denetimlerinin yapılması",
+            "Kalite problemlerinin kök neden analizi (8D) ile çözülmesi"
+          ]
+        },
+        {
+          "company": "Roketsan",
+          "position": "Proses Mühendisi",
+          "startDate": "2008-11",
+          "endDate": "2010-06",
+          "location": "İzmir",
+          "description": [
+            "İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması",
+            "Yeni üretim hatı kurulum projesinin yürütülmesi",
+            "CATIA ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması",
+            "İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması",
+            "Yeni üretim hatı kurulum projesinin yürütülmesi",
+            "CATIA ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması"
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Stajyeri",
+          "startDate": "2007-06",
+          "endDate": "2007-08",
+          "location": "Bursa",
+          "description": [
+            "Tedarikçi kalite denetimlerinin yapılması",
+            "Bakım planlarının hazırlanması ve arıza sürelerinin azaltılması",
+            "Kalite problemlerinin kök neden analizi (8D) ile çözülmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ali Guler\",\n    \"email\": \"ali_guler@gmail.com\",\n    \"phone\": \"+90 538 410 35 64\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. üretim ve mühendislik alanında kariyerimi ilerletmek istiyorum.\",\n    \"links\": [\n      \"https://linkedin.com/in/aliaguler\"\n    ]\n  },\n  \"skills\": [\n    \"MATLAB\",\n    \"AutoCAD\",\n    \"CATIA\",\n    \"Lean Manufacturing\",\n    \"ISO 9001\",\n    \"Minitab\",\n    \"Kaizen\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Kayseri Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"09/1999\",\n      \"endDate\": \"06/2003\",\n      \"gpa\": \"\",\n      \"location\": \"Kayseri\"\n    },\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Otomotiv Mühendisliği\",\n      \"startDate\": \"09/2003\",\n      \"endDate\": \"06/2008\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"01/2021\",\n      \"endDate\": \"01/2025\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"MATLAB kullanılarak yapısal analizlerin gerçekleştirilmesi\",\n        \"Prototip üretimi ve test süreçlerinin koordinasyonu\",\n        \"Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\"\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"03/2017\",\n      \"endDate\": \"12/2020\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"Yeni üretim hatı kurulum projesinin yürütülmesi\",\n        \"Tedarikçi kalite denetimlerinin yapılması\",\n        \"AutoCAD kullanılarak yapısal analizlerin gerçekleştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"04/2014\",\n      \"endDate\": \"11/2016\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Yeni üretim hatı kurulum projesinin yürütülmesi\",\n        \"ISO 9001 kullanılarak yapısal analizlerin gerçekleştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"07/2010\",\n      \"endDate\": \"04/2014\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Prototip üretimi ve test süreçlerinin koordinasyonu\",\n        \"MATLAB kullanılarak yapısal analizlerin gerçekleştirilmesi\",\n        \"Tedarikçi kalite denetimlerinin yapılması\",\n        \"Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\"\n      ]\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"11/2008\",\n      \"endDate\": \"06/2010\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\",\n        \"Yeni üretim hatı kurulum projesinin yürütülmesi\",\n        \"CATIA ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\",\n        \"İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması\",\n        \"Yeni üretim hatı kurulum projesinin yürütülmesi\",\n        \"CATIA ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"06/2007\",\n      \"endDate\": \"08/2007\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Tedarikçi kalite denetimlerinin yapılması\",\n        \"Bakım planlarının hazırlanması ve arıza sürelerinin azaltılması\",\n        \"Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.3,
+    "education": 23.59,
+    "work": 34.03,
+    "total": 81.92
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 212,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 159,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 821,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

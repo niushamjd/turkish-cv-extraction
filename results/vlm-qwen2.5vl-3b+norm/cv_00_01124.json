@@ -1,0 +1,156 @@
+{
+  "id": "cv_00_01124",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Aktaş",
+        "email": "begumaktas80@gmail.com",
+        "phone": "0553 510 53 78",
+        "currentLocation": "Sakarya / Türkiye",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/begumaktas"
+        ]
+      },
+      "skills": [
+        "ANSYS",
+        "SolidWorks",
+        "ISO 9001",
+        "FMEA",
+        "CATIA",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Endüstri Mühendisliği",
+          "major": "Yüksek Lisans",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Endüstri Mühendisliği",
+          "major": "Lisans",
+          "startDate": "2006-09",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": "Antalya"
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2007-03",
+          "endDate": "2007-03",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tofaş",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2023-05",
+          "endDate": "2025-08",
+          "location": "Ankara",
+          "description": "- Tedarikçi kalite denetimlerinin yapılması\n- SolidWorks kullanılarak yapısal analizlerin gerçekleştirilmesi"
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2020-12",
+          "endDate": "2022-12",
+          "location": "Kocaeli",
+          "description": "- Üretim hattında CATIA çalışmalarıyla verimliliğin %12 artırılması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması.\n- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması."
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2020-03",
+          "endDate": "2020-08",
+          "location": "İzmir",
+          "description": "- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\n- Tedarikçi kalite denetimlerinin yapılması\n- Üretim hattında ISO 9001 çalışmalarıyla verimliliğin %12 artırılması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\n- ANSYS ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması."
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Makine Mühendisi",
+          "startDate": "2014-01",
+          "endDate": "2017-02",
+          "location": "İzmir",
+          "description": "- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması.\n- Tedarikçi kalite denetimlerinin yapılması"
+        },
+        {
+          "company": "Baykar",
+          "position": "Kalite Mühendisi",
+          "startDate": "2011-09",
+          "endDate": "2014-01",
+          "location": "Ankara",
+          "description": "- Yeni üretim hattı kurulum projesinin yürütülmesi.\n- CATIA kullanılarak yapısal analizlerin gerçekleştirilmesi.\n- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\n- CATIA ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması"
+        },
+        {
+          "company": "Arçelik",
+          "position": "Stajyer Mühendis",
+          "startDate": "2010-06",
+          "endDate": "2010-08",
+          "location": "İzmir",
+          "description": "- Prototip üretimi ve test süreçlerinin koordinasyonu.\n- Üretim hattında SolidWorks çalışmalarıyla verimliliğin %12 artırılması."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Begüm Aktaş\",\n    \"email\": \"begumaktas80@gmail.com\",\n    \"phone\": \"0553 510 53 78\",\n    \"currentLocation\": \"Sakarya / Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/begumaktas\"\n    ]\n  },\n  \"skills\": [\n    \"ANSYS\",\n    \"SolidWorks\",\n    \"ISO 9001\",\n    \"FMEA\",\n    \"CATIA\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Endüstri Mühendisliği\",\n      \"major\": \"Yüksek Lisans\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Endüstri Mühendisliği\",\n      \"major\": \"Lisans\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2007-03\",\n      \"endDate\": \"2007-03\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Tedarikçi kalite denetimlerinin yapılması\\n- SolidWorks kullanılarak yapısal analizlerin gerçekleştirilmesi\"\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2020-12\",\n      \"endDate\": \"2022-12\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Üretim hattında CATIA çalışmalarıyla verimliliğin %12 artırılması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması.\\n- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması.\"\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2020-03\",\n      \"endDate\": \"2020-08\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\\n- Tedarikçi kalite denetimlerinin yapılması\\n- Üretim hattında ISO 9001 çalışmalarıyla verimliliğin %12 artırılması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\\n- ANSYS ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması.\"\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2017-02\",\n      \"location\": \"İzmir\",\n      \"description\": \"- İş sağlığı ve güvenliği kurallarına uygun çalışma ortamının sağlanması.\\n- Tedarikçi kalite denetimlerinin yapılması\"\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2014-01\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Yeni üretim hattı kurulum projesinin yürütülmesi.\\n- CATIA kullanılarak yapısal analizlerin gerçekleştirilmesi.\\n- Kalite problemlerinin kök neden analizi (8D) ile çözülmesi\\n- CATIA ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\\n- Bakım planlarının hazırlanması ve ariza sürelerinin azaltılması\"\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2010-06\",\n      \"endDate\": \"2010-08\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Prototip üretimi ve test süreçlerinin koordinasyonu.\\n- Üretim hattında SolidWorks çalışmalarıyla verimliliğin %12 artırılması.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.93,
+    "education": 25.03,
+    "work": 33.45,
+    "total": 82.41
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 192,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 240,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 773,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

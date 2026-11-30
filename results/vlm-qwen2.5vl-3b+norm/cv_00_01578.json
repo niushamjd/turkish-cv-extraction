@@ -1,0 +1,144 @@
+{
+  "id": "cv_00_01578",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Erdoğan",
+        "email": "omer.erdogan@hotmail.com",
+        "phone": "+90 532 867 8725",
+        "currentLocation": "Mersin",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/omererdogan",
+          "github.com/omererdogan",
+          "www.omererdogan.com"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "R",
+        "Power BI",
+        "SQL",
+        "PyTorch",
+        "Spark",
+        "scikit-learn",
+        "İstatistiksel Modelleme",
+        "Looker"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Matematik",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2013-06",
+          "endDate": "2013-05",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Türk Telekom",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2025-07",
+          "endDate": "2026-05",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Kidemli Veri Bilimci",
+          "startDate": "2021-04",
+          "endDate": "2025-02",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Koş Sistem",
+          "position": "Veri Mühendisi",
+          "startDate": "2019-07",
+          "endDate": "2021-02",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Mühendisi",
+          "startDate": "2017-09",
+          "endDate": "2019-03",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2016-07",
+          "endDate": "2016-08",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ömer Erdoğan\",\n    \"email\": \"omer.erdogan@hotmail.com\",\n    \"phone\": \"+90 532 867 8725\",\n    \"currentLocation\": \"Mersin\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/omererdogan\",\n      \"github.com/omererdogan\",\n      \"www.omererdogan.com\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"R\",\n    \"Power BI\",\n    \"SQL\",\n    \"PyTorch\",\n    \"Spark\",\n    \"scikit-learn\",\n    \"İstatistiksel Modelleme\",\n    \"Looker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Matematik\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2013-06\",\n      \"endDate\": \"2013-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Türk Telekom\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"Temmuz 2025\",\n      \"endDate\": \"Mayıs 2026\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Kidemli Veri Bilimci\",\n      \"startDate\": \"Nisan 2021\",\n      \"endDate\": \"Şubat 2025\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Koş Sistem\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"Temmuz 2019\",\n      \"endDate\": \"Şubat 2021\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"Eylül 2017\",\n      \"endDate\": \"Mart 2019\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"Temmuz 2016\",\n      \"endDate\": \"Ağustos 2016\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.6,
+    "education": 12.89,
+    "work": 15.51,
+    "total": 42.0
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 212,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 148,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 337,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

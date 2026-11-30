@@ -1,0 +1,128 @@
+{
+  "id": "cv_00_00414",
+  "method": "vlm-qwen2.5vl-3b+norm",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Nazlı Çetin",
+        "email": "nazlicetin98@gmail.com",
+        "phone": "0546 386 80 44",
+        "currentLocation": "Konya",
+        "headline": "",
+        "links": [
+          "github.com/nazlicetin"
+        ]
+      },
+      "skills": [
+        "Veri bilimi ve analitik alanında 1 yıldır çalışıyorum. Problem çözme, analitik düşünme ve iletişim becerilerim güçlüdür."
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "Master",
+          "major": "",
+          "startDate": "2022-09",
+          "endDate": "present",
+          "gpa": "3.46",
+          "location": "Kayseri"
+        },
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "Bachelor",
+          "major": "",
+          "startDate": "2020-09",
+          "endDate": "2025-06",
+          "gpa": "3.55",
+          "location": "Kayseri"
+        },
+        {
+          "school": "Adana Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2021-06",
+          "endDate": "",
+          "gpa": "",
+          "location": "Adana"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2026-10",
+          "endDate": "present",
+          "location": "Konya",
+          "description": [
+            "Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi.",
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı.",
+            "Türkçe metinler için İstatistiksel Modelleme tabanlı duygusal analizi modeli geliştirilmesi"
+          ]
+        },
+        {
+          "company": "Migros",
+          "position": "Veri Mühendisi",
+          "startDate": "2025-09",
+          "endDate": "2026-08",
+          "location": "",
+          "description": [
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması.",
+            "Veri kalitesi kontrolerinin otomatikleştirilmesi",
+            "Airflow kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması",
+            "Airflow ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Nazlı Çetin\",\n    \"email\": \"nazlicetin98@gmail.com\",\n    \"phone\": \"0546 386 80 44\",\n    \"currentLocation\": \"Konya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/nazlicetin\"\n    ]\n  },\n  \"skills\": [\n    \"Veri bilimi ve analitik alanında 1 yıldır çalışıyorum. Problem çözme, analitik düşünme ve iletişim becerilerim güçlüdür.\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"İstatistik (Yüksek Lisans)\",\n      \"major\": \"\",\n      \"startDate\": \"09/2022\",\n      \"endDate\": \"present\",\n      \"gpa\": \"3.46\",\n      \"location\": \"Kayseri\"\n    },\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"İstatistik (Lisans)\",\n      \"major\": \"\",\n      \"startDate\": \"09/2020\",\n      \"endDate\": \"06/2025\",\n      \"gpa\": \"3.55\",\n      \"location\": \"Kayseri\"\n    },\n    {\n      \"school\": \"Adana Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"06/2021\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Adana\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"10/2026\",\n      \"endDate\": \"present\",\n      \"location\": \"Konya\",\n      \"description\": [\n        \"Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi.\",\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı.\",\n        \"Türkçe metinler için İstatistiksel Modelleme tabanlı duygusal analizi modeli geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"09/2025\",\n      \"endDate\": \"08/2026\",\n      \"location\": \"\",\n      \"description\": [\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması.\",\n        \"Veri kalitesi kontrolerinin otomatikleştirilmesi\",\n        \"Airflow kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması\",\n        \"Airflow ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.28,
+    "education": 14.11,
+    "work": 15.23,
+    "total": 42.62
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 184,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 227,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 308,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}
