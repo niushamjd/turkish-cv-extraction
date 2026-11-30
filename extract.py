@@ -108,6 +108,23 @@ def _merge_heading_bands(bands: list[list[Line]], lines: list[Line]) -> list[lis
     return out
 
 
+def _has_column_split(lines: list[Line], min_lines: int = 10, min_span: float = 0.75) -> bool:
+    """True if the lines form two real columns: a gutter, several lines on each side, both sides
+    running most of the height (a date | content table under a short heading list does not), and
+    not table rows."""
+    col_gaps = _gaps([(l.x0, l.x1) for l in lines], MIN_COL_GAP)
+    row_gaps = _gaps([(l.y0, l.y1) for l in lines], MIN_ROW_GAP)
+    if not col_gaps:
+        return False
+    a, b = max(col_gaps, key=lambda g: g[1] - g[0])
+    cut = (a + b) / 2
+    left, right = [l for l in lines if l.x1 <= cut], [l for l in lines if l.x0 >= cut]
+    top, bottom = min(l.y0 for l in lines), max(l.y1 for l in lines)
+    span = lambda side: (max(l.y1 for l in side) - min(l.y0 for l in side)) / (bottom - top)  # noqa: E731
+    return (min(len(left), len(right)) >= min_lines and min(span(left), span(right)) >= min_span
+            and not (row_gaps and _is_table_row_split(left, right, row_gaps)))
+
+
 def xy_cut(lines: list[Line]) -> list[Line]:
     if len(lines) <= 1:
         return lines
@@ -123,6 +140,16 @@ def xy_cut(lines: list[Line]) -> list[Line]:
             # Known limitation: a column that runs longer is read as one column, which is right
             # for sidebars but wrong when full-width sections follow a short side-by-side pair.
             return xy_cut(left) + xy_cut(right)
+
+    if row_gaps and not col_gaps:
+        # Two columns under a full-width header: the header bridges the gutter, so there is no column
+        # gap at this level, and the small gaps between interleaved column lines would cut the page
+        # into strips. Cut only at the widest row gap first when that uncovers real columns below/above.
+        a, b = max(row_gaps, key=lambda g: g[1] - g[0])
+        cut = (a + b) / 2
+        parts = [[l for l in lines if (l.y0 + l.y1) / 2 < cut], [l for l in lines if (l.y0 + l.y1) / 2 >= cut]]
+        if any(_has_column_split(p) for p in parts):
+            return xy_cut(parts[0]) + xy_cut(parts[1])
 
     if row_gaps:
         bands, cuts = [], [(a + b) / 2 for a, b in row_gaps]

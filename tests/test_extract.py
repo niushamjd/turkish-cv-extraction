@@ -47,3 +47,12 @@ def test_ocr_country_code_repaired():
     assert _clean_ocr_text("| -90 535 490 2523 |") == "| +90 535 490 2523 |"
     assert _clean_ocr_text("0532 490 12 34") == "0532 490 12 34"  # "490" inside a number stays
     assert _clean_ocr_text("2490 TL") == "2490 TL"
+
+
+def test_two_columns_under_full_width_header():
+    # The name spans the gutter, and the columns' line spacings differ, so their lines interleave.
+    lines = [Line(200, 60, 350, 90, "AD SOYAD", 30)]
+    lines += [Line(27, 180 + 11.3 * i, 210, 189 + 11.3 * i, f"sol {i}", 9) for i in range(30)]
+    lines += [Line(240, 185 + 10.5 * i, 580, 194 + 10.5 * i, f"sağ {i}", 9) for i in range(32)]
+    order = [l.text for l in xy_cut(lines)]
+    assert order == ["AD SOYAD"] + [f"sol {i}" for i in range(30)] + [f"sağ {i}" for i in range(32)]
