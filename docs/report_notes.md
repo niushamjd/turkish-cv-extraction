@@ -95,3 +95,18 @@ Setup: `synth/scan.py` rasterizes generated CVs and wraps the images in PDFs wit
 Exact pointer alignment fails on most OCR'd CVs because one wrong character in a description breaks the exact match; training labels are therefore built from the text-layer version of each CV. If scanned CVs are added to training, a fuzzy alignment is needed.
 
 **Generator bug found by the OCR experiment:** emails were built with Turkish lowercasing after ASCII folding, so "Işık" became "ısik" with a dotless ı ("eren.ısik14@yandex.com"), which is not a valid email address. Fixed (plain ASCII lowercasing for emails/handles); 0/2000 non-ASCII emails after the fix.
+
+## 4. Benchmark protocol (shared by all baselines)
+
+- Data: 2000 synthetic CVs (seed 0). Split stratified by layout: test 100 (25 per template), val 100, train 1800 (`splits/`). The 100 test PDFs and their gold labels are frozen in `benchmark/synth_test/` so every method sees identical files.
+- Text methods get the frozen extracted `lines` as input, so line pointers are comparable; image methods get the PDF pages (150 dpi).
+- One result file per CV and method (`results/<method>/<cv_id>.json`) with parsed prediction, raw output and seconds per task; one evaluation script (`evaluate.py`). Missing results count as failures.
+- Work descriptions are scored as text for all methods (pointers resolved against the gold lines), correct at ≥ 0.95 similarity after removing bullets and whitespace. The threshold was raised from 0.9 because dropping a short wrapped last line still scored 0.92.
+- Settings: temperature 0, one call per task, prompts only from `prompts.py`.
+- Reproducibility pitfall: PyMuPDF 2.2 (pulled in by a fresh install) builds text lines differently (single words as lines, sidebar interleaved); 545/2000 CVs then failed pointer alignment. All results use PyMuPDF 1.26.5, now pinned in `requirements.txt`.
+
+## 6. VLM baseline: Qwen2.5-VL-3B (4-bit, MLX)
+
+Setup: `mlx-community/Qwen2.5-VL-3B-Instruct-4bit` via mlx-vlm 0.8.1 on an M1 Pro (16 GB), pages rendered at 150 dpi, all pages in one call, three calls per CV, greedy decoding, max 2048 new tokens. Image prompts are the text prompts without line indices; the work task asks for description text instead of pointers (`prompts.build_image_prompt`).
+
+First look (2 CVs, not a result): ~45 s per CV (basic ~18 s, education ~13 s, work ~15 s), ~3.2k prompt tokens per one-page CV, peak memory 4.1 GB. Typical errors: dates copied in the printed format instead of normalized ("03.2022"), year misread, degree not mapped to the enum ("Lisans" instead of "Bachelor"), skills and job locations that are not in the CV. Descriptions are copied well (0.98 similarity).

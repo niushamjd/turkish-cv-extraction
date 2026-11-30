@@ -89,6 +89,27 @@ TASKS = {
 }
 
 
+# Image input (VLM baseline): there are no line numbers to point at, so the work task asks for
+# the description text itself. Everything else is identical to the text prompts.
+IMAGE_TASKS = {
+    **TASKS,
+    "work": WORK_TEMPLATE.replace(
+        '"descriptionLines": []  # Line numbers [first, last] of the description lines for this job, e.g. [16, 18]. Do NOT copy the text. [] if there is no description.',
+        '"description": ""      # The description text of this job copied exactly as written, one line per bullet point, separated by "\\n". Empty if there is no description.',
+    ),
+}
+assert IMAGE_TASKS["work"] != WORK_TEMPLATE
+
+
+def build_image_prompt(task: str, n_pages: int = 1) -> str:
+    """Prompt for a vision-language model that gets the CV page images instead of indexed text."""
+    if task not in IMAGE_TASKS:
+        raise ValueError(f"unknown task {task!r}, expected one of {list(IMAGE_TASKS)}")
+    rules = COMMON_RULES if task == "basic" else f"{COMMON_RULES} {DATE_RULES}"
+    pages = "the attached page image" if n_pages == 1 else f"the {n_pages} attached page images, in order"
+    return "\n\n".join([ROLE, rules, IMAGE_TASKS[task], f"Input: the CV is given as {pages}.", "Output:"])
+
+
 def index_lines(lines: list[str]) -> str:
     """Number the CV lines like the paper: "[0]: ... [1]: ...", one line each."""
     return "\n".join(f"[{i}]: {line}" for i, line in enumerate(lines))

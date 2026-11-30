@@ -1,4 +1,4 @@
-pymupdf
+pymupdf==1.26.5  # 2.x builds text lines differently (word-split lines); all results use 1.26.5
 jinja2
 openai
 pillow

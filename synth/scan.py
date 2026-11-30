@@ -16,7 +16,7 @@ import json
 import random
 from pathlib import Path
 
-import fitz
+import pymupdf as fitz
 from PIL import Image, ImageFilter
 
 LEVELS = {

@@ -10,7 +10,7 @@ import random
 from pathlib import Path
 from typing import Callable
 
-import fitz
+import pymupdf as fitz
 from jinja2 import Environment, FileSystemLoader
 
 from turkish import MONTHS, MONTHS_SHORT, tr_upper

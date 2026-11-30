@@ -25,9 +25,13 @@ GOLD = {
 }
 
 
+LINES = [f"satır {i}" for i in range(10)] + [
+    "• Kampanya analizleri", "• Churn tahmin modeli geliştirilmesi ve", "izlenmesi", "EĞİTİM"]
+
+
 def run(task, pred):
     c = Counts()
-    score(c, task, GOLD[task], pred)
+    score(c, task, GOLD[task], pred, LINES)
     return summary(c)
 
 
@@ -39,7 +43,7 @@ def test_perfect_prediction_scores_one():
 
 def test_raw_text_output_is_parsed():
     s = run("education", "Output:\n" + json.dumps(GOLD["education"], ensure_ascii=False) + "\nbitti")
-    assert s["overall"]["f1"] == 1.0 and s["parse_failure_rate"] == 0.0
+    assert s["overall"]["f1"] == 1.0 and s["parse_failure_rate"]["education"] == 0.0
 
 
 def test_entry_order_does_not_matter():
@@ -85,13 +89,23 @@ def test_hallucinated_value_is_counted():
 
 def test_unparseable_output_counts_as_all_missed():
     s = run("work", "Üzgünüm, bunu yapamam.")
-    assert s["parse_failure_rate"] == 1.0 and s["overall"]["recall"] == 0.0
+    assert s["parse_failure_rate"]["work"] == 1.0 and s["overall"]["recall"] == 0.0
 
 
-def test_description_iou_gives_partial_credit():
+def test_pointer_off_by_one_gets_iou_credit_only():
     pred = copy.deepcopy(GOLD["work"])
     pred["workExperience"][0]["descriptionLines"] = [10, 11]
     s = run("work", pred)
-    f = s["fields"]["work.descriptionLines"]
-    assert (f["tp"], f["fp"], f["fn"]) == (0, 1, 1)  # exact match fails; job 2's empty [] is not counted
-    assert abs(s["description_iou"] - 2 / 3) < 1e-9
+    assert s["pointer_exact"] == 0.0 and abs(s["pointer_iou"] - 2 / 3) < 1e-9
+    f = s["fields"]["work.description"]
+    assert (f["tp"], f["fp"], f["fn"]) == (0, 1, 1)  # the resolved text misses a line
+
+
+def test_image_method_description_text_scores_like_pointers():
+    pred = copy.deepcopy(GOLD["work"])
+    for job in pred["workExperience"]:
+        job.pop("descriptionLines")
+    pred["workExperience"][0]["description"] = "- Kampanya analizleri\n- Churn tahmin modeli geliştirilmesi ve izlenmesi."
+    s = run("work", pred)
+    assert s["overall"]["f1"] == 1.0
+    assert s["pointer_exact"] is None  # no pointers predicted, so no pointer score

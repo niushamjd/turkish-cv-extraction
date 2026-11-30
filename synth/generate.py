@@ -14,7 +14,7 @@ import random
 import re
 from pathlib import Path
 
-import fitz
+import pymupdf as fitz
 
 from synth.profiles import random_profile
 from synth.render import TEMPLATES, render_pdf
