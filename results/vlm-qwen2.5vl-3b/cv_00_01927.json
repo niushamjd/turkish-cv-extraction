@@ -1,0 +1,140 @@
+{
+  "id": "cv_00_01927",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "UGUR TEKIN",
+        "email": "ugurtekin@yahoo.com",
+        "phone": "0541-422-99-19",
+        "currentLocation": "Denizli / Türkiye",
+        "headline": "Finansal Analyst",
+        "links": []
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Doktora",
+          "major": "Muhasabe ve Denetim",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "2,35/4,00",
+          "location": ""
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Finans",
+          "startDate": "2021-09",
+          "endDate": "2023-06",
+          "gpa": "2,70/4",
+          "location": ""
+        },
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finansal Analist",
+          "startDate": "Oca 2020",
+          "endDate": "May 2021",
+          "location": "",
+          "description": [
+            "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları",
+            "Maliyet Muhasebesi sistemine geçiş projesinde kilit kullanıcı olarak görev alma",
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+            "Nakit akış tahminlerinin hazırlanması ve takibi",
+            "UFRS'ye uygun konsolide finansal tabloların hazırlanması"
+          ]
+        },
+        {
+          "company": "EY Türkiye",
+          "position": "Kıdemli Denetçi",
+          "startDate": "Eyl 2024",
+          "endDate": "Haz 2026",
+          "location": "",
+          "description": [
+            "Power BI ile finansal raporların hazırlanması ve yönetme sunulması",
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+            "UFRS'ye uygun konsolide finansal tabloların hazırlanması",
+            "Bağımsız denetim projelerinde saha çalışmalarnın yürütülmesi",
+            "Logo Tiger sistemine geçiş projesinde kilit kullanıcı olarak görev alma"
+          ]
+        },
+        {
+          "company": "EYTürkiye",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "Haz 2021",
+          "endDate": "Eyl 2024",
+          "location": "",
+          "description": [
+            "Bağımsız denetim projelerinde saha çalışmalarnın yürütülmesi",
+            "Logo Tiger ile finansal raporların hazırlanması ve yönetme sunulması",
+            "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+            "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi",
+            "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"UGUR TEKIN\",\n    \"email\": \"ugurtekin@yahoo.com\",\n    \"phone\": \"0541-422-99-19\",\n    \"currentLocation\": \"Denizli / Türkiye\",\n    \"headline\": \"Finansal Analyst\",\n    \"links\": []\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Doktora\",\n      \"major\": \"Muhasabe ve Denetim\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"2,35/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"2,70/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"Oca 2020\",\n      \"endDate\": \"May 2021\",\n      \"location\": \"\",\n      \"description\": [\n        \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\",\n        \"Maliyet Muhasebesi sistemine geçiş projesinde kilit kullanıcı olarak görev alma\",\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n        \"Nakit akış tahminlerinin hazırlanması ve takibi\",\n        \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"EY Türkiye\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"Eyl 2024\",\n      \"endDate\": \"Haz 2026\",\n      \"location\": \"\",\n      \"description\": [\n        \"Power BI ile finansal raporların hazırlanması ve yönetme sunulması\",\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n        \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\",\n        \"Bağımsız denetim projelerinde saha çalışmalarnın yürütülmesi\",\n        \"Logo Tiger sistemine geçiş projesinde kilit kullanıcı olarak görev alma\"\n      ]\n    },\n    {\n      \"company\": \"EYTürkiye\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"Haz 2021\",\n      \"endDate\": \"Eyl 2024\",\n      \"location\": \"\",\n      \"description\": [\n        \"Bağımsız denetim projelerinde saha çalışmalarnın yürütülmesi\",\n        \"Logo Tiger ile finansal raporların hazırlanması ve yönetme sunulması\",\n        \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n        \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\",\n        \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.47,
+    "education": 14.08,
+    "work": 18.05,
+    "total": 44.6
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 138,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 238,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 519,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

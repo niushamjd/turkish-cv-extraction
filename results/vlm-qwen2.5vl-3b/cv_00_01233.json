@@ -1,0 +1,151 @@
+{
+  "id": "cv_00_01233",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Emre Kaya",
+        "email": "emre.kaya56@hotmail.com",
+        "phone": "0507-770-60-84",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/emrekaya",
+          "https://github.com/emrekaya"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Flutter",
+        "AWS",
+        "Docker",
+        "Git",
+        "Microservices",
+        ".NET Core",
+        "CI/CD"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Lisans",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "09.2015",
+          "endDate": "06.2019",
+          "gpa": "2.88 / 4.00"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Papara",
+          "position": "Takım Lideri",
+          "startDate": "09.2025",
+          "endDate": "Halen",
+          "location": "Ankara",
+          "description": [
+            "Spring Boot ile CI/CD süreçlerinin kurulması ve otomasyonu.",
+            "Git kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.",
+            "Mevcut sistemlerin Git altyapısına taşınması ve performans iyileştirmeleri",
+            "CI/CD ile REST API'lerin tasarlanması ve geliştirilmesi"
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Kidemli Yazılım Mühendisi",
+          "startDate": "05.2023",
+          "endDate": "03.2025",
+          "location": "İzmir",
+          "description": [
+            "Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.",
+            "Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı",
+            "Spring Boot kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi",
+            ".NET Core ile CI/CD süreçlerinin kurulması ve otomasyonu",
+            "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması"
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "06.2022",
+          "endDate": "04.2023",
+          "location": "Kocaeli",
+          "description": [
+            ".NET Core ile REST API'lerin tasarlanması ve geliştirilmesi",
+            "Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma"
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "01.2020",
+          "endDate": "12.2021",
+          "location": "Kocaeli",
+          "description": [
+            "Microservices tabanlı web arayüzlerinin geliştirilmesi",
+            "Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması",
+            "Mevcut sistemlerin Spring Boot altyapısına taşınması ve performans iyileştirmeleri",
+            "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması"
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Stajyer",
+          "startDate": "06.2018",
+          "endDate": "07.2018",
+          "location": "İzmir",
+          "description": [
+            "Canlı ortamda yaşanan hataların analizi ve giderilmesi",
+            "Flutter ile CI/CD süreçlerinin kurulması ve otomasyonu",
+            "Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi",
+            "Microservices kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Emre Kaya\",\n    \"email\": \"emre.kaya56@hotmail.com\",\n    \"phone\": \"0507-770-60-84\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/emrekaya\",\n      \"https://github.com/emrekaya\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Flutter\",\n    \"AWS\",\n    \"Docker\",\n    \"Git\",\n    \"Microservices\",\n    \".NET Core\",\n    \"CI/CD\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"09.2015\",\n      \"endDate\": \"06.2019\",\n      \"gpa\": \"2.88 / 4.00\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"09.2025\",\n      \"endDate\": \"Halen\",\n      \"location\": \"Ankara\",\n      \"description\": [\n        \"Spring Boot ile CI/CD süreçlerinin kurulması ve otomasyonu.\",\n        \"Git kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.\",\n        \"Mevcut sistemlerin Git altyapısına taşınması ve performans iyileştirmeleri\",\n        \"CI/CD ile REST API'lerin tasarlanması ve geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Kidemli Yazılım Mühendisi\",\n      \"startDate\": \"05.2023\",\n      \"endDate\": \"03.2025\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\",\n        \"Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\",\n        \"Spring Boot kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\",\n        \".NET Core ile CI/CD süreçlerinin kurulması ve otomasyonu\",\n        \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\"\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"06.2022\",\n      \"endDate\": \"04.2023\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \".NET Core ile REST API'lerin tasarlanması ve geliştirilmesi\",\n        \"Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\"\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"01.2020\",\n      \"endDate\": \"12.2021\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"Microservices tabanlı web arayüzlerinin geliştirilmesi\",\n        \"Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\",\n        \"Mevcut sistemlerin Spring Boot altyapısına taşınması ve performans iyileştirmeleri\",\n        \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\"\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06.2018\",\n      \"endDate\": \"07.2018\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Canlı ortamda yaşanan hataların analizi ve giderilmesi\",\n        \"Flutter ile CI/CD süreçlerinin kurulması ve otomasyonu\",\n        \"Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\",\n        \"Microservices kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.85,
+    "education": 22.91,
+    "work": 33.74,
+    "total": 80.5
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 177,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 100,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 801,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "cv_00_00124",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Emre Şahin",
+        "email": "esahin@gmail.com",
+        "phone": "+90 532 634 1194",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": []
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "Fransızca",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Lisans",
+          "major": "Psikoloji",
+          "startDate": "09.2015",
+          "endDate": "06.2019",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "İş Ortağı",
+          "startDate": "09.2023",
+          "endDate": "08.2026",
+          "location": "İstanbul",
+          "description": [
+            "Oryantasyon programlarının planlanması ve yürütlülmesi",
+            "Egitim ihtiyaç analizi ve yillik egitim planinin hazirlanmasi",
+            "Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi",
+            "Universite kariyer fuarlarinda shirtin temsil edilmesi",
+            "Yillik performans degerlendirme surecinin koordinasyonu"
+          ]
+        },
+        {
+          "company": "BIM",
+          "position": "Kıdemli İK İş Ortağı",
+          "startDate": "07.2022",
+          "endDate": "05.2023",
+          "location": "İstanbul",
+          "description": [
+            "Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi",
+            "Universite kariyer fuarlarinda shirtin temsil edilmesi"
+          ]
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "İşe Alim",
+          "startDate": "03.2021",
+          "endDate": "06.2022",
+          "location": "Ankara",
+          "description": [
+            "İşe Alim kullanilarak aday havuzunun olusturulmasi",
+            "Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi",
+            "Universite kariyer fuarlarinda shirtin temsil edilmesi"
+          ]
+        },
+        {
+          "company": "Enerjisa",
+          "position": "İş Ortağı",
+          "startDate": "02.2020",
+          "endDate": "03.2021",
+          "location": "Bursa",
+          "description": [
+            "Oryantasyon programlarının planlanması ve yürütlülmesi",
+            "Yillik performans degerlendirme surecinin koordinasyonu",
+            "Aylık bordro sureclerinin hatasiz tamamlanmasi",
+            "Calisan bagliliği anketinin yürütlülmesi ve aksiyon planlarının hazirlanmasi",
+            "Universite kariyer fuarlarinda shirtin temsil edilmesi"
+          ]
+        },
+        {
+          "company": "Enerjisa",
+          "position": "Stajyer",
+          "startDate": "07.2018",
+          "endDate": "08.2018",
+          "location": "Antalya",
+          "description": [
+            "Egitim ihtiyaç analizi ve yillik egitim planinin hazirlanmasi",
+            "Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi",
+            "Egitim ve Gelişim kullanilarak aday havuzunun olusturulmasi",
+            "Universite kariyer fuarlarinda shirtin temsil edilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Emre Şahin\",\n    \"email\": \"esahin@gmail.com\",\n    \"phone\": \"+90 532 634 1194\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"B1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Psikoloji\",\n      \"startDate\": \"09.2015\",\n      \"endDate\": \"06.2019\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"İş Ortağı\",\n      \"startDate\": \"09.2023\",\n      \"endDate\": \"08.2026\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Oryantasyon programlarının planlanması ve yürütlülmesi\",\n        \"Egitim ihtiyaç analizi ve yillik egitim planinin hazirlanmasi\",\n        \"Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi\",\n        \"Universite kariyer fuarlarinda shirtin temsil edilmesi\",\n        \"Yillik performans degerlendirme surecinin koordinasyonu\"\n      ]\n    },\n    {\n      \"company\": \"BIM\",\n      \"position\": \"Kıdemli İK İş Ortağı\",\n      \"startDate\": \"07.2022\",\n      \"endDate\": \"05.2023\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi\",\n        \"Universite kariyer fuarlarinda shirtin temsil edilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"İşe Alim\",\n      \"startDate\": \"03.2021\",\n      \"endDate\": \"06.2022\",\n      \"location\": \"Ankara\",\n      \"description\": [\n        \"İşe Alim kullanilarak aday havuzunun olusturulmasi\",\n        \"Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi\",\n        \"Universite kariyer fuarlarinda shirtin temsil edilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Enerjisa\",\n      \"position\": \"İş Ortağı\",\n      \"startDate\": \"02.2020\",\n      \"endDate\": \"03.2021\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Oryantasyon programlarının planlanması ve yürütlülmesi\",\n        \"Yillik performans degerlendirme surecinin koordinasyonu\",\n        \"Aylık bordro sureclerinin hatasiz tamamlanmasi\",\n        \"Calisan bagliliği anketinin yürütlülmesi ve aksiyon planlarının hazirlanmasi\",\n        \"Universite kariyer fuarlarinda shirtin temsil edilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Enerjisa\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"07.2018\",\n      \"endDate\": \"08.2018\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Egitim ihtiyaç analizi ve yillik egitim planinin hazirlanmasi\",\n        \"Teknik ve teknik olmayan pozisyonlar için uctan uca ise alim sureclerinin yetnimi\",\n        \"Egitim ve Gelişim kullanilarak aday havuzunun olusturulmasi\",\n        \"Universite kariyer fuarlarinda shirtin temsil edilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.48,
+    "education": 11.93,
+    "work": 22.41,
+    "total": 46.82
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 134,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 83,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 793,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

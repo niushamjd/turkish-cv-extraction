@@ -1,0 +1,124 @@
+{
+  "id": "cv_00_00531",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Güneş",
+        "email": "bgunes@gmail.com",
+        "phone": "05515046668",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Sonuç odaklı, sorumluluk sahipleri ve yeni teknolojilere meraklıyım. üretim ve mühendislik alanında kariyerimi ilerletmek istiyorum.",
+        "links": [
+          "https://www.linkedin.com/in/berkgunes",
+          "berkgunes.com"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Anadolu Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "09/2010",
+          "endDate": "06/2014",
+          "gpa": "",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Lisans",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "09/2015",
+          "endDate": "06/2019",
+          "gpa": "",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Fabrika Müdürü",
+          "startDate": "05/2026",
+          "endDate": "present",
+          "location": "İstanbul, Türkiye",
+          "description": "- Üretim hatinda MATLAB calismalaryla verimlilgin %12 artirilmasi.\n- ANSYS ile yeni urun parcalarinin tasarimi ve teknik resimlerinin hazirlanmasi\n- Prototip uretimi ve test sureclerinin koordinasyonu.\n- FMEA kullaniarak yapisal analizlerin gerceklestitirilmesi."
+        },
+        {
+          "company": "Kordsa",
+          "position": "Ar-Ge Takim Lideri",
+          "startDate": "03/2023",
+          "endDate": "04/2026",
+          "location": "",
+          "description": "- Is sagligi ve guvenligi kurallarina uygun calisma ortaminin saglanmasi\n- Prototip uretimi ve test sureclerinin koordinasyonu\n- Uretim hatinda MATLAB calismalaryla verimlilgin %12 artirilmasi\n- Tedarikci kalite denetimlerinin yapilmasi."
+        },
+        {
+          "company": "Roketsan",
+          "position": "Kalite Muhendisi",
+          "startDate": "01/2020",
+          "endDate": "09/2022",
+          "location": "",
+          "description": "- SolidWorks kullaniarak yapisal analizlerin gerceklestitirilmesi\n- Kalite problemlerinin koc neden analizi (8D) ile cozulmesi"
+        },
+        {
+          "company": "Kordsa",
+          "position": "Stajyer Muhendis",
+          "startDate": "06/2018",
+          "endDate": "08/2018",
+          "location": "",
+          "description": "- ANSYS ile yeni urun parcalarinin tasarimi ve teknik resimlerinin hazirlanmasi\n- Bakim planlarnin hazirlanmasi ve ariza surelerinin azaltilmasi\n- Yeni uretim hati kurulum projesinin yurutulmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Berk Güneş\",\n    \"email\": \"bgunes@gmail.com\",\n    \"phone\": \"05515046668\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Sonuç odaklı, sorumluluk sahipleri ve yeni teknolojilere meraklıyım. üretim ve mühendislik alanında kariyerimi ilerletmek istiyorum.\",\n    \"links\": [\n      \"https://www.linkedin.com/in/berkgunes\",\n      \"berkgunes.com\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Anadolu Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"09/2010\",\n      \"endDate\": \"06/2014\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"09/2015\",\n      \"endDate\": \"06/2019\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"05/2026\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul, Türkiye\",\n      \"description\": \"- Üretim hatinda MATLAB calismalaryla verimlilgin %12 artirilmasi.\\n- ANSYS ile yeni urun parcalarinin tasarimi ve teknik resimlerinin hazirlanmasi\\n- Prototip uretimi ve test sureclerinin koordinasyonu.\\n- FMEA kullaniarak yapisal analizlerin gerceklestitirilmesi.\"\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Ar-Ge Takim Lideri\",\n      \"startDate\": \"03/2023\",\n      \"endDate\": \"04/2026\",\n      \"location\": \"\",\n      \"description\": \"- Is sagligi ve guvenligi kurallarina uygun calisma ortaminin saglanmasi\\n- Prototip uretimi ve test sureclerinin koordinasyonu\\n- Uretim hatinda MATLAB calismalaryla verimlilgin %12 artirilmasi\\n- Tedarikci kalite denetimlerinin yapilmasi.\"\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kalite Muhendisi\",\n      \"startDate\": \"01/2020\",\n      \"endDate\": \"09/2022\",\n      \"location\": \"\",\n      \"description\": \"- SolidWorks kullaniarak yapisal analizlerin gerceklestitirilmesi\\n- Kalite problemlerinin koc neden analizi (8D) ile cozulmesi\"\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Stajyer Muhendis\",\n      \"startDate\": \"06/2018\",\n      \"endDate\": \"08/2018\",\n      \"location\": \"\",\n      \"description\": \"- ANSYS ile yeni urun parcalarinin tasarimi ve teknik resimlerinin hazirlanmasi\\n- Bakim planlarnin hazirlanmasi ve ariza surelerinin azaltilmasi\\n- Yeni uretim hati kurulum projesinin yurutulmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 14.13,
+    "education": 13.84,
+    "work": 19.26,
+    "total": 47.230000000000004
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 194,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 172,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 547,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

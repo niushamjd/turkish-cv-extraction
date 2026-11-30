@@ -1,0 +1,147 @@
+{
+  "id": "cv_00_00712",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Kılıç",
+        "email": "zeynep.kilic3@gmail.com",
+        "phone": "0546-218-47-78",
+        "currentLocation": "Ankara, Türkiye",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/zeynepkilic"
+        ]
+      },
+      "skills": [
+        "Go",
+        "Spring Boot",
+        "Redis",
+        "React",
+        "Linux",
+        "Python",
+        "JavaScript",
+        "MongoDB",
+        "Git",
+        "CI/CD",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        },
+        {
+          "language": "Rusça",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Lisans",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2002-09",
+          "endDate": "2007-06",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "1999-09",
+          "endDate": "2003-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "Nisan 2015",
+          "endDate": "Devam Ediyor",
+          "location": "",
+          "description": "- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi."
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Takım Lideri",
+          "startDate": "Kasım 2013",
+          "endDate": "Şubat 2015",
+          "location": "",
+          "description": "- React tabanlı web arayüzlerinin geliştirilmesi."
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "Şubat 2012",
+          "endDate": "Kasım 2013",
+          "location": "",
+          "description": "- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk. MongoDB ile CI/CD süreçlerinin kurulması ve otomasyonu."
+        },
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Geliştirici",
+          "startDate": "Kasım 2007",
+          "endDate": "Kasım 2011",
+          "location": "",
+          "description": "- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma. Canlı ortamda yaşanan hataların analizi ve giderilmesi."
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "Haziran 2006",
+          "endDate": "Temmuz 2006",
+          "location": "",
+          "description": "- React ile REST API'lerin tasarılanması ve geliştirilmesi. CI/CD kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Kılıç\",\n    \"email\": \"zeynep.kilic3@gmail.com\",\n    \"phone\": \"0546-218-47-78\",\n    \"currentLocation\": \"Ankara, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/zeynepkilic\"\n    ]\n  },\n  \"skills\": [\n    \"Go\",\n    \"Spring Boot\",\n    \"Redis\",\n    \"React\",\n    \"Linux\",\n    \"Python\",\n    \"JavaScript\",\n    \"MongoDB\",\n    \"Git\",\n    \"CI/CD\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2007-06\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"1999-09\",\n      \"endDate\": \"2003-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"Nisan 2015\",\n      \"endDate\": \"Devam Ediyor\",\n      \"location\": \"\",\n      \"description\": \"- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi.\"\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"Kasım 2013\",\n      \"endDate\": \"Şubat 2015\",\n      \"location\": \"\",\n      \"description\": \"- React tabanlı web arayüzlerinin geliştirilmesi.\"\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"Şubat 2012\",\n      \"endDate\": \"Kasım 2013\",\n      \"location\": \"\",\n      \"description\": \"- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk. MongoDB ile CI/CD süreçlerinin kurulması ve otomasyonu.\"\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"Kasım 2007\",\n      \"endDate\": \"Kasım 2011\",\n      \"location\": \"\",\n      \"description\": \"- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma. Canlı ortamda yaşanan hataların analizi ve giderilmesi.\"\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"Haziran 2006\",\n      \"endDate\": \"Temmuz 2006\",\n      \"location\": \"\",\n      \"description\": \"- React ile REST API'lerin tasarılanması ve geliştirilmesi. CI/CD kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.78,
+    "education": 13.1,
+    "work": 17.82,
+    "total": 44.7
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 227,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 167,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 499,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

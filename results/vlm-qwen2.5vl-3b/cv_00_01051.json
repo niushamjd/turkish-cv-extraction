@@ -1,0 +1,140 @@
+{
+  "id": "cv_00_01051",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Derya Aydın",
+        "email": "derya.aydin@gmail.com",
+        "phone": "+905352782899",
+        "currentLocation": "Ankara",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://github.com/deryaaydin"
+        ]
+      },
+      "skills": [
+        "C#",
+        "Swift",
+        "Go",
+        "CI/CD"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Denizli Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "2006",
+          "endDate": "2010",
+          "gpa": "",
+          "location": "Denizli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Mimarı",
+          "startDate": "2023",
+          "endDate": "2023",
+          "location": "Ankara",
+          "description": "- Go kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması"
+        },
+        {
+          "company": "Aselsan",
+          "position": "Takım Lideri",
+          "startDate": "2022",
+          "endDate": "2023",
+          "location": "",
+          "description": "- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\n- Swift ile REST API'lerin tasarlanması ve geliştirilmesi\n- CI/CD tabanlı web arayüzlerinin geliştirilmesi\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması"
+        },
+        {
+          "company": "Getir",
+          "position": "Yazılım Mimarı",
+          "startDate": "2018",
+          "endDate": "2022",
+          "location": "",
+          "description": "- C# kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Mevcut sistemlerin CI/CD altyapısına taşınması ve performans iyileştirmeleri"
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Frontend Geliştirici",
+          "startDate": "2014",
+          "endDate": "2018",
+          "location": "",
+          "description": "- Go tabanlı web arayüzlerinin geliştirilmesi\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Swift ile CI/CD süreçlerinin kurulması ve otomasyonu"
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "",
+          "description": "- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\n- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma"
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "description": "- Canlı ortamda yaşanan hataların analizi ve giderilmesi\n- Veritabanı sorgularının optimize edilerek yant sürelerinin %40 azaltılması"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Derya Aydın\",\n    \"email\": \"derya.aydin@gmail.com\",\n    \"phone\": \"+905352782899\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://github.com/deryaaydin\"\n    ]\n  },\n  \"skills\": [\n    \"C#\",\n    \"Swift\",\n    \"Go\",\n    \"CI/CD\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Denizli Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"Denizli\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2023\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Go kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\"\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"description\": \"- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\\n- Swift ile REST API'lerin tasarlanması ve geliştirilmesi\\n- CI/CD tabanlı web arayüzlerinin geliştirilmesi\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\"\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"description\": \"- C# kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Mevcut sistemlerin CI/CD altyapısına taşınması ve performans iyileştirmeleri\"\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"description\": \"- Go tabanlı web arayüzlerinin geliştirilmesi\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Swift ile CI/CD süreçlerinin kurulması ve otomasyonu\"\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"description\": \"- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması\\n- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma\"\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"description\": \"- Canlı ortamda yaşanan hataların analizi ve giderilmesi\\n- Veritabanı sorgularının optimize edilerek yant sürelerinin %40 azaltılması\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.71,
+    "education": 12.82,
+    "work": 21.01,
+    "total": 46.540000000000006
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 153,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 145,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 713,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

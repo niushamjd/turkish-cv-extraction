@@ -1,0 +1,169 @@
+{
+  "id": "cv_00_00501",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Polat",
+        "email": "oguz_polat@hotmail.com",
+        "phone": "+90 551 568 3020",
+        "currentLocation": "Ankara",
+        "headline": "Finansal Analyst",
+        "links": [
+          "https://www.linkedin.com/in/oguzpolat"
+        ]
+      },
+      "skills": [
+        "Nakit Akış Yönetimi",
+        "Bütçeleme",
+        "SQL",
+        "VUK",
+        "Bloomberg",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İngilizce (Orta)"
+        },
+        {
+          "language": "Rusça",
+          "level": "Rusça"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Finans",
+          "startDate": "09/2018",
+          "endDate": "06/2020",
+          "gpa": "3,84/4,00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bankacılık ve Finans",
+          "startDate": "09/2012",
+          "endDate": "06/2016",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Borusan Holding",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "1/2023",
+          "endDate": "Halen",
+          "location": "",
+          "description": [
+            "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi",
+            "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+            "Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi",
+            "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları",
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi"
+          ]
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "3/2021",
+          "endDate": "7/2022",
+          "location": "",
+          "description": [
+            "Nakit akış tahminlerinin hazırlanması ve takibi",
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+            "UFRS'ye uygun konsolide finansal tabloların hazırlanması"
+          ]
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Finansal Analist",
+          "startDate": "4/2018",
+          "endDate": "3/2021",
+          "location": "",
+          "description": [
+            "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları",
+            "Nakit akış tahminlerinin hazırlanması ve takibi",
+            "Bütçeleme sistemine geçiş projesinde kilit kullanıcı olarak görev alma"
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Finansal Analist",
+          "startDate": "1/2017",
+          "endDate": "2/2018",
+          "location": "",
+          "description": [
+            "Bütçeleme ile finansal raporların hazırlanması ve yönetme sunulması",
+            "Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma"
+          ]
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetim Stajeri",
+          "startDate": "7/2014",
+          "endDate": "9/2014",
+          "location": "",
+          "description": [
+            "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi",
+            "UFRS'ye uygun konsolide finansal tabloların hazırlanması"
+          ]
+        },
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finans Stajeri",
+          "startDate": "7/2015",
+          "endDate": "8/2015",
+          "location": "",
+          "description": [
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+            "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+            "Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Polat\",\n    \"email\": \"oguz_polat@hotmail.com\",\n    \"phone\": \"+90 551 568 3020\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Finansal Analyst\",\n    \"links\": [\n      \"https://www.linkedin.com/in/oguzpolat\"\n    ]\n  },\n  \"skills\": [\n    \"Nakit Akış Yönetimi\",\n    \"Bütçeleme\",\n    \"SQL\",\n    \"VUK\",\n    \"Bloomberg\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İngilizce (Orta)\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"Rusça\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Finans\",\n      \"startDate\": \"09/2018\",\n      \"endDate\": \"06/2020\",\n      \"gpa\": \"3,84/4,00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"09/2012\",\n      \"endDate\": \"06/2016\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"1/2023\",\n      \"endDate\": \"Halen\",\n      \"location\": \"\",\n      \"description\": [\n        \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\",\n        \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n        \"Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\",\n        \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\",\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\"\n      ]\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"3/2021\",\n      \"endDate\": \"7/2022\",\n      \"location\": \"\",\n      \"description\": [\n        \"Nakit akış tahminlerinin hazırlanması ve takibi\",\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n        \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"4/2018\",\n      \"endDate\": \"3/2021\",\n      \"location\": \"\",\n      \"description\": [\n        \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\",\n        \"Nakit akış tahminlerinin hazırlanması ve takibi\",\n        \"Bütçeleme sistemine geçiş projesinde kilit kullanıcı olarak görev alma\"\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"1/2017\",\n      \"endDate\": \"2/2018\",\n      \"location\": \"\",\n      \"description\": [\n        \"Bütçeleme ile finansal raporların hazırlanması ve yönetme sunulması\",\n        \"Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\"\n      ]\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetim Stajeri\",\n      \"startDate\": \"7/2014\",\n      \"endDate\": \"9/2014\",\n      \"location\": \"\",\n      \"description\": [\n        \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\",\n        \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finans Stajeri\",\n      \"startDate\": \"7/2015\",\n      \"endDate\": \"8/2015\",\n      \"location\": \"\",\n      \"description\": [\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n        \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n        \"Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.49,
+    "education": 25.15,
+    "work": 34.77,
+    "total": 84.41
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 200,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 170,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 755,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

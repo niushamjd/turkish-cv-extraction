@@ -1,0 +1,139 @@
+{
+  "id": "cv_00_01910",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "BERK ÇETİN",
+        "email": "berk cetin@hotmail.com",
+        "phone": "+90 539 597 93 64",
+        "currentLocation": "Yenimahalle, Ankara",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "www.linkedin.com/in/berk cetin",
+          "www.berk cetin.dev"
+        ]
+      },
+      "skills": [
+        "Node.js",
+        "Redis",
+        "CI/CD",
+        "RabbitMQ"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2008-09",
+          "endDate": "2012-09",
+          "gpa": ""
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2008-09",
+          "endDate": "2008-09",
+          "gpa": "73/100"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2020",
+          "endDate": "2023",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Mimarı",
+          "startDate": "2018",
+          "endDate": "2019",
+          "location": "",
+          "description": "- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı.\n- Mevcut sistemlerin Node.js altyapisına taşınması ve performans iyileştirmeleri.\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi.\n- Redis ile REST API'lerin tasarlanması ve geliştirilmesi.\n- CI/CD tabanlı web arayüzlerinin geliştirilmesi"
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016",
+          "endDate": "2018",
+          "location": "",
+          "description": "- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\n- Redis kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.\n- CI/CD ile REST API'lerin tasarlanması ve geliştirilmesi\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi"
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2015",
+          "endDate": "2015",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Mobven",
+          "position": "Frontend Geliştirici",
+          "startDate": "2013",
+          "endDate": "2014",
+          "location": "",
+          "description": "- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Redis tabanlı web arayüzlerinin geliştirilmesi"
+        },
+        {
+          "company": "Peak Games",
+          "position": "Stajyer",
+          "startDate": "2011",
+          "endDate": "2011",
+          "location": "",
+          "description": "- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması.\n- Redis ile CI/CD süreçlerinin kurulması ve otomasyonu\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ine çikanılması"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"BERK ÇETİN\",\n    \"email\": \"berk cetin@hotmail.com\",\n    \"phone\": \"+90 539 597 93 64\",\n    \"currentLocation\": \"Yenimahalle, Ankara\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/berk cetin\",\n      \"www.berk cetin.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"Redis\",\n    \"CI/CD\",\n    \"RabbitMQ\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2008-09\",\n      \"endDate\": \"2012-09\",\n      \"gpa\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2008-09\",\n      \"endDate\": \"2008-09\",\n      \"gpa\": \"73/100\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"description\": \"- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı.\\n- Mevcut sistemlerin Node.js altyapisına taşınması ve performans iyileştirmeleri.\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi.\\n- Redis ile REST API'lerin tasarlanması ve geliştirilmesi.\\n- CI/CD tabanlı web arayüzlerinin geliştirilmesi\"\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"description\": \"- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\\n- Redis kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.\\n- CI/CD ile REST API'lerin tasarlanması ve geliştirilmesi\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\"\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"description\": \"- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Redis tabanlı web arayüzlerinin geliştirilmesi\"\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"\",\n      \"description\": \"- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması.\\n- Redis ile CI/CD süreçlerinin kurulması ve otomasyonu\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ine çikanılması\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.06,
+    "education": 12.86,
+    "work": 20.25,
+    "total": 46.17
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 176,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 153,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 674,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

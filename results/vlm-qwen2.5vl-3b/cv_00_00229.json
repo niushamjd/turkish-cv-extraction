@@ -1,0 +1,106 @@
+{
+  "id": "cv_00_00229",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Koç",
+        "email": "tugbakoc@hotmail.com",
+        "phone": "0 (532) 173 43 16",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/tugbakoc"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Japonca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Universitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2022",
+          "endDate": "2026",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Selçuk Üniversitesi",
+          "position": "Lisans - İşletme",
+          "startDate": "2022",
+          "endDate": "2026",
+          "location": "İstanbul",
+          "description": "Selçuk Üniversitesi Lisans - İşletme"
+        },
+        {
+          "company": "Pazarlama Stajeri",
+          "position": "Ülker",
+          "startDate": "2024",
+          "endDate": "2024",
+          "location": "İstanbul",
+          "description": "- Ajanslarla koordinasyon ve kreatif brief hazırlanması\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\n- Organik trafiğin bir yılda %60 artırılması\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması"
+        },
+        {
+          "company": "Stajyer",
+          "position": "Mavi",
+          "startDate": "2025",
+          "endDate": "2025",
+          "location": "İstanbul",
+          "description": "Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\n- Influencer iş birliklerinin yürütülmesi\n- Meta Ads kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\n- Adobe Photoshop ile web sitesi trafiğinin analiz edilip raporlanması\n- Rakip analizi ve pazar araştırmalarının yürütülmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Koç\",\n    \"email\": \"tugbakoc@hotmail.com\",\n    \"phone\": \"0 (532) 173 43 16\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/tugbakoc\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Universitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Selçuk Üniversitesi\",\n      \"position\": \"Lisans - İşletme\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"location\": \"İstanbul\",\n      \"description\": \"Selçuk Üniversitesi Lisans - İşletme\"\n    },\n    {\n      \"company\": \"Pazarlama Stajeri\",\n      \"position\": \"Ülker\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2024\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Ajanslarla koordinasyon ve kreatif brief hazırlanması\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\\n- Organik trafiğin bir yılda %60 artırılması\\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\"\n    },\n    {\n      \"company\": \"Stajyer\",\n      \"position\": \"Mavi\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025\",\n      \"location\": \"İstanbul\",\n      \"description\": \"Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\\n- Influencer iş birliklerinin yürütülmesi\\n- Meta Ads kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\\n- Adobe Photoshop ile web sitesi trafiğinin analiz edilip raporlanması\\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.82,
+    "education": 12.05,
+    "work": 16.3,
+    "total": 41.17
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 144,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 79,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 380,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

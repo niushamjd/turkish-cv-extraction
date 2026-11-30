@@ -1,0 +1,107 @@
+{
+  "id": "cv_00_01974",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": null,
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Lisans",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "2.67 / 4.00"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Doğuş Grubu",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "Ekm 2017",
+          "endDate": "Mayıs 2020",
+          "location": "",
+          "description": "- Aylık bordro süreçlerinin hatasız tamamlanması. Üniversite kariyer fuarlarında şirketin temsil edilmesi."
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "Kidemli İK İş Ortağı",
+          "startDate": "Kasım 2014",
+          "endDate": "Eylül 2017",
+          "location": "",
+          "description": "- Üniversite kariyer fuarlarında şirketin temsil edilmesi."
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "Kidemli İK İş Ortağı",
+          "startDate": "Eylül 2013",
+          "endDate": "Temmuz 2014",
+          "location": "",
+          "description": "- Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi. Çalışan bağıllığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması."
+        },
+        {
+          "company": "Doğuş Grubu",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "Kasım 2012",
+          "endDate": "Eylül 2013",
+          "location": "",
+          "description": "- Aylık bordro süreçlerinin hatasız tamamlanması."
+        },
+        {
+          "company": "Koş Holding",
+          "position": "İK Uzman Yardımcısı",
+          "startDate": "Kasım 2009",
+          "endDate": "Eylül 2012",
+          "location": "",
+          "description": "- Yıllık performans değerlendirme sürecinin koordinasyonu. LinkedIn Recruiter kullanılarak aday havuzunun oluşturulması."
+        },
+        {
+          "company": "Randstad",
+          "position": "Stajyer",
+          "startDate": "Haziran 2008",
+          "endDate": "Temmuz 2008",
+          "location": "",
+          "description": "- Oryantasyon programlarının planlanması ve yürütülmesi. Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Halil Özdemir\",\n    \"email\": \"halil.ozdemir@yandex.com\",\n    \"phone\": \"05389919460\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\"\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Bordro\",\n    \"SAP HR\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"LinkedIn Recruiter\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"2.67 / 4.00\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Doğuş Grubu\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"Ekm 2017\",\n      \"endDate\": \"Mayıs 2020\",\n      \"location\": \"\",\n      \"description\": \"- Aylık bordro süreçlerinin hatasız tamamlanması. Üniversite kariyer fuarlarında şirketin temsil edilmesi.\"\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"Kidemli İK İş Ortağı\",\n      \"startDate\": \"Kasım 2014\",\n      \"endDate\": \"Eylül 2017\",\n      \"location\": \"\",\n      \"description\": \"- Üniversite kariyer fuarlarında şirketin temsil edilmesi.\"\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"Kidemli İK İş Ortağı\",\n      \"startDate\": \"Eylül 2013\",\n      \"endDate\": \"Temmuz 2014\",\n      \"location\": \"\",\n      \"description\": \"- Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi. Çalışan bağıllığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması.\"\n    },\n    {\n      \"company\": \"Doğuş Grubu\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"Kasım 2012\",\n      \"endDate\": \"Eylül 2013\",\n      \"location\": \"\",\n      \"description\": \"- Aylık bordro süreçlerinin hatasız tamamlanması.\"\n    },\n    {\n      \"company\": \"Koş Holding\",\n      \"position\": \"İK Uzman Yardımcısı\",\n      \"startDate\": \"Kasım 2009\",\n      \"endDate\": \"Eylül 2012\",\n      \"location\": \"\",\n      \"description\": \"- Yıllık performans değerlendirme sürecinin koordinasyonu. LinkedIn Recruiter kullanılarak aday havuzunun oluşturulması.\"\n    },\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Haziran 2008\",\n      \"endDate\": \"Temmuz 2008\",\n      \"location\": \"\",\n      \"description\": \"- Oryantasyon programlarının planlanması ve yürütülmesi. Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 53.41,
+    "education": 22.7,
+    "work": 30.03,
+    "total": 106.14
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 2048,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": true
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 101,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 583,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

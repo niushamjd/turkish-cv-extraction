@@ -1,0 +1,132 @@
+{
+  "id": "cv_00_01610",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hüseyin Bozkurt",
+        "email": "huseyinbozkurt81@hotmail.com",
+        "phone": "+90 542 575 5986",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "github.com/huseyinbozkurt"
+        ]
+      },
+      "skills": [
+        "Python",
+        "TypeScript",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Kotlin",
+        "Spring Boot",
+        "REST API",
+        "SQL",
+        "Kafka",
+        "AWS",
+        "Node.js",
+        "Proje Yönetimi",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İngilizce"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Denizli Fen Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "09/2018",
+          "endDate": "06/2022",
+          "gpa": "82/100",
+          "location": "Denizli"
+        },
+        {
+          "school": "Izmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bilgisayar Mühendisliği",
+          "major": "Lisans",
+          "startDate": "09/2021",
+          "endDate": "06/2026",
+          "gpa": "",
+          "location": "Izmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Yazılım Stajeri",
+          "startDate": "06/2024",
+          "endDate": "07/2024",
+          "location": "Antalya",
+          "description": [
+            "Mevcut sistemlerinRabbitMQaltyapısınataşınmasıveperformansiyileştirmeleri",
+            "RabbitMQileCI/CDsüreçlerininkuralmasıveotomasyonu",
+            "Ödeme sistemlerientegrasyonlarınıngetirilmesivebakımı",
+            "Canlıortamdayaşananhatalarinanalizivegiderilmesi"
+          ]
+        },
+        {
+          "company": "Akkbank Teknoloji",
+          "position": "Yazılım Stajeri",
+          "startDate": "07/2025",
+          "endDate": "09/2025",
+          "location": "Kocaeli",
+          "description": [
+            "PostgreSQLtabanlıwebarayüzlereingeliştirilmesi",
+            "KafkaileRESTAPIlerintasarlanmasıvegeliştirilmesi",
+            "Kodinceleme(code review)süreçlerinekatılmvegençgeliştiricilerementorluk",
+            "Müşteri taleplerineyönelikyeniözelliklerinanalizediliphayatageçirilmesi",
+            "Veritabanisorgularınınoptimizeedilerekyantürerinin%40azaltılması"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hüseyin Bozkurt\",\n    \"email\": \"huseyinbozkurt81@hotmail.com\",\n    \"phone\": \"+90 542 575 5986\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/huseyinbozkurt\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"TypeScript\",\n    \"PostgreSQL\",\n    \"RabbitMQ\",\n    \"Kotlin\",\n    \"Spring Boot\",\n    \"REST API\",\n    \"SQL\",\n    \"Kafka\",\n    \"AWS\",\n    \"Node.js\",\n    \"Proje Yönetimi\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İngilizce\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Denizli Fen Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"09/2018\",\n      \"endDate\": \"06/2022\",\n      \"gpa\": \"82/100\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Izmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bilgisayar Mühendisliği\",\n      \"major\": \"Lisans\",\n      \"startDate\": \"09/2021\",\n      \"endDate\": \"06/2026\",\n      \"gpa\": \"\",\n      \"location\": \"Izmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Yazılım Stajeri\",\n      \"startDate\": \"06/2024\",\n      \"endDate\": \"07/2024\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"Mevcut sistemlerinRabbitMQaltyapısınataşınmasıveperformansiyileştirmeleri\",\n        \"RabbitMQileCI/CDsüreçlerininkuralmasıveotomasyonu\",\n        \"Ödeme sistemlerientegrasyonlarınıngetirilmesivebakımı\",\n        \"Canlıortamdayaşananhatalarinanalizivegiderilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Akkbank Teknoloji\",\n      \"position\": \"Yazılım Stajeri\",\n      \"startDate\": \"07/2025\",\n      \"endDate\": \"09/2025\",\n      \"location\": \"Kocaeli\",\n      \"description\": [\n        \"PostgreSQLtabanlıwebarayüzlereingeliştirilmesi\",\n        \"KafkaileRESTAPIlerintasarlanmasıvegeliştirilmesi\",\n        \"Kodinceleme(code review)süreçlerinekatılmvegençgeliştiricilerementorluk\",\n        \"Müşteri taleplerineyönelikyeniözelliklerinanalizediliphayatageçirilmesi\",\n        \"Veritabanisorgularınınoptimizeedilerekyantürerinin%40azaltılması\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.91,
+    "education": 13.3,
+    "work": 16.13,
+    "total": 43.34
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 232,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 177,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 379,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

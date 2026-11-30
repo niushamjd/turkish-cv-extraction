@@ -1,0 +1,111 @@
+{
+  "id": "cv_00_00001",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Can Işık",
+        "email": "eren.isik14@yandex.com",
+        "phone": "0530-580-15-49",
+        "currentLocation": "Ankara",
+        "headline": "Backend Geliştirici",
+        "links": [
+          "www.linkedin.com/in/erenisik",
+          "github.com/erenisik"
+        ]
+      },
+      "skills": [
+        "Flutter",
+        "React",
+        ".NET Core",
+        "REST API",
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "Kafka",
+        "Go",
+        "Git",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Lisans",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Obs",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "03.2022",
+          "endDate": "Present",
+          "location": "Ankara",
+          "description": "- Ödeme sistemlerini entegrasyonlarını geliştirme ve bakımı. Mevcut sistemlerin React altyapısına taşınması ve performans iyileştirmeleri."
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Geliştirici",
+          "startDate": "09.2020",
+          "endDate": "09.2024",
+          "location": "",
+          "description": "- Veritabanı sorgularını optimize ederek yanıt sürelerinin %40 azaltılması. Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Eren Can Işık\",\n    \"email\": \"eren.isik14@yandex.com\",\n    \"phone\": \"0530-580-15-49\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/erenisik\",\n      \"github.com/erenisik\"\n    ]\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"React\",\n    \".NET Core\",\n    \"REST API\",\n    \"Python\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"Kafka\",\n    \"Go\",\n    \"Git\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Obs\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"03.2022\",\n      \"endDate\": \"Present\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Ödeme sistemlerini entegrasyonlarını geliştirme ve bakımı. Mevcut sistemlerin React altyapısına taşınması ve performans iyileştirmeleri.\"\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"09.2020\",\n      \"endDate\": \"09.2024\",\n      \"location\": \"\",\n      \"description\": \"- Veritabanı sorgularını optimize ederek yanıt sürelerinin %40 azaltılması. Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 18.17,
+    "education": 12.99,
+    "work": 14.87,
+    "total": 46.03
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 217,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 100,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 232,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

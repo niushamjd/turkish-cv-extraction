@@ -1,0 +1,145 @@
+{
+  "id": "cv_00_01061",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Yıldırım",
+        "email": "duygu.yildirim@yandex.com",
+        "phone": "",
+        "currentLocation": "Sakarya / Türkiye",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "www.linkedin.com/in/duyguyildirim"
+        ]
+      },
+      "skills": [
+        "Hootsuite",
+        "Excel",
+        "Canva",
+        "Adobe Photoshop",
+        "Google Analytics",
+        "İçerik Pazarlaması"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "09/2002",
+          "endDate": "06/2006",
+          "gpa": "2.35/4",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2017-02",
+          "endDate": "2017-12",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Ülker",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2016-05",
+          "endDate": "2016-12",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2010-11",
+          "endDate": "2014-04",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkcell",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2010-07",
+          "endDate": "2010-08",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "İçerik Editörü",
+          "startDate": "2009-02",
+          "endDate": "2009-03",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Koton",
+          "position": "Stajyer",
+          "startDate": "2004-07",
+          "endDate": "2004-08",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkcell",
+          "position": "Pazarlama Stajeri",
+          "startDate": "2005-06",
+          "endDate": "2005-08",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Duygu Yıldırım\",\n    \"email\": \"duygu.yildirim@yandex.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Sakarya / Türkiye\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"www.linkedin.com/in/duyguyildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Hootsuite\",\n    \"Excel\",\n    \"Canva\",\n    \"Adobe Photoshop\",\n    \"Google Analytics\",\n    \"İçerik Pazarlaması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"09/2002\",\n      \"endDate\": \"06/2006\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2017-02\",\n      \"endDate\": \"2017-12\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2016-05\",\n      \"endDate\": \"2016-12\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2010-11\",\n      \"endDate\": \"2014-04\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2010-07\",\n      \"endDate\": \"2010-08\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2009-02\",\n      \"endDate\": \"2009-03\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2004-07\",\n      \"endDate\": \"2004-08\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Pazarlama Stajeri\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.28,
+    "education": 12.06,
+    "work": 17.09,
+    "total": 42.43
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 190,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 95,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 449,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

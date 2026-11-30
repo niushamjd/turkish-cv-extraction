@@ -1,0 +1,177 @@
+{
+  "id": "cv_00_01911",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Can Uzun",
+        "email": "can_uzun@gmail.com",
+        "phone": "+90 537 807 5620",
+        "currentLocation": "Samsun",
+        "headline": "Veri Analisti",
+        "links": [
+          "github.com/canuzun"
+        ]
+      },
+      "skills": [
+        "SQL",
+        "Türkçe (Anadil)",
+        "scikit-learn",
+        "İngilizce (İyi)",
+        "Power BI",
+        "Hadoop",
+        "TensorFlow",
+        "NumPy",
+        "Excel",
+        "Problem Çözme",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "İstatistik",
+          "major": "Doktora",
+          "startDate": "09/2022",
+          "endDate": "Halen",
+          "gpa": "2,64/4,00",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bilgisayar Mühendisliği",
+          "major": "Yüksek Lisans",
+          "startDate": "09/2020",
+          "endDate": "06/2022",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Ekonometri",
+          "major": "Lisans",
+          "startDate": "09/2014",
+          "endDate": "06/2018",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Getir",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "10/2025",
+          "endDate": "Halen, Bursa",
+          "location": "",
+          "description": [
+            "Veri kalitesi kontrollerinin otomatikleştirilmesi",
+            "Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi",
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı",
+            "Hadoop kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması"
+          ]
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "09/2022",
+          "endDate": "09/2025",
+          "location": "İzmir",
+          "description": [
+            "Excel ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi",
+            "TensorFlow ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı"
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Veri Mühendisi",
+          "startDate": "07/2018",
+          "endDate": "06/2022",
+          "location": "Bursa",
+          "description": [
+            "Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi",
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması",
+            "Veri kalitesi kontrollerinin otomatikleştirilmesi",
+            "Hadoop kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması",
+            "Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması"
+          ]
+        },
+        {
+          "company": "Akbank",
+          "position": "Veri Biliimi Stajyeri",
+          "startDate": "06/2016",
+          "endDate": "07/2016",
+          "location": "Antalya",
+          "description": [
+            "NumPy ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı",
+            "Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması",
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı",
+            "Excel ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi"
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Veri Biliimi Stajyeri",
+          "startDate": "06/2017",
+          "endDate": "08/2017",
+          "location": "Ankara",
+          "description": [
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması",
+            "Excel kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması",
+            "Veri kalitesi kontrollerinin otomatikleştirilmesi",
+            "Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi",
+            "Türkçe metinler için NumPy tabanlı duyguda analizi modeli geliştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Can Uzun\",\n    \"email\": \"can_uzun@gmail.com\",\n    \"phone\": \"+90 537 807 5620\",\n    \"currentLocation\": \"Samsun\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": [\n      \"github.com/canuzun\"\n    ]\n  },\n  \"skills\": [\n    \"SQL\",\n    \"Türkçe (Anadil)\",\n    \"scikit-learn\",\n    \"İngilizce (İyi)\",\n    \"Power BI\",\n    \"Hadoop\",\n    \"TensorFlow\",\n    \"NumPy\",\n    \"Excel\",\n    \"Problem Çözme\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"İstatistik\",\n      \"major\": \"Doktora\",\n      \"startDate\": \"09/2022\",\n      \"endDate\": \"Halen\",\n      \"gpa\": \"2,64/4,00\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bilgisayar Mühendisliği\",\n      \"major\": \"Yüksek Lisans\",\n      \"startDate\": \"09/2020\",\n      \"endDate\": \"06/2022\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Ekonometri\",\n      \"major\": \"Lisans\",\n      \"startDate\": \"09/2014\",\n      \"endDate\": \"06/2018\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"10/2025\",\n      \"endDate\": \"Halen, Bursa\",\n      \"location\": \"\",\n      \"description\": [\n        \"Veri kalitesi kontrollerinin otomatikleştirilmesi\",\n        \"Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi\",\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\",\n        \"Hadoop kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması\"\n      ]\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"09/2022\",\n      \"endDate\": \"09/2025\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Excel ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi\",\n        \"TensorFlow ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı\"\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"07/2018\",\n      \"endDate\": \"06/2022\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi\",\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\",\n        \"Veri kalitesi kontrollerinin otomatikleştirilmesi\",\n        \"Hadoop kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması\",\n        \"Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması\"\n      ]\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Veri Biliimi Stajyeri\",\n      \"startDate\": \"06/2016\",\n      \"endDate\": \"07/2016\",\n      \"location\": \"Antalya\",\n      \"description\": [\n        \"NumPy ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı\",\n        \"Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması\",\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\",\n        \"Excel ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Veri Biliimi Stajyeri\",\n      \"startDate\": \"06/2017\",\n      \"endDate\": \"08/2017\",\n      \"location\": \"Ankara\",\n      \"description\": [\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\",\n        \"Excel kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması\",\n        \"Veri kalitesi kontrollerinin otomatikleştirilmesi\",\n        \"Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\",\n        \"Türkçe metinler için NumPy tabanlı duyguda analizi modeli geliştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.47,
+    "education": 25.02,
+    "work": 33.84,
+    "total": 83.33
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 224,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 250,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 820,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

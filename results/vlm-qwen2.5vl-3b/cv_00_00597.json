@@ -1,0 +1,123 @@
+{
+  "id": "cv_00_00597",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Yıldırım",
+        "email": "gul_yildirim@gmail.com",
+        "phone": "0544-715-44-45",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/gulyildirim",
+          "https://github.com/gulyildirim"
+        ]
+      },
+      "skills": [
+        "Docker",
+        "REST API",
+        "Kafka",
+        "CI/CD",
+        "Git",
+        "Redis",
+        "Node.js",
+        "Microservices"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Çukurova Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2023-09",
+          "endDate": "2025-06",
+          "location": "İzmir"
+        },
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Lisans",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2019-09",
+          "endDate": "2023-06",
+          "location": "İzmir"
+        },
+        {
+          "school": "Atatürk Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Geliştirici",
+          "startDate": "10/2023",
+          "endDate": "Present",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Stajyer",
+          "startDate": "06/2022",
+          "endDate": "08/2022",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gül Yıldırım\",\n    \"email\": \"gul_yildirim@gmail.com\",\n    \"phone\": \"0544-715-44-45\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/gulyildirim\",\n      \"https://github.com/gulyildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"REST API\",\n    \"Kafka\",\n    \"CI/CD\",\n    \"Git\",\n    \"Redis\",\n    \"Node.js\",\n    \"Microservices\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Çukurova Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2025-06\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2023-06\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Atatürk Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"10/2023\",\n      \"endDate\": \"Present\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06/2022\",\n      \"endDate\": \"08/2022\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 14.18,
+    "education": 14.94,
+    "work": 12.98,
+    "total": 42.1
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 209,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 231,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 132,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

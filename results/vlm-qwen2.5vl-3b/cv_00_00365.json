@@ -1,0 +1,148 @@
+{
+  "id": "cv_00_00365",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "EREN GÜNDÖĞDU",
+        "email": "eren Gundogdu@gmail.com",
+        "phone": "+90 545 564 6037",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/eren Gundogdu"
+        ]
+      },
+      "skills": [
+        "Maliyet Muhasebesi",
+        "Power BI",
+        "Logo Tiger",
+        "Excel",
+        "Netsis",
+        "SAP FI",
+        "Bloomberg",
+        "UFRS",
+        "Nakit Akış Yönetimi",
+        "SQL",
+        "Microsoft Office",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe (Anadil)",
+          "level": "İngilizce (B1)"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Lisans",
+          "major": "İktisat",
+          "startDate": "2004-09",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ford Otosan",
+          "position": "İdemli Denetçi",
+          "startDate": "02.2024",
+          "endDate": "Devam ediyor",
+          "location": "Ankara",
+          "description": "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi."
+        },
+        {
+          "company": "Anadolu Efes",
+          "position": "Finans Müdürü",
+          "startDate": "11.2019",
+          "endDate": "10.2023",
+          "location": "İzmir",
+          "description": "Bloomberg ile finansal raporların hazırlanması ve yönetme sunulması. Nakit akış tahminlerinin hazırlanması ve takibi."
+        },
+        {
+          "company": "Anadolu Efes",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "07.2016",
+          "endDate": "09.2019",
+          "location": "Ankara",
+          "description": "Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi. Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi."
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "05.2014",
+          "endDate": "06.2016",
+          "location": "Antalya",
+          "description": "SAP FI sistemine geçiş projesinde kilit kullanıcı olarak görev alma. UFRS'ye uygun konsolide finansal tabloların hazırlanması."
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Finansal Analist",
+          "startDate": "01.2013",
+          "endDate": "04.2014",
+          "location": "Bursa",
+          "description": "Vergi beyannamelerinin hazırlanması ve mevzuat takibi. Maliyet analizleri ile operasyonel giderlerin %10 azaltılması."
+        },
+        {
+          "company": "Halkbank",
+          "position": "Denetim Stajeri",
+          "startDate": "06.2011",
+          "endDate": "08.2011",
+          "location": "Ankara",
+          "description": "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"EREN GÜNDÖĞDU\",\n    \"email\": \"eren Gundogdu@gmail.com\",\n    \"phone\": \"+90 545 564 6037\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/eren Gundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"Maliyet Muhasebesi\",\n    \"Power BI\",\n    \"Logo Tiger\",\n    \"Excel\",\n    \"Netsis\",\n    \"SAP FI\",\n    \"Bloomberg\",\n    \"UFRS\",\n    \"Nakit Akış Yönetimi\",\n    \"SQL\",\n    \"Microsoft Office\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe (Anadil)\",\n      \"level\": \"İngilizce (B1)\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İktisat\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"İdemli Denetçi\",\n      \"startDate\": \"02.2024\",\n      \"endDate\": \"Devam ediyor\",\n      \"location\": \"Ankara\",\n      \"description\": \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi.\"\n    },\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"11.2019\",\n      \"endDate\": \"10.2023\",\n      \"location\": \"İzmir\",\n      \"description\": \"Bloomberg ile finansal raporların hazırlanması ve yönetme sunulması. Nakit akış tahminlerinin hazırlanması ve takibi.\"\n    },\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"07.2016\",\n      \"endDate\": \"09.2019\",\n      \"location\": \"Ankara\",\n      \"description\": \"Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi. Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi.\"\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"05.2014\",\n      \"endDate\": \"06.2016\",\n      \"location\": \"Antalya\",\n      \"description\": \"SAP FI sistemine geçiş projesinde kilit kullanıcı olarak görev alma. UFRS'ye uygun konsolide finansal tabloların hazırlanması.\"\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"01.2013\",\n      \"endDate\": \"04.2014\",\n      \"location\": \"Bursa\",\n      \"description\": \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi. Maliyet analizleri ile operasyonel giderlerin %10 azaltılması.\"\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Denetim Stajeri\",\n      \"startDate\": \"06.2011\",\n      \"endDate\": \"08.2011\",\n      \"location\": \"Ankara\",\n      \"description\": \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.65,
+    "education": 13.15,
+    "work": 19.36,
+    "total": 46.16
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 209,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 162,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 593,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

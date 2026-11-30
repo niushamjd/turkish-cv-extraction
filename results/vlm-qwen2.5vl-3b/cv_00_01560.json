@@ -1,0 +1,154 @@
+{
+  "id": "cv_00_01560",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hülya Kılıç",
+        "email": "hulya.kilic7@gmail.com",
+        "phone": "+905535307185",
+        "currentLocation": "İstanbul",
+        "headline": "İK İş Ortağı",
+        "links": []
+      },
+      "skills": [
+        "LinkedIn Recruiter",
+        "Yetkinlik Bazlı Mülakat",
+        "İş Hukuku",
+        "SAP HR",
+        "Performans Yönetimi",
+        "Bordro",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2007-09",
+          "endDate": "2009-09",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-09",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Atatürk Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2002",
+          "endDate": "2002",
+          "gpa": "",
+          "location": "Mersin"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turcell",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2015",
+          "endDate": "present",
+          "location": "Antalya",
+          "description": "Ara 2015 - Devam ediyor, Antalya"
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2013",
+          "endDate": "2015",
+          "location": "Bursa",
+          "description": "Tem 2013 - Tem 2015, Bursa\n• Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\n•Üniversite kariyer fuarlarında şirketin temsil edilmesi"
+        },
+        {
+          "company": "Migros",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2012",
+          "endDate": "2013",
+          "location": "İstanbul",
+          "description": "Haz 2012 - Nis 2013, İstanbul\n•Oryantasyon programlarının planlanması ve yürütülmesi\n•Performans Yönetimi kullanişarak aday havuzunun oluşturulması"
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2010",
+          "endDate": "2012",
+          "location": "Bursa",
+          "description": "Haz 2010 - Şub 2012, Bursa\n•Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi\n•Üniversite kariyer fuarlarında şirketin temsil edilmesi"
+        },
+        {
+          "company": "Koç Holding",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "2006",
+          "endDate": "2010",
+          "location": "İzmir",
+          "description": "Kas 2006 - Mar 2010, İzmir\n•Üniversite kariyer fuarlarında şirketin temsil edilmesi\n•Çalışan bağıllılığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması\n•Aylık bordro süreçlerinin hatasız tamamlanması\n•Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi\n•Yıllık performans değerlendirme sürecinin koordinasyonu"
+        },
+        {
+          "company": "Turcell",
+          "position": "Stajyer",
+          "startDate": "2005",
+          "endDate": "2005",
+          "location": "Bursa",
+          "description": "Haz 2005 - Ağu 2005, Bursa\n•Bordro kullanılarak aday havuzunun oluşturulması\n•Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\n•Yıllık performans değerlendirme sürecinin koordinasyonu.\n•Oryantasyon programlarının planlanması ve yürütülmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hülya Kılıç\",\n    \"email\": \"hulya.kilic7@gmail.com\",\n    \"phone\": \"+905535307185\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"İK İş Ortağı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"LinkedIn Recruiter\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"İş Hukuku\",\n    \"SAP HR\",\n    \"Performans Yönetimi\",\n    \"Bordro\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2009-09\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-09\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Atatürk Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2002\",\n      \"endDate\": \"2002\",\n      \"gpa\": \"\",\n      \"location\": \"Mersin\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turcell\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"description\": \"Ara 2015 - Devam ediyor, Antalya\"\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2015\",\n      \"location\": \"Bursa\",\n      \"description\": \"Tem 2013 - Tem 2015, Bursa\\n• Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\\n•Üniversite kariyer fuarlarında şirketin temsil edilmesi\"\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2013\",\n      \"location\": \"İstanbul\",\n      \"description\": \"Haz 2012 - Nis 2013, İstanbul\\n•Oryantasyon programlarının planlanması ve yürütülmesi\\n•Performans Yönetimi kullanişarak aday havuzunun oluşturulması\"\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2012\",\n      \"location\": \"Bursa\",\n      \"description\": \"Haz 2010 - Şub 2012, Bursa\\n•Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi\\n•Üniversite kariyer fuarlarında şirketin temsil edilmesi\"\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2010\",\n      \"location\": \"İzmir\",\n      \"description\": \"Kas 2006 - Mar 2010, İzmir\\n•Üniversite kariyer fuarlarında şirketin temsil edilmesi\\n•Çalışan bağıllılığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması\\n•Aylık bordro süreçlerinin hatasız tamamlanması\\n•Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi\\n•Yıllık performans değerlendirme sürecinin koordinasyonu\"\n    },\n    {\n      \"company\": \"Turcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005\",\n      \"endDate\": \"2005\",\n      \"location\": \"Bursa\",\n      \"description\": \"Haz 2005 - Ağu 2005, Bursa\\n•Bordro kullanılarak aday havuzunun oluşturulması\\n•Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\\n•Yıllık performans değerlendirme sürecinin koordinasyonu.\\n•Oryantasyon programlarının planlanması ve yürütülmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.17,
+    "education": 24.86,
+    "work": 33.31,
+    "total": 82.34
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 194,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 228,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 772,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

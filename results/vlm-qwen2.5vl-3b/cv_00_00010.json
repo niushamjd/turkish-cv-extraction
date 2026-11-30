@@ -1,0 +1,131 @@
+{
+  "id": "cv_00_00010",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Sila Ece Işık",
+        "email": "sila.isik@gmail.com",
+        "phone": "+90 (543) 543 6367",
+        "currentLocation": "Kayseri",
+        "headline": "",
+        "links": [
+          "kayseri.linkedin.com/in/silaisik"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "09/2009",
+          "endDate": "06/2014",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Acar Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "06/2010",
+          "endDate": "",
+          "gpa": "",
+          "location": "Gaziantep"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Yıldız Teknik Üniversitesi",
+          "position": "Lisans",
+          "startDate": "09/2009",
+          "endDate": "06/2014",
+          "location": "İstanbul",
+          "description": ""
+        },
+        {
+          "company": "Acar Koleji",
+          "position": "İşletme",
+          "startDate": "06/2010",
+          "endDate": "",
+          "location": "Gaziantep",
+          "description": ""
+        },
+        {
+          "company": "Turkcell",
+          "position": "Kidemli Marka Yöneticisi",
+          "startDate": "04/2018",
+          "endDate": "Günümüz",
+          "location": "Antalya",
+          "description": ""
+        },
+        {
+          "company": "Turkcell",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "07/2014",
+          "endDate": "10/2017",
+          "location": "Antalya",
+          "description": ""
+        },
+        {
+          "company": "Koton",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "06/2013",
+          "endDate": "07/2013",
+          "location": "İstanbul",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Sila Ece Işık\",\n    \"email\": \"sila.isik@gmail.com\",\n    \"phone\": \"+90 (543) 543 6367\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"\",\n    \"links\": [\n      \"kayseri.linkedin.com/in/silaisik\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"09/2009\",\n      \"endDate\": \"06/2014\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Acar Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"06/2010\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Gaziantep\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Yıldız Teknik Üniversitesi\",\n      \"position\": \"Lisans\",\n      \"startDate\": \"09/2009\",\n      \"endDate\": \"06/2014\",\n      \"location\": \"İstanbul\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Acar Koleji\",\n      \"position\": \"İşletme\",\n      \"startDate\": \"06/2010\",\n      \"endDate\": \"\",\n      \"location\": \"Gaziantep\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Kidemli Marka Yöneticisi\",\n      \"startDate\": \"04/2018\",\n      \"endDate\": \"Günümüz\",\n      \"location\": \"Antalya\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"07/2014\",\n      \"endDate\": \"10/2017\",\n      \"location\": \"Antalya\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"06/2013\",\n      \"endDate\": \"07/2013\",\n      \"location\": \"İstanbul\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.61,
+    "education": 13.69,
+    "work": 16.39,
+    "total": 43.69
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 154,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 147,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 331,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

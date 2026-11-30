@@ -1,0 +1,135 @@
+{
+  "id": "cv_00_01032",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gökhan Aslan",
+        "email": "gokhan.aslan46@gmail.com",
+        "phone": "0 (533) 440 86 65",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/gokhanaslan"
+        ]
+      },
+      "skills": [
+        "R",
+        "Excel",
+        "Python",
+        "TensorFlow",
+        "Power BI",
+        "Makine Öğrenmesi",
+        "Hadoop",
+        "Liderlik",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans",
+          "major": "Ekonometri",
+          "startDate": "09/2016",
+          "endDate": "06/2020",
+          "gpa": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "10/2026",
+          "endDate": "Devam Ediyor",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Trendyol",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "06/2025",
+          "endDate": "09/2026",
+          "location": "",
+          "description": "- Veri kalitesi kontrolünün otomatikleştirilmesi. TensorFlow kullanılarak yönetme yönelik haftalık raporların ve dashboardların hazırlanması."
+        },
+        {
+          "company": "Migros",
+          "position": "Veri Mühendisi",
+          "startDate": "10/2023",
+          "endDate": "03/2025",
+          "location": "",
+          "description": "- TensorFlow ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi."
+        },
+        {
+          "company": "Yapı Kredi",
+          "position": "Veri Mühendisi",
+          "startDate": "12/2020",
+          "endDate": "04/2023",
+          "location": "",
+          "description": "- Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi."
+        },
+        {
+          "company": "Arçelik",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "06/2018",
+          "endDate": "08/2018",
+          "location": "",
+          "description": "- Excel ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı. Müşteri segmentasyonu çalışmaları ile pazarlama eikibe içgörü sağlanması."
+        },
+        {
+          "company": "Akbank",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "06/2019",
+          "endDate": "08/2019",
+          "location": "",
+          "description": "- Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı. İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gökhan Aslan\",\n    \"email\": \"gokhan.aslan46@gmail.com\",\n    \"phone\": \"0 (533) 440 86 65\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/gokhanaslan\"\n    ]\n  },\n  \"skills\": [\n    \"R\",\n    \"Excel\",\n    \"Python\",\n    \"TensorFlow\",\n    \"Power BI\",\n    \"Makine Öğrenmesi\",\n    \"Hadoop\",\n    \"Liderlik\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"09/2016\",\n      \"endDate\": \"06/2020\",\n      \"gpa\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"10/2026\",\n      \"endDate\": \"Devam Ediyor\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"06/2025\",\n      \"endDate\": \"09/2026\",\n      \"location\": \"\",\n      \"description\": \"- Veri kalitesi kontrolünün otomatikleştirilmesi. TensorFlow kullanılarak yönetme yönelik haftalık raporların ve dashboardların hazırlanması.\"\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"10/2023\",\n      \"endDate\": \"03/2025\",\n      \"location\": \"\",\n      \"description\": \"- TensorFlow ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi.\"\n    },\n    {\n      \"company\": \"Yapı Kredi\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"12/2020\",\n      \"endDate\": \"04/2023\",\n      \"location\": \"\",\n      \"description\": \"- Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi.\"\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"06/2018\",\n      \"endDate\": \"08/2018\",\n      \"location\": \"\",\n      \"description\": \"- Excel ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı. Müşteri segmentasyonu çalışmaları ile pazarlama eikibe içgörü sağlanması.\"\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"06/2019\",\n      \"endDate\": \"08/2019\",\n      \"location\": \"\",\n      \"description\": \"- Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı. İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 23.76,
+    "education": 22.4,
+    "work": 29.71,
+    "total": 75.87
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 183,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 78,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 553,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

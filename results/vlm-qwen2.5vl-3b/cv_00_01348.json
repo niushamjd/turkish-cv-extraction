@@ -1,0 +1,117 @@
+{
+  "id": "cv_00_01348",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Esra Yıldırım",
+        "email": "esra.yildirim@gmail.com",
+        "phone": "0 (506) 836 37 27",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": []
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Upper-Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Samsun Fen Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "Eyl 2017",
+          "endDate": "Haz 2021",
+          "gpa": "",
+          "location": "Samsun"
+        },
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Lisans",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "Eyl 2020",
+          "endDate": "Haz 2025",
+          "gpa": "2.36",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İnsan Kaynakları Uzmanı",
+          "position": "Devam ediyor",
+          "startDate": "Oca 2026",
+          "endDate": "present",
+          "location": "Enerjisa, İstanbul",
+          "description": [
+            "- Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi",
+            "- Yıllık performans değerlendirme sürecinin koordinasyonu",
+            "- Üniversite kariyer fuarlarında şirketin temsil edilmesi",
+            "- Aylık bordro süreçlerinin hatasız tamamlanması",
+            "- Oryantasyon programlarının planlanması ve yürütülmesi"
+          ]
+        },
+        {
+          "company": "Stajyer",
+          "position": "Kariyer.net, İstanbul",
+          "startDate": "Haz 2024",
+          "endDate": "Tem 2024",
+          "location": "İstanbul",
+          "description": [
+            "- Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması",
+            "- LinkedIn Recruiter kullanılarak aday havuzunun oluşturulması",
+            "- Çalışan bağlılığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması",
+            "- Aylık bordro süreçlerinin hatasız tamamlanması",
+            "- Oryantasyon programlarının planlanması ve yürütülmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Esra Yıldırım\",\n    \"email\": \"esra.yildirim@gmail.com\",\n    \"phone\": \"0 (506) 836 37 27\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-Intermediate\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Samsun Fen Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"Eyl 2017\",\n      \"endDate\": \"Haz 2021\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    },\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"Eyl 2020\",\n      \"endDate\": \"Haz 2025\",\n      \"gpa\": \"2.36\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"İnsan Kaynakları Uzmanı\",\n      \"position\": \"Devam ediyor\",\n      \"startDate\": \"Oca 2026\",\n      \"endDate\": \"present\",\n      \"location\": \"Enerjisa, İstanbul\",\n      \"description\": [\n        \"- Teknik ve teknik olmayan pozisyonlar için uctan uca işe alım süreçlerinin yönetimi\",\n        \"- Yıllık performans değerlendirme sürecinin koordinasyonu\",\n        \"- Üniversite kariyer fuarlarında şirketin temsil edilmesi\",\n        \"- Aylık bordro süreçlerinin hatasız tamamlanması\",\n        \"- Oryantasyon programlarının planlanması ve yürütülmesi\"\n      ]\n    },\n    {\n      \"company\": \"Stajyer\",\n      \"position\": \"Kariyer.net, İstanbul\",\n      \"startDate\": \"Haz 2024\",\n      \"endDate\": \"Tem 2024\",\n      \"location\": \"İstanbul\",\n      \"description\": [\n        \"- Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\",\n        \"- LinkedIn Recruiter kullanılarak aday havuzunun oluşturulması\",\n        \"- Çalışan bağlılığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması\",\n        \"- Aylık bordro süreçlerinin hatasız tamamlanması\",\n        \"- Oryantasyon programlarının planlanması ve yürütülmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.66,
+    "education": 13.74,
+    "work": 15.69,
+    "total": 42.09
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 134,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 171,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 336,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

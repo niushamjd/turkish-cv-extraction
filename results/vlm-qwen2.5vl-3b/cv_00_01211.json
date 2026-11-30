@@ -1,0 +1,140 @@
+{
+  "id": "cv_00_01211",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Yiğit Polat",
+        "email": "yigit.polat@outlook.com",
+        "phone": "0531 365 40 83",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://github.com/yigitpolat",
+          "https://www.yigitpolat.dev"
+        ]
+      },
+      "skills": [
+        "NET Core",
+        "Python",
+        "MongoDB",
+        "Spring Boot",
+        "Docker",
+        "TypeScript",
+        "AWS",
+        "SQL",
+        "Swift",
+        "Problem",
+        "Çözme",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi",
+          "degree": "Bilgisayar Mühendisliği",
+          "major": "Lisans",
+          "startDate": "2005-09",
+          "endDate": "2009-09",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Mimarı",
+          "startDate": "Aralık 2015",
+          "endDate": "Kasım 2017",
+          "location": "",
+          "description": "- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çikarilmasi\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi\n- Spring Boot tabanlı web arayuzlerinin geliştirilmesi"
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "Ocak 2015",
+          "endDate": "Aralık 2015",
+          "location": "",
+          "description": "- Kod inceleme (code review) süreçlerine katlim ve genç geliştiricilere mentorluk\n- Python kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Swift ile CI/CD süreçlerinin kurulmasi ve otomasyonu\n- Mevcut sistemlerin TypeScript altyapisına taşınması ve performans iyileştirmeleri\n- Veritabanı sorgularının optimize edilerek yanit sürelerinin %40 azaltilmasi"
+        },
+        {
+          "company": "Obs",
+          "position": "Senior Backend Developer",
+          "startDate": "Aralık 2012",
+          "endDate": "Ekim 2014",
+          "location": "",
+          "description": "- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çikarilmasi\n- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma"
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Geliştirici",
+          "startDate": "Mayıs 2011",
+          "endDate": "Kasım 2012",
+          "location": "",
+          "description": "- TypeScript ile REST API'lerin tasarlanmasi ve geliştirilmesi\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi"
+        },
+        {
+          "company": "Getir",
+          "position": "Frontend Geliştirici",
+          "startDate": "Ocak 2010",
+          "endDate": "Nisan 2011",
+          "location": "",
+          "description": "- AWS tabanlı web arayüzlerinin geliştirilmesi\n- Kod inceleme (code review) süreçlerine katlim ve genç geliştiricilere mentorluk\n- Veritabanı sorgularının optimize edilerek yanit sürelerinin %40 azaltilmasi\n- Mevcut sistemlerin MongoDB altyapisına taşınması ve performans iyileştirmeleri\n- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma"
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "Haziran 2008",
+          "endDate": "Ağustos 2008",
+          "location": "",
+          "description": "- MongoDB kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Canlı ortamda yaşanan hatalarnın analizi ve giderilmesi\n- Swift ile CI/CD süreçlerinin kurulmasi ve otomasyonu"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Yiğit Polat\",\n    \"email\": \"yigit.polat@outlook.com\",\n    \"phone\": \"0531 365 40 83\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://github.com/yigitpolat\",\n      \"https://www.yigitpolat.dev\"\n    ]\n  },\n  \"skills\": [\n    \"NET Core\",\n    \"Python\",\n    \"MongoDB\",\n    \"Spring Boot\",\n    \"Docker\",\n    \"TypeScript\",\n    \"AWS\",\n    \"SQL\",\n    \"Swift\",\n    \"Problem\",\n    \"Çözme\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi\",\n      \"degree\": \"Bilgisayar Mühendisliği\",\n      \"major\": \"Lisans\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-09\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"Aralık 2015\",\n      \"endDate\": \"Kasım 2017\",\n      \"location\": \"\",\n      \"description\": \"- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çikarilmasi\\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi\\n- Spring Boot tabanlı web arayuzlerinin geliştirilmesi\"\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"Ocak 2015\",\n      \"endDate\": \"Aralık 2015\",\n      \"location\": \"\",\n      \"description\": \"- Kod inceleme (code review) süreçlerine katlim ve genç geliştiricilere mentorluk\\n- Python kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Swift ile CI/CD süreçlerinin kurulmasi ve otomasyonu\\n- Mevcut sistemlerin TypeScript altyapisına taşınması ve performans iyileştirmeleri\\n- Veritabanı sorgularının optimize edilerek yanit sürelerinin %40 azaltilmasi\"\n    },\n    {\n      \"company\": \"Obs\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"Aralık 2012\",\n      \"endDate\": \"Ekim 2014\",\n      \"location\": \"\",\n      \"description\": \"- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakimi\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çikarilmasi\\n- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\"\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"Mayıs 2011\",\n      \"endDate\": \"Kasım 2012\",\n      \"location\": \"\",\n      \"description\": \"- TypeScript ile REST API'lerin tasarlanmasi ve geliştirilmesi\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\"\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"Ocak 2010\",\n      \"endDate\": \"Nisan 2011\",\n      \"location\": \"\",\n      \"description\": \"- AWS tabanlı web arayüzlerinin geliştirilmesi\\n- Kod inceleme (code review) süreçlerine katlim ve genç geliştiricilere mentorluk\\n- Veritabanı sorgularının optimize edilerek yanit sürelerinin %40 azaltilmasi\\n- Mevcut sistemlerin MongoDB altyapisına taşınması ve performans iyileştirmeleri\\n- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma\"\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"Haziran 2008\",\n      \"endDate\": \"Ağustos 2008\",\n      \"location\": \"\",\n      \"description\": \"- MongoDB kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Canlı ortamda yaşanan hatalarnın analizi ve giderilmesi\\n- Swift ile CI/CD süreçlerinin kurulmasi ve otomasyonu\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.62,
+    "education": 23.71,
+    "work": 35.12,
+    "total": 83.45
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 196,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 89,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 866,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

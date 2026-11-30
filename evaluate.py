@@ -126,13 +126,18 @@ class Counts:
         self.outputs = defaultdict(int)
         self.seconds: list[float] = []
 
-    def add(self, key: str, gold: str, pred: str) -> None:
+    def add(self, key: str, gold: str, pred: str, spurious_entry: bool = False) -> None:
+        """spurious_entry: the field belongs to a predicted entry with no gold match. Its values are
+        FPs, but not hallucinations (that rate is about fields the CV leaves empty; extra entries are
+        reported by #entries)."""
         c = self.c[key]
         if gold and pred == gold:
             c["tp"] += 1
             return
         if pred:
             c["fp"] += 1
+        if spurious_entry:
+            return
         if gold:
             c["fn"] += 1
         else:
@@ -187,6 +192,7 @@ def score_entries(counts: Counts, prefix: str, gold: list[dict], pred: list[dict
                   lines: list[str] | None = None) -> None:
     pairs = align(gold, pred, ALIGN_KEYS[prefix])
     for g, p in pairs:
+        spurious = g is None
         g, p = g or {}, p or {}
         for f in fields:
             if f == "description":
@@ -198,9 +204,9 @@ def score_entries(counts: Counts, prefix: str, gold: list[dict], pred: list[dict
                         pd = gd
                 elif gd:
                     counts.desc_sim.append(0.0)
-                counts.add(f"{prefix}.description", gd, pd)
+                counts.add(f"{prefix}.description", gd, pd, spurious)
             else:
-                counts.add(f"{prefix}.{f}", norm_field(f, g.get(f)), norm_field(f, p.get(f)))
+                counts.add(f"{prefix}.{f}", norm_field(f, g.get(f)), norm_field(f, p.get(f)), spurious)
         g_ptr = g.get("descriptionLines")
         if prefix == "work" and lines is not None and _valid_range(g_ptr, len(lines)) and "descriptionLines" in p:
             counts.ptr_iou.append(_range_iou(g_ptr, p.get("descriptionLines"), len(lines)))

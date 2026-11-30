@@ -1,0 +1,121 @@
+{
+  "id": "cv_00_00110",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Karaca",
+        "email": "begumkaraca86@gmail.com",
+        "phone": "+905356652520",
+        "currentLocation": "Beşiktaş / İstanbul",
+        "headline": "",
+        "links": [
+          "begumkaraca.com",
+          "linkedin.com/in/begumkaraca"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2021-09",
+          "endDate": "2023-09",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Çukurova Üniversitesi",
+          "degree": "Lisans",
+          "major": "Kamu Yönetimi",
+          "startDate": "2017-09",
+          "endDate": "2021-09",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Şimşek Fen Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2017-09",
+          "endDate": "2017-09",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Randstad",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "Tem 2026",
+          "endDate": "Devam ediyor",
+          "location": "",
+          "description": "- Oryantasyon programlarının planlanması ve yürütülmesi\n- Performans Yönetimi kullanılarak aday havuzunun oluşturulması"
+        },
+        {
+          "company": "Randstad",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "Nis 2023",
+          "endDate": "Tem 2026",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Migros",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "Kas 2021",
+          "endDate": "Nis 2023",
+          "location": "",
+          "description": "- Çalışan bağılılığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması\n- Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması.\n- Üniversite kariyer fuarlarında şirketin temsil edilmesi\n- Aylık bordro süreçlerinin hatasız tamamlanması.\n- Yıllık performans değerlendirme sürecinin koordinasyonu"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Begüm Karaca\",\n    \"email\": \"begumkaraca86@gmail.com\",\n    \"phone\": \"+905356652520\",\n    \"currentLocation\": \"Beşiktaş / İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"begumkaraca.com\",\n      \"linkedin.com/in/begumkaraca\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2023-09\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Çukurova Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Kamu Yönetimi\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2021-09\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Şimşek Fen Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2017-09\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"Tem 2026\",\n      \"endDate\": \"Devam ediyor\",\n      \"location\": \"\",\n      \"description\": \"- Oryantasyon programlarının planlanması ve yürütülmesi\\n- Performans Yönetimi kullanılarak aday havuzunun oluşturulması\"\n    },\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"Nis 2023\",\n      \"endDate\": \"Tem 2026\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"Kas 2021\",\n      \"endDate\": \"Nis 2023\",\n      \"location\": \"\",\n      \"description\": \"- Çalışan bağılılığı anketinin yürütülmesi ve aksiyon planlarının hazırlanması\\n- Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması.\\n- Üniversite kariyer fuarlarında şirketin temsil edilmesi\\n- Aylık bordro süreçlerinin hatasız tamamlanması.\\n- Yıllık performans değerlendirme sürecinin koordinasyonu\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.69,
+    "education": 14.1,
+    "work": 15.31,
+    "total": 42.1
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 137,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 229,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 322,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

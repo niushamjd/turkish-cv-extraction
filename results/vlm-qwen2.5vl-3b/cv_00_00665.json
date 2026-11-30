@@ -1,0 +1,140 @@
+{
+  "id": "cv_00_00665",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Selin Işık",
+        "email": "selin.isik@yandex.com",
+        "phone": "0530 507 50 19",
+        "currentLocation": "Kocaeli / Türkiye",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/selinisik"
+        ]
+      },
+      "skills": [
+        "CRM",
+        "Excel",
+        "Marka Yönetimi",
+        "Google Analytics",
+        "SEO",
+        "SEM",
+        "Meta Ads",
+        "Hootsuite",
+        "Adobe Photoshop",
+        "HubSpot"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2009-09",
+          "endDate": "2014-09",
+          "gpa": "3.34/4"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turcell",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2023-01",
+          "endDate": "2025-12",
+          "location": "Kocaeli",
+          "description": "- SEO ile web sitesi trafiğinin analiz edilip raporlanması\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\n- Adobe Photoshop kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu"
+        },
+        {
+          "company": "Eti Gida",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2021-01",
+          "endDate": "2022-12",
+          "location": "",
+          "description": "- Rakip analizi ve pazar araştırmalarının yürütülmesi\n- SEO ile web sitesi trafiğinin analiz edilip raporlanması"
+        },
+        {
+          "company": "DeFacto",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2018-01",
+          "endDate": "2021-12",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Hüriyet",
+          "position": "Sosyal Medya Uzman",
+          "startDate": "2017-01",
+          "endDate": "2018-12",
+          "location": "",
+          "description": "- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\n- Organik trafiğin bir yılda %60 artırılması\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\n- Influencer iş birliklerinin yürütülmesi"
+        },
+        {
+          "company": "Eti Gida",
+          "position": "Sosyal Medya Uzman",
+          "startDate": "2014-01",
+          "endDate": "2017-12",
+          "location": "",
+          "description": "- Ajanslarla koordinasyon ve kreatif brief hazırlanması\n- Google Analytics kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\n- HubSpot ile web sitesi trafiğinin analiz edilip raporlanması"
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Stajyer",
+          "startDate": "2013-01",
+          "endDate": "2013-12",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Selin Işık\",\n    \"email\": \"selin.isik@yandex.com\",\n    \"phone\": \"0530 507 50 19\",\n    \"currentLocation\": \"Kocaeli / Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/selinisik\"\n    ]\n  },\n  \"skills\": [\n    \"CRM\",\n    \"Excel\",\n    \"Marka Yönetimi\",\n    \"Google Analytics\",\n    \"SEO\",\n    \"SEM\",\n    \"Meta Ads\",\n    \"Hootsuite\",\n    \"Adobe Photoshop\",\n    \"HubSpot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2014-09\",\n      \"gpa\": \"3.34/4\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turcell\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2025-12\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- SEO ile web sitesi trafiğinin analiz edilip raporlanması\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\\n- Adobe Photoshop kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\"\n    },\n    {\n      \"company\": \"Eti Gida\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2022-12\",\n      \"location\": \"\",\n      \"description\": \"- Rakip analizi ve pazar araştırmalarının yürütülmesi\\n- SEO ile web sitesi trafiğinin analiz edilip raporlanması\"\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Hüriyet\",\n      \"position\": \"Sosyal Medya Uzman\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2018-12\",\n      \"location\": \"\",\n      \"description\": \"- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\\n- Organik trafiğin bir yılda %60 artırılması\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\\n- Influencer iş birliklerinin yürütülmesi\"\n    },\n    {\n      \"company\": \"Eti Gida\",\n      \"position\": \"Sosyal Medya Uzman\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2017-12\",\n      \"location\": \"\",\n      \"description\": \"- Ajanslarla koordinasyon ve kreatif brief hazırlanması\\n- Google Analytics kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\\n- HubSpot ile web sitesi trafiğinin analiz edilip raporlanması\"\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2013-12\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.13,
+    "education": 22.74,
+    "work": 31.36,
+    "total": 78.22999999999999
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 202,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 87,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 658,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

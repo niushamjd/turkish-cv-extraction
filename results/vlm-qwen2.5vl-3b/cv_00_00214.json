@@ -1,0 +1,143 @@
+{
+  "id": "cv_00_00214",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ece Tekin",
+        "email": "etekin@gmail.com",
+        "phone": "+905436531824",
+        "currentLocation": "Ankara",
+        "headline": "13 yıllık deneyime sahip, dijital pazarlama alanında çalışan, takım çalışmasına yakın ve sürekli öğrenmeye açık bir profesyonelim.",
+        "links": [
+          "www.linkedin.com/in/ecetekin"
+        ]
+      },
+      "skills": [
+        "SEM",
+        "Marka Yönetimi",
+        "Excel",
+        "Meta Ads",
+        "SEO",
+        "Google Analytics",
+        "Google Ads",
+        "Canva"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "",
+          "major": "Pazarlama",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto, Ankara",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2023-08",
+          "endDate": "Halen",
+          "location": "Ankara",
+          "description": "- Ajanslarla koordinasyon ve kreatif brief hazırlanması.\n- Organik trafiğin bir yılda %60 artırılması\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi"
+        },
+        {
+          "company": "DeFacto, Ankara",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2020-07",
+          "endDate": "2023-03",
+          "location": "Ankara",
+          "description": "- Google Analytics ile web sitesi trafiğinin analiz edilip raporlanması\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması"
+        },
+        {
+          "company": "Mavi, Bursa",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2017-08",
+          "endDate": "2020-05",
+          "location": "Bursa",
+          "description": ""
+        },
+        {
+          "company": "Unilever Türkiye, Antalya",
+          "position": "İçerik Editörü",
+          "startDate": "2016-01",
+          "endDate": "2017-02",
+          "location": "Antalya",
+          "description": ""
+        },
+        {
+          "company": "Sabancı Holding, Ankara",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2014-02",
+          "endDate": "2015-09",
+          "location": "Ankara",
+          "description": "- Yeni ürün lanzmanı için 360 derece iletişim planının hazırlanması\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\n- Influencer iş birliklerinin yürütülmesi"
+        },
+        {
+          "company": "DeFacto, İzmir",
+          "position": "Pazarlama Stajeri",
+          "startDate": "2011-07",
+          "endDate": "2011-08",
+          "location": "İzmir",
+          "description": "- Organik trafiğin bir yılda %60 artırılması\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi.\n- Google Analytics kampiyalarının planlanması, yönetimi ve bütçe optimizasyonu"
+        },
+        {
+          "company": "Turkcell, Bursa",
+          "position": "Stajyer",
+          "startDate": "2012-07",
+          "endDate": "2012-08",
+          "location": "Bursa",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ece Tekin\",\n    \"email\": \"etekin@gmail.com\",\n    \"phone\": \"+905436531824\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"13 yıllık deneyime sahip, dijital pazarlama alanında çalışan, takım çalışmasına yakın ve sürekli öğrenmeye açık bir profesyonelim.\",\n    \"links\": [\n      \"www.linkedin.com/in/ecetekin\"\n    ]\n  },\n  \"skills\": [\n    \"SEM\",\n    \"Marka Yönetimi\",\n    \"Excel\",\n    \"Meta Ads\",\n    \"SEO\",\n    \"Google Analytics\",\n    \"Google Ads\",\n    \"Canva\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto, Ankara\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2023-08\",\n      \"endDate\": \"Halen\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Ajanslarla koordinasyon ve kreatif brief hazırlanması.\\n- Organik trafiğin bir yılda %60 artırılması\\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\"\n    },\n    {\n      \"company\": \"DeFacto, Ankara\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2020-07\",\n      \"endDate\": \"2023-03\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Google Analytics ile web sitesi trafiğinin analiz edilip raporlanması\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\"\n    },\n    {\n      \"company\": \"Mavi, Bursa\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2017-08\",\n      \"endDate\": \"2020-05\",\n      \"location\": \"Bursa\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Unilever Türkiye, Antalya\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2017-02\",\n      \"location\": \"Antalya\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Sabancı Holding, Ankara\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Yeni ürün lanzmanı için 360 derece iletişim planının hazırlanması\\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\\n- Influencer iş birliklerinin yürütülmesi\"\n    },\n    {\n      \"company\": \"DeFacto, İzmir\",\n      \"position\": \"Pazarlama Stajeri\",\n      \"startDate\": \"2011-07\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"İzmir\",\n      \"description\": \"- Organik trafiğin bir yılda %60 artırılması\\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi.\\n- Google Analytics kampiyalarının planlanması, yönetimi ve bütçe optimizasyonu\"\n    },\n    {\n      \"company\": \"Turkcell, Bursa\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012-07\",\n      \"endDate\": \"2012-08\",\n      \"location\": \"Bursa\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.12,
+    "education": 22.5,
+    "work": 31.86,
+    "total": 78.48
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 194,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 87,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 692,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

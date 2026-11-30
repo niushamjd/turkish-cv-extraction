@@ -1,0 +1,113 @@
+{
+  "id": "cv_00_00816",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Şahin",
+        "email": "gul.sahin@gmail.com",
+        "phone": "0505 452 43 59",
+        "currentLocation": "Mersin, Türkiye",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/gulsahin"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Kafka",
+        "Docker",
+        "React",
+        "AWS",
+        "RabbitMQ",
+        ".NET Core"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Lisans",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "09/2011",
+          "endDate": "06/2015",
+          "gpa": "87/100"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sahibinden.com",
+          "position": "Frontend Geliştirici",
+          "startDate": "02/2018",
+          "endDate": "01/2021",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Obs",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "12/2015",
+          "endDate": "09/2017",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "07/2014",
+          "endDate": "09/2014",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gül Şahin\",\n    \"email\": \"gul.sahin@gmail.com\",\n    \"phone\": \"0505 452 43 59\",\n    \"currentLocation\": \"Mersin, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/gulsahin\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Kafka\",\n    \"Docker\",\n    \"React\",\n    \"AWS\",\n    \"RabbitMQ\",\n    \".NET Core\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"09/2011\",\n      \"endDate\": \"06/2015\",\n      \"gpa\": \"87/100\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"02/2018\",\n      \"endDate\": \"01/2021\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Obs\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"12/2015\",\n      \"endDate\": \"09/2017\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"07/2014\",\n      \"endDate\": \"09/2014\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.16,
+    "education": 12.03,
+    "work": 13.54,
+    "total": 38.73
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 185,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 94,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 206,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

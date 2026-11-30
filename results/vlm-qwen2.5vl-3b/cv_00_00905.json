@@ -1,0 +1,146 @@
+{
+  "id": "cv_00_00905",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Kaya",
+        "email": "tugbakaya@gmail.com",
+        "phone": "+90 (505) 221 5831",
+        "currentLocation": "Bursa",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/tugbakaya"
+        ]
+      },
+      "skills": [
+        "Power BI",
+        "UFRS",
+        "Bütçeleme",
+        "Nakit Akış Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gündoğdu Koleji",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "09/2002",
+          "endDate": "06/2006",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bankacılık ve Finans",
+          "startDate": "09/2006",
+          "endDate": "06/2010",
+          "gpa": "2.56",
+          "location": ""
+        },
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "09/2010",
+          "endDate": "06/2012",
+          "gpa": "3.86",
+          "location": ""
+        },
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "İşletme (MBA)",
+          "major": "İşletme",
+          "startDate": "09/2012",
+          "endDate": "06/2016",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Halkbank",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "02/2016",
+          "endDate": "Halen",
+          "location": "Bursa",
+          "description": [
+            "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+            "Vergi beyannamelerinin hazırlanması ve mevzuat takibi.",
+            "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi"
+          ]
+        },
+        {
+          "company": "Ziraat Bankası",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "07/2013",
+          "endDate": "10/2015",
+          "location": "İzmir",
+          "description": [
+            "Nakit Akış Yönetimi ile finansal raporların hazırlanması ve yönetimte sunulması",
+            "UFRS'ye uygun konsolide finansal tabloların hazırlanması",
+            "UFRS sistemine geçiş projesinde kilit kullanıcı olarak görev alma"
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "08/2010",
+          "endDate": "02/2013",
+          "location": "İzmir",
+          "description": [
+            "Bağımsız denetim projelerinde saha çalışmalarıının yürütülmesi",
+            "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları",
+            "Nakit akış tahminlerinin hazırlanması ve takibi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Kaya\",\n    \"email\": \"tugbakaya@gmail.com\",\n    \"phone\": \"+90 (505) 221 5831\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/tugbakaya\"\n    ]\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"UFRS\",\n    \"Bütçeleme\",\n    \"Nakit Akış Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gündoğdu Koleji\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"09/2002\",\n      \"endDate\": \"06/2006\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"09/2006\",\n      \"endDate\": \"06/2010\",\n      \"gpa\": \"2.56\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"09/2010\",\n      \"endDate\": \"06/2012\",\n      \"gpa\": \"3.86\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"İşletme (MBA)\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"09/2012\",\n      \"endDate\": \"06/2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"02/2016\",\n      \"endDate\": \"Halen\",\n      \"location\": \"Bursa\",\n      \"description\": [\n        \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n        \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi.\",\n        \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\"\n      ]\n    },\n    {\n      \"company\": \"Ziraat Bankası\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"07/2013\",\n      \"endDate\": \"10/2015\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Nakit Akış Yönetimi ile finansal raporların hazırlanması ve yönetimte sunulması\",\n        \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\",\n        \"UFRS sistemine geçiş projesinde kilit kullanıcı olarak görev alma\"\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"08/2010\",\n      \"endDate\": \"02/2013\",\n      \"location\": \"İzmir\",\n      \"description\": [\n        \"Bağımsız denetim projelerinde saha çalışmalarıının yürütülmesi\",\n        \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\",\n        \"Nakit akış tahminlerinin hazırlanması ve takibi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.89,
+    "education": 15.3,
+    "work": 16.5,
+    "total": 44.69
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 156,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 317,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 408,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

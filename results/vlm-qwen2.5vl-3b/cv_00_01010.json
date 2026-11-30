@@ -1,0 +1,135 @@
+{
+  "id": "cv_00_01010",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Karaca",
+        "email": "oguz.karaca75@hotmail.com",
+        "phone": "+90 535 658 6172",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. finans ve muhasebe alanında kariyerimi ilerletmek istiyorum.",
+        "links": [
+          "www.oguzkaraca.com"
+        ]
+      },
+      "skills": [
+        "UFRS",
+        "Nakit Akış Yönetimi",
+        "Netics",
+        "SAP FI",
+        "Power BI",
+        "Bütçeleme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2019-09",
+          "endDate": "2021-06",
+          "gpa": "2.35",
+          "location": ""
+        },
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2014-09",
+          "endDate": "2019-06",
+          "gpa": "2.76 / 4.00",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2015-06",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "PwC Türkiye",
+          "position": "Finans Müdürü",
+          "startDate": "2025-09",
+          "endDate": "Devam ediyor",
+          "location": "İzmir",
+          "description": "UFRS'ye uygun konsolide finansal tabloların hazırlanması\nBağımsız denetim projelerinde saha çalışmalarıın yürütülmesi\nNakit akış tahminlerinin hazırlanması ve takibi"
+        },
+        {
+          "company": "PwC Türkiye",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2020-02",
+          "endDate": "2023-04",
+          "location": "Ankara",
+          "description": "UFRS sistemine geçiş projesinde kilit kullanıcı olarak görev alma\nNakit akış tahminlerinin hazırlanması ve takibi\nAylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi"
+        },
+        {
+          "company": "Halkbank",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2023-04",
+          "endDate": "2024-06",
+          "location": "Ankara",
+          "description": "UFRS ile finansal raporların hazırlanması ve yönetme sunulması\nBağımsız denetim projelerinde saha çalışmalarıın yürütülmesi\nMaliyet analizleri ile operasyonel giderlerin %10 azaltılması\nVergi beyannamelerinin hazırlanması ve mevzuat takibi"
+        },
+        {
+          "company": "EYTürkiye",
+          "position": "Kidemli Denetçi",
+          "startDate": "2024-06",
+          "endDate": "2025-04",
+          "location": "Bursa",
+          "description": "UFRS'ye uygun konsolide finansal tabloların hazırlanması\nYatırım projeleri için fizibilite ve finansal modelleme çalışmaları.\nBağımsız denetim projelerinde saha çalışmalarıın yürütülmesi\nNakit akış tahminlerinin hazırlanması ve takibi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Karaca\",\n    \"email\": \"oguz.karaca75@hotmail.com\",\n    \"phone\": \"+90 535 658 6172\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. finans ve muhasebe alanında kariyerimi ilerletmek istiyorum.\",\n    \"links\": [\n      \"www.oguzkaraca.com\"\n    ]\n  },\n  \"skills\": [\n    \"UFRS\",\n    \"Nakit Akış Yönetimi\",\n    \"Netics\",\n    \"SAP FI\",\n    \"Power BI\",\n    \"Bütçeleme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"2.35\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"2.76 / 4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2015-06\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"Devam ediyor\",\n      \"location\": \"İzmir\",\n      \"description\": \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\\nBağımsız denetim projelerinde saha çalışmalarıın yürütülmesi\\nNakit akış tahminlerinin hazırlanması ve takibi\"\n    },\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2020-02\",\n      \"endDate\": \"2023-04\",\n      \"location\": \"Ankara\",\n      \"description\": \"UFRS sistemine geçiş projesinde kilit kullanıcı olarak görev alma\\nNakit akış tahminlerinin hazırlanması ve takibi\\nAylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\"\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2023-04\",\n      \"endDate\": \"2024-06\",\n      \"location\": \"Ankara\",\n      \"description\": \"UFRS ile finansal raporların hazırlanması ve yönetme sunulması\\nBağımsız denetim projelerinde saha çalışmalarıın yürütülmesi\\nMaliyet analizleri ile operasyonel giderlerin %10 azaltılması\\nVergi beyannamelerinin hazırlanması ve mevzuat takibi\"\n    },\n    {\n      \"company\": \"EYTürkiye\",\n      \"position\": \"Kidemli Denetçi\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2025-04\",\n      \"location\": \"Bursa\",\n      \"description\": \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\\nYatırım projeleri için fizibilite ve finansal modelleme çalışmaları.\\nBağımsız denetim projelerinde saha çalışmalarıın yürütülmesi\\nNakit akış tahminlerinin hazırlanması ve takibi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.27,
+    "education": 24.95,
+    "work": 29.38,
+    "total": 78.6
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 215,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 245,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 532,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

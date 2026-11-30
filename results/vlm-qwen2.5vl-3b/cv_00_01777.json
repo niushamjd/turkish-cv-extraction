@@ -1,0 +1,160 @@
+{
+  "id": "cv_00_01777",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Kaya",
+        "email": "ekaya@hotmail.com",
+        "phone": "+90 505 346 4350",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/erenkaya"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "İçerik Pazarlaması",
+        "Google Analytics",
+        "CRM",
+        "Marka Yönetimi",
+        "Meta Ads",
+        "HubSpot",
+        "SEM",
+        "E-posta Pazarlaması",
+        "SEO",
+        "Adobe Photoshop"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Pazarlama",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "3,43/4,00",
+          "location": "Trabzon"
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2004-09",
+          "endDate": "2009-06",
+          "gpa": "2,52/4,00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabanç Holding",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2020-01",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "description": "- Excel ile web sitesi trafiğinin analiz edilip raporlanması\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması"
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2015-11",
+          "endDate": "2019-10",
+          "location": "İzmir",
+          "description": "- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması"
+        },
+        {
+          "company": "Boyner",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2012-10",
+          "endDate": "2015-10",
+          "location": "Antalya",
+          "description": "- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\n- Adobe Photoshop ile web sitesi trafiğinin analiz edilip raporlanması"
+        },
+        {
+          "company": "İçerik Editörü",
+          "position": "",
+          "startDate": "2012-01",
+          "endDate": "2012-04",
+          "location": "İzmir",
+          "description": "- HubSpot ile web sitesi trafiğinin analiz edilip raporlanması.\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması"
+        },
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Stajeri",
+          "startDate": "2007-06",
+          "endDate": "2007-08",
+          "location": "Kocaeli",
+          "description": "- Marka Yönetimi kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu.\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\n- E-posta bültenlerinin hazırlanması ve açılma oranının takibi\n- Organik trafiğin bir yılda %60 artırılması\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması"
+        },
+        {
+          "company": "Unilever Türkiye",
+          "position": "Pazarlama Stajeri",
+          "startDate": "2008-06",
+          "endDate": "2008-08",
+          "location": "Kocaeli",
+          "description": "- Influencer iş birliklerinin yürütülmesi\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Eren Kaya\",\n    \"email\": \"ekaya@hotmail.com\",\n    \"phone\": \"+90 505 346 4350\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/erenkaya\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"İçerik Pazarlaması\",\n    \"Google Analytics\",\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Meta Ads\",\n    \"HubSpot\",\n    \"SEM\",\n    \"E-posta Pazarlaması\",\n    \"SEO\",\n    \"Adobe Photoshop\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"3,43/4,00\",\n      \"location\": \"Trabzon\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"2,52/4,00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2001-09\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabanç Holding\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Excel ile web sitesi trafiğinin analiz edilip raporlanması\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\"\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2015-11\",\n      \"endDate\": \"2019-10\",\n      \"location\": \"İzmir\",\n      \"description\": \"- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\"\n    },\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2012-10\",\n      \"endDate\": \"2015-10\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\\n- Adobe Photoshop ile web sitesi trafiğinin analiz edilip raporlanması\"\n    },\n    {\n      \"company\": \"İçerik Editörü\",\n      \"position\": \"\",\n      \"startDate\": \"2012-01\",\n      \"endDate\": \"2012-04\",\n      \"location\": \"İzmir\",\n      \"description\": \"- HubSpot ile web sitesi trafiğinin analiz edilip raporlanması.\\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\"\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Stajeri\",\n      \"startDate\": \"2007-06\",\n      \"endDate\": \"2007-08\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Marka Yönetimi kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu.\\n- Rakip analizi ve pazar araştırmalarının yürütülmesi\\n- E-posta bültenlerinin hazırlanması ve açılma oranının takibi\\n- Organik trafiğin bir yılda %60 artırılması\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\"\n    },\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"Pazarlama Stajeri\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Influencer iş birliklerinin yürütülmesi\\n- Ajanslarla koordinasyon ve kreatif brief hazırlanması\\n- Marka sosyal medya hesaplarının içerik takviminin hazırlanması\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.45,
+    "education": 25.27,
+    "work": 32.56,
+    "total": 82.28
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 213,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 253,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 725,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

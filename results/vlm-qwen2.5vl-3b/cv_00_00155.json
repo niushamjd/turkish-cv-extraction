@@ -1,0 +1,108 @@
+{
+  "id": "cv_00_00155",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Karaca",
+        "email": "kaan_karaca@gmail.com",
+        "phone": "+90 538 416 67 67",
+        "currentLocation": "İstanbul",
+        "headline": "Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. dijital pazarlama alanında kariyerimi ilerletmek istiyorum.",
+        "links": [
+          "linkedin.com/in/kaankaraca"
+        ]
+      },
+      "skills": [
+        "Sosyal Medya Uzmanı",
+        "Rakip analizi ve pazar araştırmalarının yürütülmesi",
+        "Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması",
+        "CRM kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu",
+        "Organik trafiğin bir yılda %60 artırılması",
+        "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        },
+        {
+          "language": "Almanca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Lisans",
+          "major": "Pazarlama",
+          "startDate": "09/2018",
+          "endDate": "06/2023",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Pazarlama",
+          "startDate": "09/2023",
+          "endDate": "06/2025",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "02/2024",
+          "endDate": "10/2026",
+          "location": "Antalya",
+          "description": "- Rakip analizi ve pazar araştırmalarının yürütülmesi.\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\n- CRM kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\n- Organik trafiğin bir yılda %60 artırılması\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Kaan Karaca\",\n    \"email\": \"kaan_karaca@gmail.com\",\n    \"phone\": \"+90 538 416 67 67\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. dijital pazarlama alanında kariyerimi ilerletmek istiyorum.\",\n    \"links\": [\n      \"linkedin.com/in/kaankaraca\"\n    ]\n  },\n  \"skills\": [\n    \"Sosyal Medya Uzmanı\",\n    \"Rakip analizi ve pazar araştırmalarının yürütülmesi\",\n    \"Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\",\n    \"CRM kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\",\n    \"Organik trafiğin bir yılda %60 artırılması\",\n    \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"09/2018\",\n      \"endDate\": \"06/2023\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"09/2023\",\n      \"endDate\": \"06/2025\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"02/2024\",\n      \"endDate\": \"10/2026\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Rakip analizi ve pazar araştırmalarının yürütülmesi.\\n- Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\\n- CRM kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\\n- Organik trafiğin bir yılda %60 artırılması\\n- E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 15.18,
+    "education": 12.84,
+    "work": 13.12,
+    "total": 41.14
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 322,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 149,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 177,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "cv_00_01630",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cansu Erdoğan",
+        "email": "cansuerdogan@hotmail.com",
+        "phone": "+90 537 934 2194",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "cansuerdogan@hotmail.com",
+          "https://www.linkedin.com/in/cansuerdogan",
+          "https://github.com/cansuerdogan"
+        ]
+      },
+      "skills": [
+        "Docker",
+        "SQL",
+        "AWS",
+        "Kafka",
+        "Git",
+        "TypeScript",
+        "JavaScript",
+        "Microservices",
+        "Kotlin",
+        "React",
+        "PostgreSQL",
+        "REST API"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2025-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": "Antalya"
+        },
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2020-09",
+          "endDate": "2024-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Frontend Geliştirici",
+          "startDate": "Temmuz 2026",
+          "endDate": "Devam ediyor",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "Temmuz 2024",
+          "endDate": "Şubat 2026",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Obs",
+          "position": "Stajyer",
+          "startDate": "Temmuz 2022",
+          "endDate": "Eylül 2022",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Kafin Teknoloji",
+          "position": "Stajyer",
+          "startDate": "Haziran 2023",
+          "endDate": "Temmuz 2023",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Cansu Erdoğan\",\n    \"email\": \"cansuerdogan@hotmail.com\",\n    \"phone\": \"+90 537 934 2194\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"cansuerdogan@hotmail.com\",\n      \"https://www.linkedin.com/in/cansuerdogan\",\n      \"https://github.com/cansuerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"SQL\",\n    \"AWS\",\n    \"Kafka\",\n    \"Git\",\n    \"TypeScript\",\n    \"JavaScript\",\n    \"Microservices\",\n    \"Kotlin\",\n    \"React\",\n    \"PostgreSQL\",\n    \"REST API\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"Temmuz 2026\",\n      \"endDate\": \"Devam ediyor\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"Temmuz 2024\",\n      \"endDate\": \"Şubat 2026\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Obs\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Temmuz 2022\",\n      \"endDate\": \"Eylül 2022\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Kafin Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Haziran 2023\",\n      \"endDate\": \"Temmuz 2023\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.99,
+    "education": 13.11,
+    "work": 14.36,
+    "total": 41.46
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 237,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 164,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 261,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

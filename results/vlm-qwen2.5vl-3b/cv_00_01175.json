@@ -1,0 +1,135 @@
+{
+  "id": "cv_00_01175",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "KAAN YILMAZ",
+        "email": "kyilmaz@gmail.com",
+        "phone": "+905071856281",
+        "currentLocation": "Kocaeli",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/kaanyilmaz",
+          "github.com/kaanyilmaz"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "scikit-learn",
+        "Makine Öğrenmesi",
+        "NumPy",
+        "NLP"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi Meslek Yüksekokulu",
+          "degree": "Önlisans",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Koç Sistem",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2025-11",
+          "endDate": "2025-11",
+          "location": "Halen",
+          "description": ""
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2022-03",
+          "endDate": "2025-11",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2018-01",
+          "endDate": "2021-12",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2014-01",
+          "endDate": "2018-01",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2011-03",
+          "endDate": "2011-03",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Turkcell",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2012-06",
+          "endDate": "2012-07",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"KAAN YILMAZ\",\n    \"email\": \"kyilmaz@gmail.com\",\n    \"phone\": \"+905071856281\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/kaanyilmaz\",\n      \"github.com/kaanyilmaz\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Tableau\",\n    \"Power BI\",\n    \"scikit-learn\",\n    \"Makine Öğrenmesi\",\n    \"NumPy\",\n    \"NLP\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Önlisans\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2025-11\",\n      \"endDate\": \"2025-11\",\n      \"location\": \"Halen\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2022-03\",\n      \"endDate\": \"2025-11\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2018-01\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2011-03\",\n      \"endDate\": \"2011-03\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2012-07\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.06,
+    "education": 12.08,
+    "work": 17.02,
+    "total": 42.16
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 177,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 92,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 405,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

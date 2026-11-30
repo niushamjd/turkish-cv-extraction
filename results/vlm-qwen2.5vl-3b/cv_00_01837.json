@@ -1,0 +1,123 @@
+{
+  "id": "cv_00_01837",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Özkan",
+        "email": "zeynep.ozkan25@gmail.com",
+        "phone": "+90 530 976 38 48",
+        "currentLocation": "İstanbul",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "CRM",
+        "Marka Yönetimi",
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "Hootsuite"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Lisans",
+          "major": "Reklamcılık",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "2.31",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "2010",
+          "endDate": "2010",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2015",
+          "endDate": "Devam Ediyor",
+          "location": "",
+          "description": "Ajanslarla koordinasyon ve kreatif brief hazırlanması."
+        },
+        {
+          "company": "Hürriyet",
+          "position": "İçerik Editörü",
+          "startDate": "2014",
+          "endDate": "2015",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "",
+          "description": "E-posta bültenlerinin hazırlanması ve aylma oranlarının takibi. Organik trafiğin bir yilda %60 artırılması."
+        },
+        {
+          "company": "Ülker",
+          "position": "Stajyer",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "description": "Canva kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Özkan\",\n    \"email\": \"zeynep.ozkan25@gmail.com\",\n    \"phone\": \"+90 530 976 38 48\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"Hootsuite\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"2.31\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"Devam Ediyor\",\n      \"location\": \"\",\n      \"description\": \"Ajanslarla koordinasyon ve kreatif brief hazırlanması.\"\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"description\": \"E-posta bültenlerinin hazırlanması ve aylma oranlarının takibi. Organik trafiğin bir yilda %60 artırılması.\"\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"description\": \"Canva kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.91,
+    "education": 12.85,
+    "work": 15.07,
+    "total": 40.83
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 164,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 147,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 307,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

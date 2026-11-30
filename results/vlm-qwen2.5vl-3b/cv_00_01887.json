@@ -1,0 +1,114 @@
+{
+  "id": "cv_00_01887",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Erkan",
+        "email": "begumerkan@gmail.com",
+        "phone": "0538-401-85-99",
+        "currentLocation": "Çankaya, Ankara",
+        "headline": "",
+        "links": [
+          "github.com/begumerkan"
+        ]
+      },
+      "skills": [
+        "Python",
+        "R",
+        "A/B Testi",
+        "Spark"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "İspanyolca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans",
+          "major": "İstatistik",
+          "startDate": "2016-09",
+          "endDate": "2021-06",
+          "gpa": "present"
+        },
+        {
+          "school": "Sakarya Koleji",
+          "degree": "GNO",
+          "major": "74/100",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "present"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "Veri Analisti",
+          "startDate": "2024-12",
+          "endDate": "present",
+          "location": "Ankara",
+          "description": "Devam ediyor"
+        },
+        {
+          "company": "Arçelik",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2021-07",
+          "endDate": "2024-06",
+          "location": "Antalya",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Begüm Erkan\",\n    \"email\": \"begumerkan@gmail.com\",\n    \"phone\": \"0538-401-85-99\",\n    \"currentLocation\": \"Çankaya, Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/begumerkan\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"R\",\n    \"A/B Testi\",\n    \"Spark\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"present\"\n    },\n    {\n      \"school\": \"Sakarya Koleji\",\n      \"degree\": \"GNO\",\n      \"major\": \"74/100\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"present\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2024-12\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"description\": \"Devam ediyor\"\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2021-07\",\n      \"endDate\": \"2024-06\",\n      \"location\": \"Antalya\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.28,
+    "education": 12.92,
+    "work": 12.72,
+    "total": 38.92
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 188,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 150,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 145,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

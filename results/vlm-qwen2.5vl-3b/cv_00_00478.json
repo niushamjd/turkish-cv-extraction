@@ -1,0 +1,107 @@
+{
+  "id": "cv_00_00478",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Özkan",
+        "email": "aliozkan86@yandex.com",
+        "phone": "0507 235 70 41",
+        "currentLocation": "Eskişehir / Türkiye",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": [
+          "www.aliozkan.com",
+          "www.linkedin.com/in/aliozkan"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi Meslek Yüksekokulu",
+          "degree": "",
+          "major": "Halkla İlişkiler, Önlisans",
+          "startDate": "Eyl 2016",
+          "endDate": "Haz 2018",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Yetenek Kazanımı Takım Lideri",
+          "position": "Kariyer.net",
+          "startDate": "May 2023",
+          "endDate": "Eki 2026",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "İnsan Kaynakları Müdürü",
+          "position": "Turkcell",
+          "startDate": "May 2022",
+          "endDate": "Şub 2023",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Bordro Uzmanı",
+          "position": "Migros",
+          "startDate": "Tem 2018",
+          "endDate": "Oca 2022",
+          "location": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ali Özkan\",\n    \"email\": \"aliozkan86@yandex.com\",\n    \"phone\": \"0507 235 70 41\",\n    \"currentLocation\": \"Eskişehir / Türkiye\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"www.aliozkan.com\",\n      \"www.linkedin.com/in/aliozkan\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"\",\n      \"major\": \"Halkla İlişkiler, Önlisans\",\n      \"startDate\": \"Eyl 2016\",\n      \"endDate\": \"Haz 2018\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Yetenek Kazanımı Takım Lideri\",\n      \"position\": \"Kariyer.net\",\n      \"startDate\": \"May 2023\",\n      \"endDate\": \"Eki 2026\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"İnsan Kaynakları Müdürü\",\n      \"position\": \"Turkcell\",\n      \"startDate\": \"May 2022\",\n      \"endDate\": \"Şub 2023\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Bordro Uzmanı\",\n      \"position\": \"Migros\",\n      \"startDate\": \"Tem 2018\",\n      \"endDate\": \"Oca 2022\",\n      \"location\": \"\",\n      \"description\": \"\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.02,
+    "education": 12.08,
+    "work": 13.67,
+    "total": 38.769999999999996
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 171,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 94,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 202,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

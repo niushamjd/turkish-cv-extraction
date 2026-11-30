@@ -1,0 +1,147 @@
+{
+  "id": "cv_00_00645",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Çağla Nur Güler",
+        "email": "caglaguler@gmail.com",
+        "phone": "+90 532 179 98 45",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "caglaguler@gmail.com",
+          "caglaguler",
+          "github.com/caglaguler",
+          "linkedin.com/in/caglaguler"
+        ]
+      },
+      "skills": [
+        "Python",
+        "PostgreSQL",
+        "Spring Boot",
+        "Flutter",
+        "Swift",
+        ".NET Core",
+        "Redis",
+        "Kotlin",
+        "Jira",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Lisans",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "09/2008",
+          "endDate": "06/2012",
+          "gpa": ""
+        },
+        {
+          "school": "Bilişim Sistemleri",
+          "degree": "Yüksek Lisans",
+          "major": "",
+          "startDate": "09/2013",
+          "endDate": "06/2015",
+          "gpa": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Yazılım Mimarı",
+          "startDate": "10/2022",
+          "endDate": "7/2025",
+          "location": "İzmir",
+          "description": "- PostgreSQL kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Kotlin tabanlı web arayüzlerinin geliştirilmesi\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi"
+        },
+        {
+          "company": "Havelsan",
+          "position": "Senior Backend Developer",
+          "startDate": "8/2020",
+          "endDate": "4/2022",
+          "location": "İstanbul",
+          "description": "- Redis ile CI/CD süreçlerinin kuruluması ve otomasyonu\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması"
+        },
+        {
+          "company": "Param",
+          "position": "Kidemli Yazılım Mühendisi",
+          "startDate": "10/2018",
+          "endDate": "4/2020",
+          "location": "İstanbul",
+          "description": "- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çıkarılması\n- PostgreSQL ile CI/CD süreçlerinin kuruluması ve otomasyonu\n- Mevcut sistemlerin Redis alt yapısına taşınması ve performans iyileştirmeleri\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması"
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Geliştirici",
+          "startDate": "10/2014",
+          "endDate": "8/2018",
+          "location": "Antalya",
+          "description": "- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\n- .NET Core ile CI/CD süreçlerinin kuruluması ve otomasyonu"
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "10/2012",
+          "endDate": "9/2014",
+          "location": "Kocaeli",
+          "description": "- Mevcut sistemlerin Redis alt yapısına taşınması ve performans iyileştirmeleri.\n- Swift tabanlı web arayüzlerinin geliştirilmesi\n- Kotlin kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\n- Redis ile REST API'lerin tasarlaması ve geliştirilmesi"
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "6/2011",
+          "endDate": "7/2011",
+          "location": "Ankara",
+          "description": "- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma.\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çıkarılması.\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Çağla Nur Güler\",\n    \"email\": \"caglaguler@gmail.com\",\n    \"phone\": \"+90 532 179 98 45\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"caglaguler@gmail.com\",\n      \"caglaguler\",\n      \"github.com/caglaguler\",\n      \"linkedin.com/in/caglaguler\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"PostgreSQL\",\n    \"Spring Boot\",\n    \"Flutter\",\n    \"Swift\",\n    \".NET Core\",\n    \"Redis\",\n    \"Kotlin\",\n    \"Jira\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"09/2008\",\n      \"endDate\": \"06/2012\",\n      \"gpa\": \"\"\n    },\n    {\n      \"school\": \"Bilişim Sistemleri\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"\",\n      \"startDate\": \"09/2013\",\n      \"endDate\": \"06/2015\",\n      \"gpa\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"10/2022\",\n      \"endDate\": \"7/2025\",\n      \"location\": \"İzmir\",\n      \"description\": \"- PostgreSQL kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Kotlin tabanlı web arayüzlerinin geliştirilmesi\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\"\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"8/2020\",\n      \"endDate\": \"4/2022\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Redis ile CI/CD süreçlerinin kuruluması ve otomasyonu\\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\"\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Kidemli Yazılım Mühendisi\",\n      \"startDate\": \"10/2018\",\n      \"endDate\": \"4/2020\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çıkarılması\\n- PostgreSQL ile CI/CD süreçlerinin kuruluması ve otomasyonu\\n- Mevcut sistemlerin Redis alt yapısına taşınması ve performans iyileştirmeleri\\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\"\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"10/2014\",\n      \"endDate\": \"8/2018\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\\n- .NET Core ile CI/CD süreçlerinin kuruluması ve otomasyonu\"\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"10/2012\",\n      \"endDate\": \"9/2014\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"- Mevcut sistemlerin Redis alt yapısına taşınması ve performans iyileştirmeleri.\\n- Swift tabanlı web arayüzlerinin geliştirilmesi\\n- Kotlin kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi\\n- Redis ile REST API'lerin tasarlaması ve geliştirilmesi\"\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"6/2011\",\n      \"endDate\": \"7/2011\",\n      \"location\": \"Ankara\",\n      \"description\": \"- Agile/Scrum metodolojisyle iki haftalık sprintlerde çalışma.\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'in üzerine çıkarılması.\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.93,
+    "education": 23.55,
+    "work": 35.72,
+    "total": 84.2
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 206,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 147,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 916,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

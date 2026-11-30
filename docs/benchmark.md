@@ -81,7 +81,7 @@ FP + FN; a value where the CV has none counts as a hallucination. Descriptions c
 
 | Method | Folder | Who |
 |---|---|---|
-| Qwen2.5-VL-3B (4-bit, MLX, local) | `results/vlm-qwen2.5vl-3b/` | Niyousha |
+| Qwen2.5-VL-3B (4-bit, MLX, local): overall F1 0.678, 45 s/CV median | `results/vlm-qwen2.5vl-3b/` | Niyousha |
 | Gemini (text, indexed lines) | `results/gemini-.../` | İpek |
 | Tesseract OCR + LLM | to do | |
 

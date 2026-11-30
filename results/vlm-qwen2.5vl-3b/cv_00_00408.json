@@ -1,0 +1,117 @@
+{
+  "id": "cv_00_00408",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Ekinci",
+        "email": "tugbaekinci94@gmail.com",
+        "phone": "+90 (507) 773 9722",
+        "currentLocation": "Bursa / Türkiye",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/tugbaekinci"
+        ]
+      },
+      "skills": [
+        "SolidWorks",
+        "ISO 9001",
+        "5S",
+        "FMEA",
+        "GD&T",
+        "PLC",
+        "Minitab",
+        "MATLAB",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Önlisans",
+          "major": "Halkla İlişkiler",
+          "startDate": "09/2007",
+          "endDate": "06/2009",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Beko",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "04/2013",
+          "endDate": "Günümüz",
+          "location": "",
+          "description": [
+            "Kalite problemlerinin kök neden analizi (8D) ile çözülmesi.",
+            "ISO 9001 ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması",
+            "Prototip üretimi ve test süreçlerinin koordinasyonu",
+            "GD&T kullanılarak yapısal analizlerin gerçekleştirilmesi",
+            "Tedarikçi kalite denetimlerinin yapılması"
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Kalite Mühendisi",
+          "startDate": "09/2009",
+          "endDate": "04/2013",
+          "location": "",
+          "description": [
+            "Yeni üretim hatı kurulum projesinin yürütülmesi",
+            "Üretim hatıda ISO 9001 çalışımlarıyla verimliliğin %12 artırılması."
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Ekinci\",\n    \"email\": \"tugbaekinci94@gmail.com\",\n    \"phone\": \"+90 (507) 773 9722\",\n    \"currentLocation\": \"Bursa / Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/tugbaekinci\"\n    ]\n  },\n  \"skills\": [\n    \"SolidWorks\",\n    \"ISO 9001\",\n    \"5S\",\n    \"FMEA\",\n    \"GD&T\",\n    \"PLC\",\n    \"Minitab\",\n    \"MATLAB\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Önlisans\",\n      \"major\": \"Halkla İlişkiler\",\n      \"startDate\": \"09/2007\",\n      \"endDate\": \"06/2009\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Beko\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"04/2013\",\n      \"endDate\": \"Günümüz\",\n      \"location\": \"\",\n      \"description\": [\n        \"Kalite problemlerinin kök neden analizi (8D) ile çözülmesi.\",\n        \"ISO 9001 ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması\",\n        \"Prototip üretimi ve test süreçlerinin koordinasyonu\",\n        \"GD&T kullanılarak yapısal analizlerin gerçekleştirilmesi\",\n        \"Tedarikçi kalite denetimlerinin yapılması\"\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"09/2009\",\n      \"endDate\": \"04/2013\",\n      \"location\": \"\",\n      \"description\": [\n        \"Yeni üretim hatı kurulum projesinin yürütülmesi\",\n        \"Üretim hatıda ISO 9001 çalışımlarıyla verimliliğin %12 artırılması.\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.62,
+    "education": 12.12,
+    "work": 14.88,
+    "total": 40.62
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 207,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 92,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 289,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

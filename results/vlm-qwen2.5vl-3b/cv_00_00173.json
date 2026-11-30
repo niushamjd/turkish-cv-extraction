@@ -1,0 +1,102 @@
+{
+  "id": "cv_00_00173",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Erkan",
+        "email": "erenerkan@gmail.com",
+        "phone": "+905077978125",
+        "currentLocation": "Ankara",
+        "headline": "Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. veri bilimi ve analitik alanında kariyerimi ilerletmek istiyorum.",
+        "links": [
+          "linkedin.com/in/erenerkan"
+        ]
+      },
+      "skills": [
+        "BigQuery",
+        "Python",
+        "Excel",
+        "A/B Testi",
+        "NumPy",
+        "İstatistiksel Modelleme",
+        "PyTorch"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Lisans",
+          "major": "Ekonometri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Arçelik, Antalya",
+          "position": "Veri Analisti",
+          "startDate": "Ocak 2026",
+          "endDate": "Devam Ediyor",
+          "location": "Antalya",
+          "description": "• Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\n• Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\n• BigQuery ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi\n• Python kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması\n• Veri kalitesi kontrolerinin otomatikleştirilmesi"
+        },
+        {
+          "company": "İş Bankası, Bursa",
+          "position": "Stajyer",
+          "startDate": "Haziran 2024",
+          "endDate": "Ağustos 2024",
+          "location": "Bursa",
+          "description": "• PyTorch ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı\n• İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\n• Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörüri sağlanması\n• Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi.\n• Türkçe metinler için A/B Testi tabanlı duygusal analizi modeli geliştirilmesi"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Eren Erkan\",\n    \"email\": \"erenerkan@gmail.com\",\n    \"phone\": \"+905077978125\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Sonuç odaklı, sorumluluk sahibi ve yeni teknolojilere meraklıyım. veri bilimi ve analitik alanında kariyerimi ilerletmek istiyorum.\",\n    \"links\": [\n      \"linkedin.com/in/erenerkan\"\n    ]\n  },\n  \"skills\": [\n    \"BigQuery\",\n    \"Python\",\n    \"Excel\",\n    \"A/B Testi\",\n    \"NumPy\",\n    \"İstatistiksel Modelleme\",\n    \"PyTorch\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Arçelik, Antalya\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"Ocak 2026\",\n      \"endDate\": \"Devam Ediyor\",\n      \"location\": \"Antalya\",\n      \"description\": \"• Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\\n• Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\\n• BigQuery ile müşteri kaybı (churn) tahmin modelinin geliştirilmesi\\n• Python kullanılarak yönetimine yönelik haftalık raporların ve dashboardların hazırlanması\\n• Veri kalitesi kontrolerinin otomatikleştirilmesi\"\n    },\n    {\n      \"company\": \"İş Bankası, Bursa\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Haziran 2024\",\n      \"endDate\": \"Ağustos 2024\",\n      \"location\": \"Bursa\",\n      \"description\": \"• PyTorch ile veri hatlarının (ETL) kurulması ve günlük çalışan işlerin bakımı\\n• İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\\n• Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörüri sağlanması\\n• Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi.\\n• Türkçe metinler için A/B Testi tabanlı duygusal analizi modeli geliştirilmesi\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.54,
+    "education": 11.91,
+    "work": 16.05,
+    "total": 41.5
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 209,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 85,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 377,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

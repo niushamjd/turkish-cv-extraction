@@ -109,4 +109,23 @@ Exact pointer alignment fails on most OCR'd CVs because one wrong character in a
 
 Setup: `mlx-community/Qwen2.5-VL-3B-Instruct-4bit` via mlx-vlm 0.8.1 on an M1 Pro (16 GB), pages rendered at 150 dpi, all pages in one call, three calls per CV, greedy decoding, max 2048 new tokens. Image prompts are the text prompts without line indices; the work task asks for description text instead of pointers (`prompts.build_image_prompt`).
 
-First look (2 CVs, not a result): ~45 s per CV (basic ~18 s, education ~13 s, work ~15 s), ~3.2k prompt tokens per one-page CV, peak memory 4.1 GB. Typical errors: dates copied in the printed format instead of normalized ("03.2022"), year misread, degree not mapped to the enum ("Lisans" instead of "Bachelor"), skills and job locations that are not in the CV. Descriptions are copied well (0.98 similarity).
+**Results on the 100 test CVs** (`results/vlm-qwen2.5vl-3b/`, scores in `results/vlm-qwen2.5vl-3b.score.json`):
+
+| | F1 |
+|---|---|
+| basic (name, contact, skills, languages) | 0.837 |
+| education | 0.544 |
+| work | 0.623 |
+| **overall** (P 0.692, R 0.665) | **0.678** |
+
+- Speed: 42.9 s per one-page CV, 83.5 s per two-page CV (mean 55.5 s, median 44.8 s); ~3.2k prompt tokens per page; peak memory 4.1 GB. Model load 71 s (once).
+- Reading is good: phone 0.96, name 0.90, school 0.90, links 0.91, language 0.97; entries are found reliably (#entries F1 0.98 for education and work); descriptions 0.956 mean similarity, 0.88 F1 at the 0.95 threshold.
+- Instruction following is the problem, not reading:
+  - degree F1 0.00: always the printed Turkish word ("Lisans") instead of the requested label ("Bachelor").
+  - dates F1 0.24-0.43: copied in the printed format ("03.2022", "Eylül 2019") instead of normalized.
+  - hallucinations 17.5% overall: currentLocation guessed when the CV states none (78% of empty cases), start dates invented for schools that show only a graduation year (80%).
+- Parse failures 3% (basic task only): all three are greedy repetition loops (the same language or contact entry repeated until the 2048-token limit). Not mitigated, to keep decoding identical across methods.
+
+Interpretation: the 3B VLM extracts the right text but ignores the output conventions, which is what task-specific fine-tuning should fix. A cheap follow-up is rule-based post-normalization of dates and degrees, to separate reading errors from formatting errors.
+
+**Evaluation fix found with these results:** fields of predicted entries with no gold match were counted as hallucinations, giving meaningless rates like 100% for `education.school`. They now count only as FP (and in `#entries`); the hallucination rate covers fields the CV leaves empty. F1 is unaffected; overall hallucination rate 23.3% -> 17.5%.

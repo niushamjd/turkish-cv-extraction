@@ -1,0 +1,125 @@
+{
+  "id": "cv_00_00867",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Güneş",
+        "email": "omer.gunes42@outlook.com",
+        "phone": "0 (536) 306 69 42",
+        "currentLocation": "Ankara",
+        "headline": "Üretim ve mühendislik alanında edindiğim tecrübeyidin dinamik ve yeniciki bir ekipte degerlendirmeyi hedefliyorum.",
+        "links": [
+          "https://www.linkedin.com/in/omergunes"
+        ]
+      },
+      "skills": [
+        "MATLAB",
+        "AutoCAD",
+        "Kaizen",
+        "Minitab",
+        "GD&T",
+        "FMEA",
+        "ISO 9001",
+        "ANSYS"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "major": "Teknik Bilimler Meslek Yüksekokulu",
+          "startDate": "09.2010",
+          "endDate": "06.2012",
+          "location": "Önlisans - İşletme Yönetimi"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BSH Türkiye",
+          "position": "Fabrika Müdürü",
+          "startDate": "10.2016",
+          "endDate": "Günümüz",
+          "location": "",
+          "description": "- Prototip üretimi ve test süreçlerinin koordinasyonu. Üretim hatında MATLAB çalışmalarıyla verimliliğin %12 artırılması."
+        },
+        {
+          "company": "Karsan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "07.2013",
+          "endDate": "04.2016",
+          "location": "",
+          "description": "- Yeni üret hati kurulum projesinin yürütülmesi. Bakım planlarının hazırlanması ve arıza sürelerinin azaltılması."
+        },
+        {
+          "company": "Kordsa",
+          "position": "Proses Mühendisi",
+          "startDate": "09.2012",
+          "endDate": "07.2013",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Karsan",
+          "position": "Stajyer",
+          "startDate": "07.2010",
+          "endDate": "09.2010",
+          "location": "",
+          "description": ""
+        },
+        {
+          "company": "Aselsan",
+          "position": "Stajyer Mühendis",
+          "startDate": "06.2011",
+          "endDate": "08.2011",
+          "location": "",
+          "description": "- ANSYS ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması. Tedarikçi kalite denetimlerinin yapılması."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ömer Güneş\",\n    \"email\": \"omer.gunes42@outlook.com\",\n    \"phone\": \"0 (536) 306 69 42\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Üretim ve mühendislik alanında edindiğim tecrübeyidin dinamik ve yeniciki bir ekipte degerlendirmeyi hedefliyorum.\",\n    \"links\": [\n      \"https://www.linkedin.com/in/omergunes\"\n    ]\n  },\n  \"skills\": [\n    \"MATLAB\",\n    \"AutoCAD\",\n    \"Kaizen\",\n    \"Minitab\",\n    \"GD&T\",\n    \"FMEA\",\n    \"ISO 9001\",\n    \"ANSYS\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"major\": \"Teknik Bilimler Meslek Yüksekokulu\",\n      \"startDate\": \"09.2010\",\n      \"endDate\": \"06.2012\",\n      \"location\": \"Önlisans - İşletme Yönetimi\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"10.2016\",\n      \"endDate\": \"Günümüz\",\n      \"location\": \"\",\n      \"description\": \"- Prototip üretimi ve test süreçlerinin koordinasyonu. Üretim hatında MATLAB çalışmalarıyla verimliliğin %12 artırılması.\"\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"07.2013\",\n      \"endDate\": \"04.2016\",\n      \"location\": \"\",\n      \"description\": \"- Yeni üret hati kurulum projesinin yürütülmesi. Bakım planlarının hazırlanması ve arıza sürelerinin azaltılması.\"\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"09.2012\",\n      \"endDate\": \"07.2013\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"07.2010\",\n      \"endDate\": \"09.2010\",\n      \"location\": \"\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"06.2011\",\n      \"endDate\": \"08.2011\",\n      \"location\": \"\",\n      \"description\": \"- ANSYS ile yeni ürün parçalarının tasarımı ve teknik resimlerinin hazırlanması. Tedarikçi kalite denetimlerinin yapılması.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 24.38,
+    "education": 22.46,
+    "work": 27.92,
+    "total": 74.76
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 2,
+    "tokens": {
+      "basic": {
+        "prompt": 5977,
+        "generated": 222,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 6075,
+        "generated": 86,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 6011,
+        "generated": 418,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

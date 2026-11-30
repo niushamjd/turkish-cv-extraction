@@ -1,0 +1,121 @@
+{
+  "id": "cv_00_00180",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İsmail Çakır",
+        "email": "ismailcakir97@outlook.com",
+        "phone": "+90 543 461 77 83",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "JavaScript",
+        ".NET Core",
+        "Python",
+        "AWS"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "09/2018",
+          "endDate": "06/2022",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Senior Backend Developer",
+          "startDate": "12/2025",
+          "endDate": "Halen",
+          "location": "Ankara",
+          "description": ""
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Backend Developer",
+          "startDate": "10/2023",
+          "endDate": "9/2025",
+          "location": "Antalya",
+          "description": "- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\n- Python kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\n- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma\n- Mevcut sistemlerin .NET Core altyapısına taşınması ve performans iyileştirmeleri."
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "10/2022",
+          "endDate": "10/2023",
+          "location": "İstanbul",
+          "description": "- JavaScript kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.\n- JavaScript tabanlı web arayüzlerinin geliştirilmesi\n- Mevcut sistemlerin JavaScript altyapısına taşınması ve performans iyileştirmeleri\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk"
+        },
+        {
+          "company": "Havelsan",
+          "position": "Stajyer",
+          "startDate": "7/2020",
+          "endDate": "9/2020",
+          "location": "Antalya",
+          "description": "- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\n- AWS ile REST API'lerin tasarılanması ve geliştirilmesi"
+        },
+        {
+          "company": "Getir",
+          "position": "Yazılım Stajeri",
+          "startDate": "6/2021",
+          "endDate": "7/2021",
+          "location": "İstanbul",
+          "description": "- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi.\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması.\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\n- Python ile CI/CD süreçlerinin kurulması ve otomasyonu"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İsmail Çakır\",\n    \"email\": \"ismailcakir97@outlook.com\",\n    \"phone\": \"+90 543 461 77 83\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"JavaScript\",\n    \".NET Core\",\n    \"Python\",\n    \"AWS\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09/2018\",\n      \"endDate\": \"06/2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"12/2025\",\n      \"endDate\": \"Halen\",\n      \"location\": \"Ankara\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"10/2023\",\n      \"endDate\": \"9/2025\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk.\\n- Python kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\\n- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma\\n- Mevcut sistemlerin .NET Core altyapısına taşınması ve performans iyileştirmeleri.\"\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"10/2022\",\n      \"endDate\": \"10/2023\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- JavaScript kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi.\\n- JavaScript tabanlı web arayüzlerinin geliştirilmesi\\n- Mevcut sistemlerin JavaScript altyapısına taşınması ve performans iyileştirmeleri\\n- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\"\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"7/2020\",\n      \"endDate\": \"9/2020\",\n      \"location\": \"Antalya\",\n      \"description\": \"- Agile/Scrum metodolojişiyle iki haftalık sprintlerde çalışma\\n- Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\\n- Kod inceleme (code review) süreçlerine katılım ve genç geliştiricilere mentorluk\\n- AWS ile REST API'lerin tasarılanması ve geliştirilmesi\"\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Yazılım Stajeri\",\n      \"startDate\": \"6/2021\",\n      \"endDate\": \"7/2021\",\n      \"location\": \"İstanbul\",\n      \"description\": \"- Ödeme sistemleri entegrasyonlarının geliştirilmesi ve bakımı\\n- Canlı ortamda yaşanan hataların analizi ve giderilmesi.\\n- Birim ve entegrasyon testlerinin yazılması, kod kapsamının %80'ın üzerine çıkarılması.\\n- Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi\\n- Python ile CI/CD süreçlerinin kurulması ve otomasyonu\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.4,
+    "education": 11.93,
+    "work": 21.25,
+    "total": 45.58
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 132,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 87,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 728,
+        "peak_memory_gb": 4.13,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "cv_00_01673",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ebru Bulut",
+        "email": "ebulut@gmail.com",
+        "phone": "0542-411-33-39",
+        "currentLocation": "Antalya, Türkiye",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/ebrubulut"
+        ]
+      },
+      "skills": [
+        "Kubernetes",
+        "Kotlin",
+        "Microservices",
+        "RabbitMQ",
+        "Node.js",
+        "Linux",
+        "Flutter",
+        "SQL",
+        "React",
+        "Redis",
+        "TypeScript",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Önlisans",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "09/2008",
+          "endDate": "06/2010",
+          "gpa": "2,80/4,00",
+          "location": "Anadolu"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "09/2012",
+          "endDate": "Günümüz",
+          "location": "Bursa",
+          "description": "Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi."
+        },
+        {
+          "company": "Havelsan",
+          "position": "Frontend Geliştirici",
+          "startDate": "08/2010",
+          "endDate": "03/2012",
+          "location": "İzmir",
+          "description": "SQL ile REST API'lerin tasarlanması ve geliştirilmesi."
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Stajyer",
+          "startDate": "06/2008",
+          "endDate": "07/2008",
+          "location": "Bursa",
+          "description": ""
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "06/2009",
+          "endDate": "08/2009",
+          "location": "Kocaeli",
+          "description": "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması."
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ebru Bulut\",\n    \"email\": \"ebulut@gmail.com\",\n    \"phone\": \"0542-411-33-39\",\n    \"currentLocation\": \"Antalya, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/ebrubulut\"\n    ]\n  },\n  \"skills\": [\n    \"Kubernetes\",\n    \"Kotlin\",\n    \"Microservices\",\n    \"RabbitMQ\",\n    \"Node.js\",\n    \"Linux\",\n    \"Flutter\",\n    \"SQL\",\n    \"React\",\n    \"Redis\",\n    \"TypeScript\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Önlisans\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"09/2008\",\n      \"endDate\": \"06/2010\",\n      \"gpa\": \"2,80/4,00\",\n      \"location\": \"Anadolu\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"09/2012\",\n      \"endDate\": \"Günümüz\",\n      \"location\": \"Bursa\",\n      \"description\": \"Müşteri taleplerine yönelik yeni özelliklerin analiz edilip hayata geçirilmesi.\"\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"08/2010\",\n      \"endDate\": \"03/2012\",\n      \"location\": \"İzmir\",\n      \"description\": \"SQL ile REST API'lerin tasarlanması ve geliştirilmesi.\"\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06/2008\",\n      \"endDate\": \"07/2008\",\n      \"location\": \"Bursa\",\n      \"description\": \"\"\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"06/2009\",\n      \"endDate\": \"08/2009\",\n      \"location\": \"Kocaeli\",\n      \"description\": \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması.\"\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 13.53,
+    "education": 12.2,
+    "work": 15.65,
+    "total": 41.379999999999995
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 207,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 102,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 349,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

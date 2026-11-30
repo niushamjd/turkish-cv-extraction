@@ -1,0 +1,152 @@
+{
+  "id": "cv_00_01969",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Merve Demir",
+        "email": "merve.demir@gmail.com",
+        "phone": "+905528629586",
+        "currentLocation": "Kocaeli",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/mervedemir"
+        ]
+      },
+      "skills": [
+        "Pandas",
+        "Excel",
+        "NLP",
+        "İstatistiksel Modelleme",
+        "NumPy"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Veri Bilimi",
+          "startDate": "2019-09",
+          "endDate": "2021-06",
+          "gpa": "2.73",
+          "location": ""
+        },
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2017-06",
+          "gpa": "2.81/4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "Nisan 2024",
+          "endDate": "Ocak 2026",
+          "location": "",
+          "description": [
+            "Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi",
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı",
+            "Veri kalitesi kontrolerinin otomatikleştirilmesi",
+            "NumPy ile müşteri kaybı ( churn ) tahmin modelinin geliştirilmesi"
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "Şubat 2022",
+          "endDate": "Ekim 2023",
+          "location": "",
+          "description": [
+            "Türkçe metinler için Excel tabanlı duygusal analizi modeli geliştirilmesi",
+            "Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması",
+            "Excel kullanılarak yönetimte yönelik haftalık raporların ve dashboardların hazırlanması",
+            "Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı"
+          ]
+        },
+        {
+          "company": "Pegasus Hava Yolları",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "Mart 2020",
+          "endDate": "Aralik 2021",
+          "location": "",
+          "description": [
+            "Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi",
+            "İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması"
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Veri Analisti",
+          "startDate": "Mayıs 2019",
+          "endDate": "Şubat 2020",
+          "location": "",
+          "description": [
+            "Veri kalitesi kontrolerinin otomatikleştirilmesi",
+            "Excel ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı."
+          ]
+        },
+        {
+          "company": "Akbank",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "Ocak 2018",
+          "endDate": "Kasım 2018",
+          "location": "",
+          "description": [
+            "Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi",
+            "NLP ile müşteri kaybı ( churn ) tahmin modelinin geliştirilmesi"
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Merve Demir\",\n    \"email\": \"merve.demir@gmail.com\",\n    \"phone\": \"+905528629586\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/mervedemir\"\n    ]\n  },\n  \"skills\": [\n    \"Pandas\",\n    \"Excel\",\n    \"NLP\",\n    \"İstatistiksel Modelleme\",\n    \"NumPy\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A1\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Veri Bilimi\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"2.73\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"2.81/4.00\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"Nisan 2024\",\n      \"endDate\": \"Ocak 2026\",\n      \"location\": \"\",\n      \"description\": [\n        \"Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\",\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\",\n        \"Veri kalitesi kontrolerinin otomatikleştirilmesi\",\n        \"NumPy ile müşteri kaybı ( churn ) tahmin modelinin geliştirilmesi\"\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"Şubat 2022\",\n      \"endDate\": \"Ekim 2023\",\n      \"location\": \"\",\n      \"description\": [\n        \"Türkçe metinler için Excel tabanlı duygusal analizi modeli geliştirilmesi\",\n        \"Müşteri segmentasyonu çalışmaları ile pazarlama ekibine içgörü sağlanması\",\n        \"Excel kullanılarak yönetimte yönelik haftalık raporların ve dashboardların hazırlanması\",\n        \"Talep tahmini modeliyle stok maliyetlerinin %15 azaltılmasına katkı\"\n      ]\n    },\n    {\n      \"company\": \"Pegasus Hava Yolları\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"Mart 2020\",\n      \"endDate\": \"Aralik 2021\",\n      \"location\": \"\",\n      \"description\": [\n        \"Kredi skorlama modellerinin performansının izlenmesi ve yeniden eğitilmesi\",\n        \"İş birimlerinden gelen ad-hoc veri taleplerinin karşılanması\"\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"Mayıs 2019\",\n      \"endDate\": \"Şubat 2020\",\n      \"location\": \"\",\n      \"description\": [\n        \"Veri kalitesi kontrolerinin otomatikleştirilmesi\",\n        \"Excel ile veri hatlarının (ETL) kuruluması ve günlük çalışan işlerin bakımı.\"\n      ]\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"Ocak 2018\",\n      \"endDate\": \"Kasım 2018\",\n      \"location\": \"\",\n      \"description\": [\n        \"Kampanya etkinliğini ölçmek için A/B testlerinin tasarlanması ve analizi\",\n        \"NLP ile müşteri kaybı ( churn ) tahmin modelinin geliştirilmesi\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.8,
+    "education": 13.24,
+    "work": 20.4,
+    "total": 46.44
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 161,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 179,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 676,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

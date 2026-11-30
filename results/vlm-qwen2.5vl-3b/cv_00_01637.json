@@ -1,0 +1,88 @@
+{
+  "id": "cv_00_01637",
+  "method": "vlm-qwen2.5vl-3b",
+  "model": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Elif Yıldız",
+        "email": "elif_yildiz@hotmail.com",
+        "phone": "+90574555944",
+        "currentLocation": "Ankara, Türkiye",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/elifyildiz"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Lisans",
+          "major": "Psikoloji",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BİM",
+          "position": "İnsan Kaynakları Stajeri",
+          "startDate": "Haziran 2026",
+          "endDate": "Ağustos 2026",
+          "location": "",
+          "description": [
+            "Yetkinlik Bazlı Mülakat kullanılarak aday havuzunun oluşturulması."
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Elif Yıldız\",\n    \"email\": \"elif_yildiz@hotmail.com\",\n    \"phone\": \"+90574555944\",\n    \"currentLocation\": \"Ankara, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/elifyildiz\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Psikoloji\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"BİM\",\n      \"position\": \"İnsan Kaynakları Stajeri\",\n      \"startDate\": \"Haziran 2026\",\n      \"endDate\": \"Ağustos 2026\",\n      \"location\": \"\",\n      \"description\": [\n        \"Yetkinlik Bazlı Mülakat kullanılarak aday havuzunun oluşturulması.\"\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 12.34,
+    "education": 12.03,
+    "work": 12.1,
+    "total": 36.47
+  },
+  "meta": {
+    "dpi": 150,
+    "pages": 1,
+    "tokens": {
+      "basic": {
+        "prompt": 3198,
+        "generated": 126,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "education": {
+        "prompt": 3296,
+        "generated": 88,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      },
+      "work": {
+        "prompt": 3232,
+        "generated": 106,
+        "peak_memory_gb": 4.43,
+        "hit_max_tokens": false
+      }
+    }
+  }
+}

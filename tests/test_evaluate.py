@@ -109,3 +109,13 @@ def test_image_method_description_text_scores_like_pointers():
     s = run("work", pred)
     assert s["overall"]["f1"] == 1.0
     assert s["pointer_exact"] is None  # no pointers predicted, so no pointer score
+
+
+def test_extra_entry_is_fp_but_not_hallucination():
+    pred = copy.deepcopy(GOLD["education"])
+    pred["education"].append({"school": "Uydurma Lisesi", "degree": "HighSchool", "major": "", "startDate": "",
+                              "endDate": "2010", "gpa": "", "location": ""})
+    s = run("education", pred)
+    f = s["fields"]["education.school"]
+    assert (f["fp"], f["halluc"], f["gold_empty"]) == (1, 0, 0)
+    assert s["fields"]["education.#entries"]["fp"] == 1
