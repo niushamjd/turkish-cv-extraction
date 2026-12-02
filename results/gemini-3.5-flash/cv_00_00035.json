@@ -1,0 +1,165 @@
+{
+  "id": "cv_00_00035",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Özdemir",
+        "email": "berkozdemir99@gmail.com",
+        "phone": "+90 506 200 7641",
+        "currentLocation": "Sakarya, Türkiye",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "E-posta Pazarlaması",
+        "Google Ads",
+        "HubSpot",
+        "İçerik Pazarlaması",
+        "Google Analytics",
+        "Hootsuite",
+        "Meta Ads",
+        "SEO",
+        "Microsoft Office",
+        "Jira",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Master",
+          "major": "İşletme (MBA)",
+          "startDate": "2016-09",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İletişim",
+          "startDate": "2011-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2006-09",
+          "endDate": "2010-06",
+          "gpa": "",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Procter & Gamble",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2023-10",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            9,
+            12
+          ]
+        },
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-03",
+          "endDate": "2023-05",
+          "location": "Antalya",
+          "descriptionLines": [
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "İçerik Editörü",
+          "startDate": "2017-01",
+          "endDate": "2020-12",
+          "location": "Antalya",
+          "descriptionLines": [
+            17,
+            19
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2015-08",
+          "endDate": "2016-10",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2014-07",
+          "endDate": "2014-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            22,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Berk Özdemir\",\n    \"email\": \"berkozdemir99@gmail.com\",\n    \"phone\": \"+90 506 200 7641\",\n    \"currentLocation\": \"Sakarya, Türkiye\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"E-posta Pazarlaması\",\n    \"Google Ads\",\n    \"HubSpot\",\n    \"İçerik Pazarlaması\",\n    \"Google Analytics\",\n    \"Hootsuite\",\n    \"Meta Ads\",\n    \"SEO\",\n    \"Microsoft Office\",\n    \"Jira\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İşletme (MBA)\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İletişim\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2023-10\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [9, 12]\n    },\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [14, 15]\n    },\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2020-12\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [17, 19]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2015-08\",\n      \"endDate\": \"2016-10\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2014-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [22, 24]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 55.92,
+    "education": 33.92,
+    "work": 46.66,
+    "total": 136.5
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1189,
+        "generated": 252,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1268,
+        "generated": 260,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1214,
+        "generated": 404,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
