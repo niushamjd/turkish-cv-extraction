@@ -1,0 +1,152 @@
+{
+  "id": "cv_00_00124",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "EMRE ŞAHİN",
+        "email": "esahin@gmail.com",
+        "phone": "+90 532 634 1194",
+        "currentLocation": "Kocaeli",
+        "headline": "İK İş Ortağı",
+        "links": []
+      },
+      "skills": [
+        "İşe Alım",
+        "LinkedIn Recruiter",
+        "Bordro",
+        "Performans Yönetimi",
+        "İş Hukuku",
+        "SAP HR",
+        "Yetkinlik Bazlı Mülakat",
+        "Excel",
+        "Eğitim ve Gelişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "Fransızca",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Psikoloji",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2023-09",
+          "endDate": "2026-08",
+          "location": "İstanbul",
+          "descriptionLines": [
+            25,
+            30
+          ]
+        },
+        {
+          "company": "BİM",
+          "position": "Kıdemli İK İş Ortağı",
+          "startDate": "2022-07",
+          "endDate": "2023-05",
+          "location": "İstanbul",
+          "descriptionLines": [
+            34,
+            36
+          ]
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "2021-03",
+          "endDate": "2022-06",
+          "location": "Ankara",
+          "descriptionLines": [
+            40,
+            43
+          ]
+        },
+        {
+          "company": "Enerjisa",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "2020-02",
+          "endDate": "2021-03",
+          "location": "Bursa",
+          "descriptionLines": [
+            47,
+            52
+          ]
+        },
+        {
+          "company": "Enerjisa",
+          "position": "Stajyer",
+          "startDate": "2018-07",
+          "endDate": "2018-08",
+          "location": "Antalya",
+          "descriptionLines": [
+            56,
+            60
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"EMRE ŞAHİN\",\n    \"email\": \"esahin@gmail.com\",\n    \"phone\": \"+90 532 634 1194\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"İK İş Ortağı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"İşe Alım\",\n    \"LinkedIn Recruiter\",\n    \"Bordro\",\n    \"Performans Yönetimi\",\n    \"İş Hukuku\",\n    \"SAP HR\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"Excel\",\n    \"Eğitim ve Gelişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"B1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Psikoloji\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [25, 30]\n    },\n    {\n      \"company\": \"BİM\",\n      \"position\": \"Kıdemli İK İş Ortağı\",\n      \"startDate\": \"2022-07\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [34, 36]\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2022-06\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [40, 43]\n    },\n    {\n      \"company\": \"Enerjisa\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2020-02\",\n      \"endDate\": \"2021-03\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [47, 52]\n    },\n    {\n      \"company\": \"Enerjisa\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [56, 60]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.02,
+    "education": 322.88,
+    "work": 2.92,
+    "total": 327.82
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1357,
+        "generated": 259,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1436,
+        "generated": 94,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1382,
+        "generated": 418,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
