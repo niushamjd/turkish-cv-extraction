@@ -1,0 +1,167 @@
+{
+  "id": "cv_00_01317",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Büşra Işık",
+        "email": "busraisik@gmail.com",
+        "phone": "+905363816045",
+        "currentLocation": "Bursa / Türkiye",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/busraisik"
+        ]
+      },
+      "skills": [
+        "Power BI",
+        "Maliyet Muhasebesi",
+        "Netsis",
+        "Logo Tiger",
+        "Bütçeleme",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A1"
+        },
+        {
+          "language": "Rusça",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi - Denizli",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2004-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Lisesi - Sakarya",
+          "degree": "Deneyim",
+          "major": "Muhasebe",
+          "startDate": "2000-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vakıfbank",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2019-01",
+          "endDate": "2022",
+          "location": "İstanbul",
+          "descriptionLines": [
+            12,
+            13,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "company": "Koç Holding",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2017-01",
+          "endDate": "2019",
+          "location": "İstanbul",
+          "descriptionLines": [
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2015-01",
+          "endDate": "2017",
+          "location": "İstanbul",
+          "descriptionLines": [
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "company": "PwC Türkiye",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2009-01",
+          "endDate": "2010",
+          "location": "İstanbul",
+          "descriptionLines": [
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Stajyer",
+          "startDate": "2007-01",
+          "endDate": "2007",
+          "location": "İstanbul",
+          "descriptionLines": [
+            31,
+            32,
+            33,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Büşra Işık\",\n    \"email\": \"busraisik@gmail.com\",\n    \"phone\": \"+905363816045\",\n    \"currentLocation\": \"Bursa / Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/busraisik\"\n    ]\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"Maliyet Muhasebesi\",\n    \"Netsis\",\n    \"Logo Tiger\",\n    \"Bütçeleme\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A1\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"B1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi - Denizli\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2004-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi - Sakarya\",\n      \"degree\": \"Deneyim\",\n      \"major\": \"Muhasebe\",\n      \"startDate\": \"2000-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Vakıfbank\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2022\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [12, 13, 16, 17, 18]\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2019\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [15, 16, 17, 18]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2017\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [20, 21, 22, 23]\n    },\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2009-01\",\n      \"endDate\": \"2010\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [25, 26, 27, 28]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2007-01\",\n      \"endDate\": \"2007\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [31, 32, 33, 34]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.26,
+    "education": 1.94,
+    "work": 4.64,
+    "total": 8.84
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1241,
+        "generated": 185,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1339,
+        "generated": 149,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1286,
+        "generated": 416,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

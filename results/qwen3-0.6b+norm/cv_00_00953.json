@@ -1,0 +1,209 @@
+{
+  "id": "cv_00_00953",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gizem Kara",
+        "email": "gizem.kara14@hotmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Ankara",
+        "headline": "Yazılım geliştirme alanında 18 yıldır çalışıyorum.",
+        "links": [
+          "https://github.com/gizemkara"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Linux",
+        "Redis",
+        "C#",
+        "Java",
+        "Node.js",
+        "AWS",
+        "Go",
+        "Microservices",
+        "REST API",
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "Almanca",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2017-02",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2000-05",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Çakır Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2003-05",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan – Kocaeli",
+          "degree": "Yazılım Mimari",
+          "major": "",
+          "startDate": "2013-03",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Mobven – Kocaeli",
+          "degree": "Yazılım Mimari",
+          "major": "",
+          "startDate": "2011-03",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Mobven – Ankara",
+          "degree": "Backend Developer",
+          "major": "",
+          "startDate": "2007-03",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "gizem.kara14@hotmail.com",
+          "position": "Backend Geliştirici",
+          "startDate": "0506-195-41-43",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kas",
+          "position": "Kas 2016 — Kas",
+          "startDate": "2016",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Mobven – Kocaeli",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2013",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Mobven – İstanbul",
+          "position": "Yazılım Mimari",
+          "startDate": "2013",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan – Kocaeli",
+          "position": "Yazılım Mimari",
+          "startDate": "2012",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji – Kocaeli",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2012",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan – Ankara",
+          "position": "Backend Developer",
+          "startDate": "2007",
+          "endDate": "2007",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan – Antalya",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2007",
+          "endDate": "2007",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gizem Kara\",\n    \"email\": \"gizem.kara14@hotmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Yazılım geliştirme alanında 18 yıldır çalışıyorum.\",\n    \"links\": [\n      \"https://github.com/gizemkara\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Linux\",\n    \"Redis\",\n    \"C#\",\n    \"Java\",\n    \"Node.js\",\n    \"AWS\",\n    \"Go\",\n    \"Microservices\",\n    \"REST API\",\n    \"PostgreSQL\",\n    \"TypeScript\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2017-02\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2000-05\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Çakır Anadolu Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2003-05\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan – Kocaeli\",\n      \"degree\": \"Yazılım Mimari\",\n      \"major\": \"\",\n      \"startDate\": \"2013-03\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Mobven – Kocaeli\",\n      \"degree\": \"Yazılım Mimari\",\n      \"major\": \"\",\n      \"startDate\": \"2011-03\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Mobven – Ankara\",\n      \"degree\": \"Backend Developer\",\n      \"major\": \"\",\n      \"startDate\": \"2007-03\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"gizem.kara14@hotmail.com\",\n      \"position\": \"Backend Geliştirici\",\n      \"startDate\": \"0506-195-41-43\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kas\",\n      \"position\": \"Kas 2016 — Kas\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Mobven – Kocaeli\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Mobven – İstanbul\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan – Kocaeli\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji – Kocaeli\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan – Ankara\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2007\",\n      \"endDate\": \"2007\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan – Antalya\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2007\",\n      \"endDate\": \"2007\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.22,
+    "education": 4.94,
+    "work": 6.14,
+    "total": 14.3
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1542,
+        "generated": 232,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1640,
+        "generated": 397,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1587,
+        "generated": 513,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

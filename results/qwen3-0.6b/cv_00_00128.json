@@ -1,0 +1,197 @@
+{
+  "id": "cv_00_00128",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cansu Güler",
+        "email": "cansu_guler@gmail.com",
+        "phone": "+90 555 995 9269",
+        "currentLocation": "",
+        "headline": "İ İnsan Kaynakları Uzmanı",
+        "links": [
+          "https://linkedin.com/in/ayseyilmaz",
+          "https://github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Upper-"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Intermediate"
+        },
+        {
+          "language": "Almanca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Cansu Güler",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İlgi Alanları",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Yüzme",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Doğa yürüyüşü",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İşletme Yönetimi (Önlisans)",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Erciyes Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Koç Holding",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İK Uzman Yardımcısı",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "BİM",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Bordro",
+          "position": "İK Uzman Yardımcısı",
+          "startDate": "2008 - Present",
+          "endDate": "Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "İK Uzman Yardımcısı",
+          "startDate": "2006 - 2008",
+          "endDate": "2008",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Adecco Türkiye",
+          "position": "Stajyer",
+          "startDate": "2004 - 2004",
+          "endDate": "2004",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Holding",
+          "position": "Stajyer",
+          "startDate": "2005 - 2005",
+          "endDate": "2005",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Cansu Güler\",\n    \"email\": \"cansu_guler@gmail.com\",\n    \"phone\": \"+90 555 995 9269\",\n    \"currentLocation\": \"\",\n    \"headline\": \"İ İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"https://linkedin.com/in/ayseyilmaz\",\n      \"https://github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Intermediate\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Cansu Güler\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İlgi Alanları\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yüzme\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Doğa yürüyüşü\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İşletme Yönetimi (Önlisans)\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Erciyes Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Koç Holding\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İK Uzman Yardımcısı\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"BİM\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Bordro\",\n      \"position\": \"İK Uzman Yardımcısı\",\n      \"startDate\": \"2008 - Present\",\n      \"endDate\": \"Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"İK Uzman Yardımcısı\",\n      \"startDate\": \"2006 - 2008\",\n      \"endDate\": \"2008\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Adecco Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2004 - 2004\",\n      \"endDate\": \"2004\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005 - 2005\",\n      \"endDate\": \"2005\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.32,
+    "education": 4.86,
+    "work": 3.08,
+    "total": 10.26
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1074,
+        "generated": 196,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1172,
+        "generated": 443,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1119,
+        "generated": 257,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

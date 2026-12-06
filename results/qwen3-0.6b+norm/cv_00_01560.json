@@ -1,0 +1,167 @@
+{
+  "id": "cv_00_01560",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hülya Kılıç",
+        "email": "hulya.kilic7@gmail.com",
+        "phone": "+905535307185",
+        "currentLocation": "Bursa",
+        "headline": "Yetenek Kazanımı Takım Lideri | Turkcell Ara 2015 - Devam ediyor, Antalya",
+        "links": []
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        },
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2015-04",
+          "endDate": "2015",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2002-04",
+          "endDate": "2006",
+          "gpa": "85/100",
+          "location": "İzmir"
+        },
+        {
+          "school": "Atatürk Lisesi",
+          "degree": "Hakimlik",
+          "major": "Hakimlik",
+          "startDate": "2002-04",
+          "endDate": "",
+          "gpa": "",
+          "location": "Mersin"
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Master",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2007-05",
+          "endDate": "2009",
+          "gpa": "3.45/4.00",
+          "location": "Bursa"
+        },
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2002-04",
+          "endDate": "2006",
+          "gpa": "85/100",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İK İş Ortağı",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2015-04",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şok Marketler Tem",
+          "position": "İ İnsan Kaynakları Müdürü",
+          "startDate": "2013-04",
+          "endDate": "2015-04",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros Haz",
+          "position": "İ İnsan Kaynakları Uzmanı",
+          "startDate": "2012-04",
+          "endDate": "2013-04",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2010-04",
+          "endDate": "2012-04",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Köç Holding Kas",
+          "position": "İ İnsan Kaynakları Uzmanı",
+          "startDate": "2006-04",
+          "endDate": "2010-04",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2005-08",
+          "endDate": "2005-08",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hülya Kılıç\",\n    \"email\": \"hulya.kilic7@gmail.com\",\n    \"phone\": \"+905535307185\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"Yetenek Kazanımı Takım Lideri | Turkcell Ara 2015 - Devam ediyor, Antalya\",\n    \"links\": []\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    },\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2015-04\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-04\",\n      \"endDate\": \"2006\",\n      \"gpa\": \"85/100\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Atatürk Lisesi\",\n      \"degree\": \"Hakimlik\",\n      \"major\": \"Hakimlik\",\n      \"startDate\": \"2002-04\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Mersin\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \" Yüksek Lisans\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2007-05\",\n      \"endDate\": \"2009\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-04\",\n      \"endDate\": \"2006\",\n      \"gpa\": \"85/100\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"İK İş Ortağı\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2015-04\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şok Marketler Tem\",\n      \"position\": \"İ İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2013-04\",\n      \"endDate\": \"2015-04\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros Haz\",\n      \"position\": \"İ İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2012-04\",\n      \"endDate\": \"2013-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2010-04\",\n      \"endDate\": \"2012-04\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Köç Holding Kas\",\n      \"position\": \"İ İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2006-04\",\n      \"endDate\": \"2010-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005-08\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.22,
+    "education": 4.58,
+    "work": 4.73,
+    "total": 11.530000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1253,
+        "generated": 181,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1351,
+        "generated": 407,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1298,
+        "generated": 427,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

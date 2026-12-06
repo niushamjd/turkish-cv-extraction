@@ -1,0 +1,165 @@
+{
+  "id": "cv_00_01051",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Derya Aydin",
+        "email": "derya_aydin@gmail.com",
+        "phone": "+905352782899",
+        "currentLocation": "Ankara",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://github.com/",
+          "deryaaydin"
+        ]
+      },
+      "skills": [
+        "C#",
+        "Swift",
+        "Go",
+        "CI/CD",
+        "Yabancı Diller"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2010-2014",
+          "endDate": "2014-2010",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Anadolu Üniversitesi, Eskişehir",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2010-2014",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hepsiburada",
+          "degree": "Yazılım Mimari",
+          "major": "",
+          "startDate": "2023-2023",
+          "endDate": "2023-2023",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hepsiburada",
+          "degree": "Yazılım Mimari",
+          "major": "",
+          "startDate": "2018-2022",
+          "endDate": "2022-2022",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hepsiburada",
+          "degree": "Yazılım Stajyeri",
+          "major": "",
+          "startDate": "2012-2012",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hepsiburada",
+          "degree": "Yazılım Stajyeri",
+          "major": "",
+          "startDate": "2013-2013",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Mimari",
+          "startDate": "2023 - 2023",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2018 - 2022",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2012 - 2012",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2013 - 2013",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Derya Aydin\",\n    \"email\": \"derya_aydin@gmail.com\",\n    \"phone\": \"+905352782899\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://github.com/\",\n      \"deryaaydin\"\n    ]\n  },\n  \"skills\": [\n    \"C#\",\n    \"Swift\",\n    \"Go\",\n    \"CI/CD\",\n    \"Yabancı Diller\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ankara\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2010-2014\",\n      \"endDate\": \"2014-2010\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Anadolu Üniversitesi, Eskişehir\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2010-2014\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hepsiburada\",\n      \"degree\": \"Yazılım Mimari\",\n      \"major\": \"\",\n      \"startDate\": \"2023-2023\",\n      \"endDate\": \"2023-2023\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hepsiburada\",\n      \"degree\": \"Yazılım Mimari\",\n      \"major\": \"\",\n      \"startDate\": \"2018-2022\",\n      \"endDate\": \"2022-2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hepsiburada\",\n      \"degree\": \"Yazılım Stajyeri\",\n      \"major\": \"\",\n      \"startDate\": \"2012-2012\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hepsiburada\",\n      \"degree\": \"Yazılım Stajyeri\",\n      \"major\": \"\",\n      \"startDate\": \"2013-2013\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2023 - 2023\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2018 - 2022\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2012 - 2012\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2013 - 2013\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.31,
+    "education": 5.23,
+    "work": 3.27,
+    "total": 10.81
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1391,
+        "generated": 167,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1489,
+        "generated": 429,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1436,
+        "generated": 261,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

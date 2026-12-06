@@ -1,0 +1,162 @@
+{
+  "id": "cv_00_01068",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cansu Güler",
+        "email": "cansuguler84@outlook.com",
+        "phone": "+90 532-171-26-45",
+        "currentLocation": "Samsun / Türkiye",
+        "headline": "Profesyonel Özet",
+        "links": [
+          "linkedin.com/in/cansuguler",
+          "https://www.cansuguler.com"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Spark",
+        "BigQuery",
+        "Power BI",
+        "Tableau",
+        "SQL",
+        "Tableau",
+        "Python",
+        "Looker",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Sistem",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2019-2023",
+          "endDate": "2023-2024",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Master",
+          "major": "İstatistik",
+          "startDate": "2024-2026",
+          "endDate": "2026",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Migros",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-2022",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Vodafone Türkiye",
+          "degree": "",
+          "major": "",
+          "startDate": "2021-2021",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Pegasus Hava Yolları",
+          "position": "Koç Sistem",
+          "startDate": "2026 - 2026",
+          "endDate": "present",
+          "location": "Samsun / Türkiye",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Veri Mühendisi",
+          "startDate": "2021 - 2021",
+          "endDate": "2021 - 2021",
+          "location": "Kocasar",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "Stajyer",
+          "startDate": "2025 - 2025",
+          "endDate": "present",
+          "location": "Vodafone Türkiye",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Stajyer",
+          "startDate": "2022 - 2022",
+          "endDate": "present",
+          "location": "Vodafone Türkiye",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Üniversitesi",
+          "position": "Veri Mühendisi",
+          "startDate": "2024 - 2026",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Cansu Güler\",\n    \"email\": \"cansuguler84@outlook.com\",\n    \"phone\": \"+90 532-171-26-45\",\n    \"currentLocation\": \"Samsun / Türkiye\",\n    \"headline\": \"Profesyonel Özet\",\n    \"links\": [\n      \"linkedin.com/in/cansuguler\",\n      \"https://www.cansuguler.com\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Spark\",\n    \"BigQuery\",\n    \"Power BI\",\n    \"Tableau\",\n    \"SQL\",\n    \"Tableau\",\n    \"Python\",\n    \"Looker\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Koç Sistem\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2019-2023\",\n      \"endDate\": \"2023-2024\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2024-2026\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Migros\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-2022\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Vodafone Türkiye\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2021-2021\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Pegasus Hava Yolları\",\n      \"position\": \"Koç Sistem\",\n      \"startDate\": \"2026 - 2026\",\n      \"endDate\": \"present\",\n      \"location\": \"Samsun / Türkiye\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2021 - 2021\",\n      \"endDate\": \"2021 - 2021\",\n      \"location\": \"Kocasar\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025 - 2025\",\n      \"endDate\": \"present\",\n      \"location\": \"Vodafone Türkiye\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2022 - 2022\",\n      \"endDate\": \"present\",\n      \"location\": \"Vodafone Türkiye\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Üniversitesi\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2024 - 2026\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.5,
+    "education": 3.41,
+    "work": 3.98,
+    "total": 9.89
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1269,
+        "generated": 208,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1367,
+        "generated": 270,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1314,
+        "generated": 341,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

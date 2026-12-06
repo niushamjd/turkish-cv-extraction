@@ -1,0 +1,135 @@
+{
+  "id": "cv_00_01637",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ELİF YILDIZ",
+        "email": "elif_yildiz@hotmail.com",
+        "phone": "+905074555944",
+        "currentLocation": "Ankara, Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/elifyildiz"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Excel",
+        "Performans Yönetimi",
+        "Workday",
+        "İşe Alım",
+        "Mülakat Teknikleri",
+        "LinkedIn Recruiter",
+        "SAP HR",
+        "Yetkinlik Bazlı"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "Psikoloji",
+          "startDate": "2023-09",
+          "endDate": "2026-08",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "Bilgisayar Bilgisi",
+          "startDate": "2023-09",
+          "endDate": "2026-08",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "Excel • Performans Yönetimi • Workday • İşe Alım • Mülakat Teknikleri • LinkedIn Recruiter • SAP HR • Yetkinlik Bazlı",
+          "startDate": "2023-09",
+          "endDate": "2026-08",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "Mülakat • İş Hukuku • Proje Yönetimi • Microsoft Office • Jira",
+          "startDate": "2023-09",
+          "endDate": "2026-08",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BİM",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2026-07",
+          "endDate": "2026-08",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara",
+          "position": "Psikoloji (Lisans)",
+          "startDate": "2023-09",
+          "endDate": "2026-07",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"ELİF YILDIZ\",\n    \"email\": \"elif_yildiz@hotmail.com\",\n    \"phone\": \"+905074555944\",\n    \"currentLocation\": \"Ankara, Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/elifyildiz\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Excel\",\n    \"Performans Yönetimi\",\n    \"Workday\",\n    \"İşe Alım\",\n    \"Mülakat Teknikleri\",\n    \"LinkedIn Recruiter\",\n    \"SAP HR\",\n    \"Yetkinlik Bazlı\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Psikoloji\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2026-08\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilgisi\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2026-08\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Excel • Performans Yönetimi • Workday • İşe Alım • Mülakat Teknikleri • LinkedIn Recruiter • SAP HR • Yetkinlik Bazlı\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2026-08\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Mülakat • İş Hukuku • Proje Yönetimi • Microsoft Office • Jira\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2026-08\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"BİM\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2026-07\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"TOBB Ekonomi ve Teknoloji Üniversitesi – Ankara\",\n      \"position\": \"Psikoloji (Lisans)\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2026-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.28,
+    "education": 4.09,
+    "work": 1.81,
+    "total": 8.18
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 780,
+        "generated": 205,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 878,
+        "generated": 392,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 825,
+        "generated": 157,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "cv_00_00173",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Erkan",
+        "email": "erenerkan@gmail.com",
+        "phone": "+905077978125",
+        "currentLocation": "Ankara",
+        "headline": "Veri Analisti",
+        "links": [
+          "linkedin.com/in/erenerkan",
+          "github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "BigQuery",
+        "Excel",
+        "A/B Testi",
+        "NumPy",
+        "PyTorch",
+        "İstatistiksel Modelleme",
+        "Kampanya etkinliği",
+        "Veri kalitesi kontrolleri",
+        "Stajyer",
+        "Bursa"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi, İstanbul",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2021-03",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İlker Yılmaz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2021-03",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İlker Yılmaz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Dil Bilgisi",
+          "startDate": "2021-03",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İş Bankası, Bursa",
+          "position": "Stajyer",
+          "startDate": "2024-06",
+          "endDate": "2024-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Veri Analisti",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Eren Erkan\",\n    \"email\": \"erenerkan@gmail.com\",\n    \"phone\": \"+905077978125\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": [\n      \"linkedin.com/in/erenerkan\",\n      \"github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"BigQuery\",\n    \"Excel\",\n    \"A/B Testi\",\n    \"NumPy\",\n    \"PyTorch\",\n    \"İstatistiksel Modelleme\",\n    \"Kampanya etkinliği\",\n    \"Veri kalitesi kontrolleri\",\n    \"Stajyer\",\n    \"Bursa\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi, İstanbul\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İlker Yılmaz Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İlker Yılmaz Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Dil Bilgisi\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"İş Bankası, Bursa\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Haziran 2024\",\n      \"endDate\": \"Ağustos 2024\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"Ocak 2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.55,
+    "education": 2.75,
+    "work": 1.72,
+    "total": 7.02
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1051,
+        "generated": 214,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1149,
+        "generated": 235,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1096,
+        "generated": 137,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

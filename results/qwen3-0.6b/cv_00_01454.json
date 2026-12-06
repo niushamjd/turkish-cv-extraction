@@ -1,0 +1,156 @@
+{
+  "id": "cv_00_01454",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Uğur Ateş",
+        "email": "uates@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Ankara",
+        "headline": "Finansal Analist",
+        "links": [
+          "linkedin.com/in/ugurates",
+          "https://www.linkedin.com/in/ugurates"
+        ]
+      },
+      "skills": [
+        "SQL ile finansal raporların hazırlanması ve yönetime sunulması",
+        "Nakit akış tahminlerinin hazırlanması ve takibi",
+        "Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları",
+        "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi",
+        "UFRS'ye uygun konsolide finansal tabloların hazırlanması",
+        "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+        "Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma",
+        "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+        "Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe: Anadil",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce: Okuma: İleri, Yazma: İleri",
+          "level": "İleri"
+        },
+        {
+          "language": "Konuşma: İyi",
+          "level": ""
+        },
+        {
+          "language": "Hobiler",
+          "level": ""
+        },
+        {
+          "language": "Basketbol, Seyahat, Satranç, Fotoğrafçılık",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi – Muhasebe ve Denetim",
+          "degree": "Yüksek Lisans",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2024-09",
+          "endDate": "2026-09",
+          "gpa": "3.45/4",
+          "location": "Ankara"
+        },
+        {
+          "school": "Karadeniz Teknik Üniversitesi – Uluslararası Ticaret ve Finansman",
+          "degree": "Lisans",
+          "major": "Uluslararası Ticaret ve Finansman",
+          "startDate": "2018-09",
+          "endDate": "2022-09",
+          "gpa": "85/100"
+        },
+        {
+          "school": "Erkan Anadolu Lisesi",
+          "degree": "",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2014-09",
+          "endDate": "",
+          "gpa": "",
+          "location": "Konya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mühendisi",
+          "startDate": "2024-09",
+          "endDate": "2026-03",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Karadeniz Teknik Üniversitesi – Uluslararası Ticaret ve Finansman",
+          "position": "Lisans",
+          "startDate": "2018-09",
+          "endDate": "2022-03",
+          "location": "Trabzon",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vakıfbank",
+          "position": "Denetim Stajyeri",
+          "startDate": "2021-03",
+          "endDate": "2021-07",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Bursa",
+          "position": "Denetçi Yardımcısı | Garanti BBVA",
+          "startDate": "2025-05",
+          "endDate": "2025-07",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Uğur Ateş\",\n    \"email\": \"uates@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": [\n      \"linkedin.com/in/ugurates\",\n      \"https://www.linkedin.com/in/ugurates\"\n    ]\n  },\n  \"skills\": [\n    \"SQL ile finansal raporların hazırlanması ve yönetime sunulması\",\n    \"Nakit akış tahminlerinin hazırlanması ve takibi\",\n    \"Yatırım projeleri için fizibilite ve finansal modelleme çalışmaları\",\n    \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\",\n    \"UFRS'ye uygun konsolide finansal tabloların hazırlanması\",\n    \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n    \"Excel sistemine geçiş projesinde kilit kullanıcı olarak görev alma\",\n    \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n    \"Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe: Anadil\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce: Okuma: İleri, Yazma: İleri\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Konuşma: İyi\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"Hobiler\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"Basketbol, Seyahat, Satranç, Fotoğrafçılık\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi – Muhasebe ve Denetim\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-09\",\n      \"gpa\": \"3.45/4\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi – Uluslararası Ticaret ve Finansman\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Uluslararası Ticaret ve Finansman\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-09\",\n      \"gpa\": \"85/100\"\n    },\n    {\n      \"school\": \"Erkan Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-03\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Karadeniz Teknik Üniversitesi – Uluslararası Ticaret ve Finansman\",\n      \"position\": \"Lisans\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-03\",\n      \"location\": \"Trabzon\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vakıfbank\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2021-07\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Bursa\",\n      \"position\": \"Denetçi Yardımcısı | Garanti BBVA\",\n      \"startDate\": \"2025-05\",\n      \"endDate\": \"2025-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 4.68,
+    "education": 3.15,
+    "work": 3.35,
+    "total": 11.18
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1148,
+        "generated": 431,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1246,
+        "generated": 274,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1193,
+        "generated": 297,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

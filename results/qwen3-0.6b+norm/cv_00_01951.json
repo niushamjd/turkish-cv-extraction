@@ -1,0 +1,111 @@
+{
+  "id": "cv_00_01951",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gökhan Uçar",
+        "email": "gokhanucar@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Beşiktaş, İstanbul",
+        "headline": "Yazılım Geliştirici",
+        "links": [
+          "linkedin.com/in/gokhanucar",
+          "gokhanucar.dev"
+        ]
+      },
+      "skills": [
+        "Go",
+        ".NET Core",
+        "REST API",
+        "RabbitMQ",
+        "Spring Boot",
+        "Dil Bilgisi",
+        "İngilizce",
+        "Almanca"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "Almanca",
+          "level": " çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi, İstanbul",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2020-09",
+          "endDate": "2024-06",
+          "gpa": "3.62 / 4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "gokhanucar.dev",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2020-09",
+          "endDate": "2024-09",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer",
+          "startDate": "2024-09",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gökhan Uçar\",\n    \"email\": \"gokhanucar@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Beşiktaş, İstanbul\",\n    \"headline\": \"Yazılım Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/gokhanucar\",\n      \"gokhanucar.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Go\",\n    \".NET Core\",\n    \"REST API\",\n    \"RabbitMQ\",\n    \"Spring Boot\",\n    \"Dil Bilgisi\",\n    \"İngilizce\",\n    \"Almanca\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \" çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi, İstanbul\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"3.62 / 4.00\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"gokhanucar.dev\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"Present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.4,
+    "education": 1.34,
+    "work": 1.65,
+    "total": 5.39
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 790,
+        "generated": 220,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 888,
+        "generated": 105,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 835,
+        "generated": 141,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

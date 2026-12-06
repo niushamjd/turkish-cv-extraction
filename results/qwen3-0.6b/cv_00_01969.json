@@ -1,0 +1,188 @@
+{
+  "id": "cv_00_01969",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Merve Demir",
+        "email": "merve.demir@gmail.com",
+        "phone": "+905528629586",
+        "currentLocation": "Kocaeli",
+        "headline": "Kocaeli",
+        "links": [
+          "https://www.linkedin.com/in/mervedemir",
+          "https://www.linkedin.com/in/mervedemir"
+        ]
+      },
+      "skills": [
+        "Veri Bilimi Takım Lideri",
+        "Makine Öğrenmesi Mühendisi",
+        "Veri Analisti",
+        "Kredi skorlama modelleri",
+        "Talep tahmini modeli",
+        "NumPy",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Veri Bilimi",
+          "startDate": "2019-09",
+          "endDate": "2021-03",
+          "gpa": "2.73",
+          "location": ""
+        },
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Lisans",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2017-03",
+          "gpa": "2.81/4.00",
+          "location": ""
+        },
+        {
+          "school": "Bilgisayar Bilgisi",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Veri Bilimi Takım Lideri | Garanti BBVA",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2024-01",
+          "endDate": "2026-01",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Veri Bilimi Takım Lideri | Garanti BBVA",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2022-02",
+          "endDate": "2023-05",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Makine Öğrenmesi Mühendisi | Pegasus Hava Yolları",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2020-03",
+          "endDate": "2021-12",
+          "location": "",
+          "descriptionLines": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Veri Analisti | Trendyol",
+          "position": "Veri Analisti",
+          "startDate": "2019-05",
+          "endDate": "2020-02",
+          "location": "",
+          "descriptionLines": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "company": "Jr. Veri Bilimci | Akbank",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2018-01",
+          "endDate": "2018-12",
+          "location": "",
+          "descriptionLines": [
+            26,
+            27,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Merve Demir\",\n    \"email\": \"merve.demir@gmail.com\",\n    \"phone\": \"+905528629586\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"Kocaeli\",\n    \"links\": [\n      \"https://www.linkedin.com/in/mervedemir\",\n      \"https://www.linkedin.com/in/mervedemir\"\n    ]\n  },\n  \"skills\": [\n    \"Veri Bilimi Takım Lideri\",\n    \"Makine Öğrenmesi Mühendisi\",\n    \"Veri Analisti\",\n    \"Kredi skorlama modelleri\",\n    \"Talep tahmini modeli\",\n    \"NumPy\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Veri Bilimi\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-03\",\n      \"gpa\": \"2.73\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2017-03\",\n      \"gpa\": \"2.81/4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bilgisayar Bilgisi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Veri Bilimi Takım Lideri | Garanti BBVA\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"2026-01\",\n      \"location\": \"\",\n      \"descriptionLines\": [10, 11, 12, 13, 14, 15]\n    },\n    {\n      \"company\": \"Veri Bilimi Takım Lideri | Garanti BBVA\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2022-02\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [10, 11, 12, 13, 14, 15]\n    },\n    {\n      \"company\": \"Makine Öğrenmesi Mühendisi | Pegasus Hava Yolları\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2020-03\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [11, 12, 13, 14, 15]\n    },\n    {\n      \"company\": \"Veri Analisti | Trendyol\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2019-05\",\n      \"endDate\": \"2020-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [33, 34, 35, 36, 37, 38, 39]\n    },\n    {\n      \"company\": \"Jr. Veri Bilimci | Akbank\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2018-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [26, 27, 28]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.52,
+    "education": 3.19,
+    "work": 5.36,
+    "total": 11.07
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1256,
+        "generated": 211,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1354,
+        "generated": 272,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1301,
+        "generated": 492,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

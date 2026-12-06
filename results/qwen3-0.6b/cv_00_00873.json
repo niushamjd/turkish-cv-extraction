@@ -1,0 +1,148 @@
+{
+  "id": "cv_00_00873",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Acar",
+        "email": "kaan_acar@hotmail.com",
+        "phone": "05384912580",
+        "currentLocation": "Antalya",
+        "headline": "Yazılım Mimarı",
+        "links": [
+          "linkedin.com/in/kaanacar",
+          "github.com/kaanacar",
+          "kaanacar.dev"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Spring Boot",
+        "React",
+        "Kubernetes",
+        "Linux",
+        "Git"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2017-03",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "Lise",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2013-03",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mimarı",
+          "startDate": "2024-04",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Mimarı",
+          "startDate": "2023-12",
+          "endDate": "2024-04",
+          "location": "Antalya",
+          "descriptionLines": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Backend Developer",
+          "startDate": "2020-09",
+          "endDate": "2023-12",
+          "location": "Ertuğrul",
+          "descriptionLines": [
+            12,
+            13
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2015-07",
+          "endDate": "2016-09",
+          "location": "Ertuğrul",
+          "descriptionLines": [
+            16,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Kaan Acar\",\n    \"email\": \"kaan_acar@hotmail.com\",\n    \"phone\": \"05384912580\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"Yazılım Mimarı\",\n    \"links\": [\n      \"linkedin.com/in/kaanacar\",\n      \"github.com/kaanacar\",\n      \"kaanacar.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Spring Boot\",\n    \"React\",\n    \"Kubernetes\",\n    \"Linux\",\n    \"Git\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2017-03\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-03\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2024-04\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [8, 9, 10, 11]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2023-12\",\n      \"endDate\": \"2024-04\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [8, 9, 10, 11]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2023-12\",\n      \"location\": \"Ertuğrul\",\n      \"descriptionLines\": [12, 13]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2016-09\",\n      \"location\": \"Ertuğrul\",\n      \"descriptionLines\": [16, 17]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.13,
+    "education": 2.18,
+    "work": 3.72,
+    "total": 8.030000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1001,
+        "generated": 183,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1099,
+        "generated": 169,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1046,
+        "generated": 324,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

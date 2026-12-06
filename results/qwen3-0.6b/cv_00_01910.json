@@ -1,0 +1,189 @@
+{
+  "id": "cv_00_01910",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "BERK ÇETİN",
+        "email": "berkcetin@hotmail.com | +90 539 597 93 64",
+        "phone": "+90 539 597 93 64",
+        "currentLocation": "Yenimahalle, Ankara",
+        "headline": "Yazılım Mimari",
+        "links": [
+          "www.linkedin.com/in/berkcetin",
+          "www.berkcetin.dev"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "CI/CD",
+        "Redis",
+        "Node.js",
+        "RabbitMQ"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi, İzmir",
+          "degree": "Lise",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2008",
+          "endDate": "2012",
+          "gpa": "GNO: 73/100",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Koleji, Samsun",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2008",
+          "endDate": "2012",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Turkcell Teknoloji",
+          "degree": "PhD",
+          "major": "Turkish Technology",
+          "startDate": "2015",
+          "endDate": "2015",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan",
+          "degree": "Master",
+          "major": "",
+          "startDate": "2018",
+          "endDate": "2019",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Yazılım Mimari",
+          "degree": "Bachelor",
+          "major": "",
+          "startDate": "2016",
+          "endDate": "2016",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Trendyol",
+          "degree": "Associate",
+          "major": "",
+          "startDate": "2020",
+          "endDate": "2023",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mühendisi",
+          "startDate": "2020 – 2023",
+          "endDate": "2023",
+          "location": "Yenimahalle, Ankara",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Mimari",
+          "startDate": "2018 – 2019",
+          "endDate": "2019",
+          "location": "İstanbul",
+          "descriptionLines": [
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2015 – 2015",
+          "endDate": "2015",
+          "location": "İstanbul",
+          "descriptionLines": [
+            26,
+            28
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Stajyer",
+          "startDate": "2013 – 2014",
+          "endDate": "2014",
+          "location": "İstanbul",
+          "descriptionLines": [
+            30,
+            32
+          ]
+        },
+        {
+          "company": "Peak Games",
+          "position": "Stajyer",
+          "startDate": "2011 – 2011",
+          "endDate": "2011",
+          "location": "İstanbul",
+          "descriptionLines": [
+            35,
+            37
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"BERK ÇETİN\",\n    \"email\": \"berkcetin@hotmail.com | +90 539 597 93 64\",\n    \"phone\": \"+90 539 597 93 64\",\n    \"currentLocation\": \"Yenimahalle, Ankara\",\n    \"headline\": \"Yazılım Mimari\",\n    \"links\": [\n      \"www.linkedin.com/in/berkcetin\",\n      \"www.berkcetin.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"CI/CD\",\n    \"Redis\",\n    \"Node.js\",\n    \"RabbitMQ\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi, İzmir\",\n      \"degree\": \"Lise\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2008\",\n      \"endDate\": \"2012\",\n      \"gpa\": \"GNO: 73/100\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji, Samsun\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2008\",\n      \"endDate\": \"2012\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Turkcell Teknoloji\",\n      \"degree\": \"PhD\",\n      \"major\": \"Turkish Technology\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan\",\n      \"degree\": \"Master\",\n      \"major\": \"\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yazılım Mimari\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Trendyol\",\n      \"degree\": \"Associate\",\n      \"major\": \"\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2023\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"2020 – 2023\",\n      \"endDate\": \"2023\",\n      \"location\": \"Yenimahalle, Ankara\",\n      \"descriptionLines\": [16, 18]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2018 – 2019\",\n      \"endDate\": \"2019\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [11, 13]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2015 – 2015\",\n      \"endDate\": \"2015\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [26, 28]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013 – 2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [30, 32]\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2011 – 2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [35, 37]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.46,
+    "education": 4.44,
+    "work": 4.25,
+    "total": 11.15
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1244,
+        "generated": 204,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1342,
+        "generated": 399,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1289,
+        "generated": 381,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

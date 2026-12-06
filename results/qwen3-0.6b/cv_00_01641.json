@@ -1,0 +1,118 @@
+{
+  "id": "cv_00_01641",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ÇAĞLA KAYA",
+        "email": "ckaya@gmail.com",
+        "phone": "",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/caglakaya"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "ISO 9001",
+        "SAP PP",
+        "Minitab",
+        "Kaizen",
+        "Six Sigma",
+        "CATIA",
+        "Lean Manufacturing",
+        "MATLAB",
+        "FMEA",
+        "SolidWorks",
+        "AutoCAD",
+        "Jira",
+        "Microsoft Office",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Upper-"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Lisans",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "2.42",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2022-08",
+          "endDate": "2026-07",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Karsan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2021-01",
+          "endDate": "2022-05",
+          "location": "Kars",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"ÇAĞLA KAYA\",\n    \"email\": \"ckaya@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/caglakaya\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"ISO 9001\",\n    \"SAP PP\",\n    \"Minitab\",\n    \"Kaizen\",\n    \"Six Sigma\",\n    \"CATIA\",\n    \"Lean Manufacturing\",\n    \"MATLAB\",\n    \"FMEA\",\n    \"SolidWorks\",\n    \"AutoCAD\",\n    \"Jira\",\n    \"Microsoft Office\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"2.42\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2022-08\",\n      \"endDate\": \"2026-07\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2022-05\",\n      \"location\": \"Kars\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.49,
+    "education": 1.28,
+    "work": 1.78,
+    "total": 5.550000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 857,
+        "generated": 226,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 955,
+        "generated": 97,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 902,
+        "generated": 149,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

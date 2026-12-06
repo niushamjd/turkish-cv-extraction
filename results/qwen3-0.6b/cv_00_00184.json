@@ -1,0 +1,114 @@
+{
+  "id": "cv_00_00184",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Erdoğan",
+        "email": "pinar.erdogan39@hotmail.com",
+        "phone": "+90 533 880 95 61",
+        "currentLocation": "",
+        "headline": "Yazılım Geliştirici",
+        "links": [
+          "https://www.linkedin.com/in/pinarerdogan",
+          "https://www.linkedin.com/in/pinarerdogan"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "RabbitMQ",
+        "Linux",
+        "Spring Boot",
+        "JavaScript",
+        "Microservices"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Üniversitesi, İstanbul",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "91",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2021-09",
+          "endDate": "2025-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Insider",
+          "position": "Devam Ediyor",
+          "startDate": "2025-12",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Pınar Erdoğan\",\n    \"email\": \"pinar.erdogan39@hotmail.com\",\n    \"phone\": \"+90 533 880 95 61\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Geliştirici\",\n    \"links\": [\n      \"https://www.linkedin.com/in/pinarerdogan\",\n      \"https://www.linkedin.com/in/pinarerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"RabbitMQ\",\n    \"Linux\",\n    \"Spring Boot\",\n    \"JavaScript\",\n    \"Microservices\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Üniversitesi, İstanbul\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"91\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Devam Ediyor\",\n      \"startDate\": \"2025-12\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.49,
+    "education": 1.16,
+    "work": 1.49,
+    "total": 5.140000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 746,
+        "generated": 233,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 844,
+        "generated": 90,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 791,
+        "generated": 127,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "id": "cv_00_00124",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "EMRE ŞAHİN",
+        "email": "esahin@gmail.com",
+        "phone": "+90 532 634 1194",
+        "currentLocation": "İstanbul",
+        "headline": "İş Hukuku",
+        "links": [
+          "LinkedIn Recruiter",
+          "Bordro",
+          "Performans Yönetimi",
+          "İş Hukuku",
+          "SAP HR",
+          "Yetkinlik Bazlı Mülakat",
+          "Excel",
+          "Eğitim ve Gelişim",
+          "DİL BİLGİSİ",
+          "Turkish - Anadil",
+          "İngilizce - C2",
+          "Fransızca - B1",
+          "İş DENEYİMİ",
+          "İsman Kaynakları Müdürü",
+          "Turkcell, İstanbul",
+          "09.2023 - 08.2026",
+          "Oryantasyon programlarının planlanması ve yürütülmesi",
+          "Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması",
+          "Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım",
+          "Süreçlerinin yönetimi",
+          "Üniversite kariyer fuarlarında şirketin temsil edilmesi",
+          "Yıllık performans değerlendirme sürecinin koordinasyonu",
+          "Kıdemli İK İş Ortağı",
+          "BİM, İstanbul",
+          "07.2022 - 05.2023",
+          "Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım",
+          "Süreçlerinin yönetimi",
+          "Üniversite kariyer fuarlarında şirketin temsil edilmesi",
+          "İşe Alım Uzmanı",
+          "Şok Marketler, Ankara",
+          "03.2021 - 06.2022",
+          "İşe Alım kullanılarak aday havuzunun oluşturulması",
+          "Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım",
+          "Süreçlerinin yönetimi",
+          "Üniversite kariyer fuarlarında şirketin temsil edilmesi",
+          "Stajyer",
+          "Enerjisa, Antalya",
+          "07.2018 - 08.2018",
+          "Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması",
+          "Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım",
+          "Süreçlerinin yönetimi",
+          "Eğitim ve Gelişim kullanılarak aday havuzunun oluşturulması",
+          "Üniversite kariyer fuarlarında şirketin temsil edilmesi"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe - Anadil",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce - C2",
+          "level": "C2"
+        },
+        {
+          "language": "Fransızca - B1",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "BİLGİSAYAR",
+          "degree": "PhD",
+          "major": "DİL BİLGİSİ",
+          "startDate": "2018-07",
+          "endDate": "2018",
+          "gpa": "85/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "İngilizce - C2",
+          "degree": "Other",
+          "major": "İngilizce",
+          "startDate": "2019-02",
+          "endDate": "2019",
+          "gpa": "",
+          "location": "C2"
+        },
+        {
+          "school": "Fransızca - B1",
+          "degree": "Other",
+          "major": "Fransızca",
+          "startDate": "2015-02",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "B1"
+        },
+        {
+          "school": "İş DENEYİMİ",
+          "degree": "Other",
+          "major": "İş DENEYİMİ",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İş DENEYİMİ"
+        },
+        {
+          "school": "İş Hukuku",
+          "degree": "Master",
+          "major": "İş Hukuku",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İş Hukuku"
+        },
+        {
+          "school": "SAP HR",
+          "degree": "Master",
+          "major": "SAP HR",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "SAP HR"
+        },
+        {
+          "school": "Bordro",
+          "degree": "Other",
+          "major": "Bordro",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "Bordro"
+        },
+        {
+          "school": "Turkcell, İstanbul",
+          "degree": "Bachelor",
+          "major": "İş Hukuku",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "BİM, İstanbul",
+          "degree": "Bachelor",
+          "major": "BİM",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "İK İş Ortağı",
+          "degree": "Bachelor",
+          "major": "İş Ortağı",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İk İş Ortağı"
+        },
+        {
+          "school": "Kocaeli",
+          "degree": "Bachelor",
+          "major": "İş Hukuku",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Enerjisa, Bursa",
+          "degree": "Bachelor",
+          "major": "Enerjisa",
+          "startDate": "2015-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mühendisi",
+          "startDate": "24-04-2023",
+          "endDate": "24-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "BİLGİSAYAR",
+          "position": "BİLGİSİ",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "İK İş Ortağı",
+          "position": "İş Hukuku",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SAP HR",
+          "position": "Yetkinlik Bazlı Mülakat",
+          "startDate": "24-04-2023",
+          "endDate": "24-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Excel",
+          "position": "Eğitim ve Gelişim",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "İLETİŞİM",
+          "position": "İş Deneyim",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Hukuku",
+          "position": "İş Hukuku",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SAP HR",
+          "position": "Yetkinlik Bazlı Mülakat",
+          "startDate": "24-04-2023",
+          "endDate": "24-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "BİM, İstanbul",
+          "position": "İş Hukuku",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "İK İş Ortağı",
+          "position": "İş Hukuku",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Enerjisa, Bursa",
+          "position": "İş Hukuku",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Enerjisa, Antalya",
+          "position": "İş Hukuku",
+          "startDate": "23-04-2023",
+          "endDate": "23-04-2023",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"EMRE ŞAHİN\",\n    \"email\": \"esahin@gmail.com\",\n    \"phone\": \"+90 532 634 1194\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"İş Hukuku\",\n    \"links\": [\n      \"LinkedIn Recruiter\",\n      \"Bordro\",\n      \"Performans Yönetimi\",\n      \"İş Hukuku\",\n      \"SAP HR\",\n      \"Yetkinlik Bazlı Mülakat\",\n      \"Excel\",\n      \"Eğitim ve Gelişim\",\n      \"DİL BİLGİSİ\",\n      \"Turkish - Anadil\",\n      \"İngilizce - C2\",\n      \"Fransızca - B1\",\n      \"İş DENEYİMİ\",\n      \"İsman Kaynakları Müdürü\",\n      \"Turkcell, İstanbul\",\n      \"09.2023 - 08.2026\",\n      \"Oryantasyon programlarının planlanması ve yürütülmesi\",\n      \"Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\",\n      \"Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım\",\n      \"Süreçlerinin yönetimi\",\n      \"Üniversite kariyer fuarlarında şirketin temsil edilmesi\",\n      \"Yıllık performans değerlendirme sürecinin koordinasyonu\",\n      \"Kıdemli İK İş Ortağı\",\n      \"BİM, İstanbul\",\n      \"07.2022 - 05.2023\",\n      \"Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım\",\n      \"Süreçlerinin yönetimi\",\n      \"Üniversite kariyer fuarlarında şirketin temsil edilmesi\",\n      \"İşe Alım Uzmanı\",\n      \"Şok Marketler, Ankara\",\n      \"03.2021 - 06.2022\",\n      \"İşe Alım kullanılarak aday havuzunun oluşturulması\",\n      \"Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım\",\n      \"Süreçlerinin yönetimi\",\n      \"Üniversite kariyer fuarlarında şirketin temsil edilmesi\",\n      \"Stajyer\",\n      \"Enerjisa, Antalya\",\n      \"07.2018 - 08.2018\",\n      \"Eğitim ihtiyaç analizi ve yıllık eğitim planının hazırlanması\",\n      \"Teknik ve teknik olmayan pozisyonlar için uçtan uca işe alım\",\n      \"Süreçlerinin yönetimi\",\n      \"Eğitim ve Gelişim kullanılarak aday havuzunun oluşturulması\",\n      \"Üniversite kariyer fuarlarında şirketin temsil edilmesi\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe - Anadil\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce - C2\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Fransızca - B1\",\n      \"level\": \"B1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"BİLGİSAYAR\",\n      \"degree\": \"PhD\",\n      \"major\": \"DİL BİLGİSİ\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2018\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"İngilizce - C2\",\n      \"degree\": \"Other\",\n      \"major\": \"İngilizce\",\n      \"startDate\": \"2019-02\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"\",\n      \"location\": \"C2\"\n    },\n    {\n      \"school\": \"Fransızca - B1\",\n      \"degree\": \"Other\",\n      \"major\": \"Fransızca\",\n      \"startDate\": \"2015-02\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"B1\"\n    },\n    {\n      \"school\": \"İş DENEYİMİ\",\n      \"degree\": \"Other\",\n      \"major\": \"İş DENEYİMİ\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İş DENEYİMİ\"\n    },\n    {\n      \"school\": \"İş Hukuku\",\n      \"degree\": \"Master\",\n      \"major\": \"İş Hukuku\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İş Hukuku\"\n    },\n    {\n      \"school\": \"SAP HR\",\n      \"degree\": \"Master\",\n      \"major\": \"SAP HR\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"SAP HR\"\n    },\n    {\n      \"school\": \"Bordro\",\n      \"degree\": \"Other\",\n      \"major\": \"Bordro\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"Bordro\"\n    },\n    {\n      \"school\": \"Turkcell, İstanbul\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İş Hukuku\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"BİM, İstanbul\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"BİM\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"İK İş Ortağı\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İş Ortağı\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İk İş Ortağı\"\n    },\n    {\n      \"school\": \"Kocaeli\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İş Hukuku\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Enerjisa, Bursa\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Enerjisa\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"24-04-2023\",\n      \"endDate\": \"24-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BİLGİSAYAR\",\n      \"position\": \"BİLGİSİ\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İK İş Ortağı\",\n      \"position\": \"İş Hukuku\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SAP HR\",\n      \"position\": \"Yetkinlik Bazlı Mülakat\",\n      \"startDate\": \"24-04-2023\",\n      \"endDate\": \"24-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Excel\",\n      \"position\": \"Eğitim ve Gelişim\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İLETİŞİM\",\n      \"position\": \"İş Deneyim\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Hukuku\",\n      \"position\": \"İş Hukuku\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SAP HR\",\n      \"position\": \"Yetkinlik Bazlı Mülakat\",\n      \"startDate\": \"24-04-2023\",\n      \"endDate\": \"24-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BİM, İstanbul\",\n      \"position\": \"İş Hukuku\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İK İş Ortağı\",\n      \"position\": \"İş Hukuku\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Enerjisa, Bursa\",\n      \"position\": \"İş Hukuku\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Enerjisa, Antalya\",\n      \"position\": \"İş Hukuku\",\n      \"startDate\": \"23-04-2023\",\n      \"endDate\": \"23-04-2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 8.26,
+    "education": 10.7,
+    "work": 9.43,
+    "total": 28.39
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1436,
+        "generated": 759,
+        "peak_memory_gb": 1.99,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1534,
+        "generated": 971,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1481,
+        "generated": 855,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

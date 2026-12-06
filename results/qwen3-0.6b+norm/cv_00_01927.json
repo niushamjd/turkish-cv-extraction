@@ -1,0 +1,167 @@
+{
+  "id": "cv_00_01927",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Uğur Tekin",
+        "email": "ugurtekin@yahoo.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Denizli / Türkiye",
+        "headline": "Finansal Analist",
+        "links": [
+          "https://linkedin.com/in/ugurtekin",
+          "https://github.com/ugurtekin"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "PhD",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2023-05",
+          "endDate": "present",
+          "gpa": "2,35/4,00",
+          "location": ""
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2021-05",
+          "endDate": "2023-05",
+          "gpa": "2.70/4",
+          "location": ""
+        },
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2015-05",
+          "endDate": "2019-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Deloitte Türkiye",
+          "degree": "PhD",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2020-01",
+          "endDate": "2021-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2021-05",
+          "endDate": "2023-05",
+          "gpa": "2,35/4,00",
+          "location": ""
+        },
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2015-05",
+          "endDate": "2019-05",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "",
+          "startDate": "2024-02",
+          "endDate": "2026-03",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finansal Analist",
+          "startDate": "2021-04",
+          "endDate": "2024-02",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Uludağ Üniversitesi",
+          "position": "Doktora – Muhasebe ve Denetim",
+          "startDate": "2023-05",
+          "endDate": "2024-02",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Bilkent Üniversitesi",
+          "position": "Lisans – İşletme",
+          "startDate": "2015-05",
+          "endDate": "2024-02",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Uğur Tekin\",\n    \"email\": \"ugurtekin@yahoo.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Denizli / Türkiye\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": [\n      \"https://linkedin.com/in/ugurtekin\",\n      \"https://github.com/ugurtekin\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Doktora – Muhasebe ve Denetim\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"Present\",\n      \"gpa\": \"2,35/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Yüksek Lisans – Finans\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2021-05\",\n      \"endDate\": \"2023-05\",\n      \"gpa\": \"2.70/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Lisans – İşletme\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2015-05\",\n      \"endDate\": \"2019-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Deloitte Türkiye\",\n      \"degree\": \"Doktora – Muhasebe ve Denetim\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"2021-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Yüksek Lisans – Finans\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2021-05\",\n      \"endDate\": \"2023-05\",\n      \"gpa\": \"2,35/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Lisans – İşletme\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2015-05\",\n      \"endDate\": \"2019-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"\",\n      \"startDate\": \"2024-02\",\n      \"endDate\": \"2026-03\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2021-04\",\n      \"endDate\": \"2024-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Uludağ Üniversitesi\",\n      \"position\": \"Doktora – Muhasebe ve Denetim\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2024-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Bilkent Üniversitesi\",\n      \"position\": \"Lisans – İşletme\",\n      \"startDate\": \"2015-05\",\n      \"endDate\": \"2024-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.34,
+    "education": 5.54,
+    "work": 3.11,
+    "total": 10.99
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1356,
+        "generated": 187,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1454,
+        "generated": 497,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1401,
+        "generated": 262,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

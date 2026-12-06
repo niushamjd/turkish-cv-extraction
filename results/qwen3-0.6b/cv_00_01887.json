@@ -1,0 +1,124 @@
+{
+  "id": "cv_00_01887",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Erkan",
+        "email": "begumerkan@gmail.com",
+        "phone": "0538-401-85-99",
+        "currentLocation": "Çankaya, Ankara",
+        "headline": "KARİYER HEDEFİ",
+        "links": []
+      },
+      "skills": [
+        "Python",
+        "R",
+        "A/B Testi",
+        "Spark"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "İspanyolca"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2016-09",
+          "endDate": "2021-06",
+          "gpa": "85/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "Sakarya Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "GNO: 74/100",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "Devam ediyor",
+          "startDate": "2024-12",
+          "endDate": "2024-12",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Arçelik",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2021-07",
+          "endDate": "2024-06",
+          "location": "Antalya",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Begüm Erkan\",\n    \"email\": \"begumerkan@gmail.com\",\n    \"phone\": \"0538-401-85-99\",\n    \"currentLocation\": \"Çankaya, Ankara\",\n    \"headline\": \"KARİYER HEDEFİ\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Python\",\n    \"R\",\n    \"A/B Testi\",\n    \"Spark\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"İspanyolca\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Sakarya Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"GNO: 74/100\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Devam ediyor\",\n      \"startDate\": \"2024-12\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2021-07\",\n      \"endDate\": \"2024-06\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.0,
+    "education": 2.14,
+    "work": 1.7,
+    "total": 5.84
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 777,
+        "generated": 181,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 875,
+        "generated": 191,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 822,
+        "generated": 148,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "cv_00_00481",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Ünal",
+        "email": "gulunal@hotmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Mersin",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/gulunal",
+          "gulunal@hotmail.com"
+        ]
+      },
+      "skills": [
+        "SAP FI | Bütçeleme | Finansal Modelleme | Excel | Nakit Akış Yönetimi | SQL"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi – Uluslararası Ticaret ve Finansman",
+          "degree": "Lisans",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "09.2021",
+          "endDate": "06.2026",
+          "gpa": "2.31/4",
+          "location": "Mersin"
+        },
+        {
+          "school": "Kurt Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "09.2018",
+          "endDate": "06.2022",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Anadolu Efes",
+          "position": "Stajyer",
+          "startDate": "07-2024",
+          "endDate": "08-2024",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ziraat Bankası",
+          "position": "Stajyer",
+          "startDate": "07-2025",
+          "endDate": "08-2025",
+          "location": "İzmir",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gül Ünal\",\n    \"email\": \"gulunal@hotmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Mersin\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/gulunal\",\n      \"gulunal@hotmail.com\"\n    ]\n  },\n  \"skills\": [\n    \"SAP FI | Bütçeleme | Finansal Modelleme | Excel | Nakit Akış Yönetimi | SQL\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi – Uluslararası Ticaret ve Finansman\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09.2021\",\n      \"endDate\": \"06.2026\",\n      \"gpa\": \"2.31/4\",\n      \"location\": \"Mersin\"\n    },\n    {\n      \"school\": \"Kurt Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"09.2018\",\n      \"endDate\": \"06.2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"07-2024\",\n      \"endDate\": \"08-2024\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ziraat Bankası\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"07-2025\",\n      \"endDate\": \"08-2025\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.11,
+    "education": 2.08,
+    "work": 1.76,
+    "total": 5.95
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 936,
+        "generated": 184,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1034,
+        "generated": 172,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 981,
+        "generated": 146,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

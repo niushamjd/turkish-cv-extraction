@@ -1,0 +1,157 @@
+{
+  "id": "cv_00_01216",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Yıldırım",
+        "email": "zeynep.yildirim31@icloud.com",
+        "phone": "+90 535 129 43 35",
+        "currentLocation": "Kocaeli / Türkiye",
+        "headline": "Dijital Pazarlama Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/zeynepyildirim"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "HubSpot",
+        "Adobe Photoshop",
+        "Influencer iş birlikleri",
+        "CRM",
+        "SEM",
+        "CRM",
+        "HubSpot",
+        "E-posta Pazarlaması",
+        "Microsoft Office",
+        "Etkili İletişim",
+        "Adobe Photoshop",
+        "HubSpot"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Rusça",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2003-01",
+          "endDate": "2007",
+          "gpa": "",
+          "location": "Kocaeli / Türkiye"
+        },
+        {
+          "school": "DeFacto – Kocaeli",
+          "degree": "Pazarlama (Lisans)",
+          "major": "Pazarlama",
+          "startDate": "2008-01",
+          "endDate": "2011",
+          "gpa": "",
+          "location": "Kocaeli / Türkiye"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Coca-Cola İçecek – İzmir",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2014 - 2014",
+          "endDate": "2014",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Dijital Pazarlama Uzmanı",
+          "position": "Yazılım Mühendisi",
+          "startDate": "2014 - 2014",
+          "endDate": "2014",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "DeFacto – Kocaeli",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2011 - 2011",
+          "endDate": "2011",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "2008 - 2011",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2008 - 2011",
+          "endDate": "2011",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "2011 - 2013",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2011 - 2013",
+          "endDate": "2013",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "2003 - 2007",
+          "position": "Pazarlama (Lisans)",
+          "startDate": "2003 - 2007",
+          "endDate": "2007",
+          "location": "Orta Doğu Teknik Üniversitesi",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Yıldırım\",\n    \"email\": \"zeynep.yildirim31@icloud.com\",\n    \"phone\": \"+90 535 129 43 35\",\n    \"currentLocation\": \"Kocaeli / Türkiye\",\n    \"headline\": \"Dijital Pazarlama Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/zeynepyildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"HubSpot\",\n    \"Adobe Photoshop\",\n    \"Influencer iş birlikleri\",\n    \"CRM\",\n    \"SEM\",\n    \"CRM\",\n    \"HubSpot\",\n    \"E-posta Pazarlaması\",\n    \"Microsoft Office\",\n    \"Etkili İletişim\",\n    \"Adobe Photoshop\",\n    \"HubSpot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2003-01\",\n      \"endDate\": \"2007\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli / Türkiye\"\n    },\n    {\n      \"school\": \"DeFacto – Kocaeli\",\n      \"degree\": \"Pazarlama (Lisans)\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2008-01\",\n      \"endDate\": \"2011\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli / Türkiye\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Coca-Cola İçecek – İzmir\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2014 - 2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Dijital Pazarlama Uzmanı\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"2014 - 2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"DeFacto – Kocaeli\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2011 - 2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"2008 - 2011\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2008 - 2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"2011 - 2013\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2011 - 2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"2003 - 2007\",\n      \"position\": \"Pazarlama (Lisans)\",\n      \"startDate\": \"2003 - 2007\",\n      \"endDate\": \"2007\",\n      \"location\": \"Orta Doğu Teknik Üniversitesi\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.02,
+    "education": 2.12,
+    "work": 5.0,
+    "total": 10.14
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1102,
+        "generated": 259,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1200,
+        "generated": 167,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1147,
+        "generated": 458,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

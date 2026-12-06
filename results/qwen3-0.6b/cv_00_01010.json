@@ -1,0 +1,212 @@
+{
+  "id": "cv_00_01010",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Karaca",
+        "email": "oguz.karaca75@hotmail.com",
+        "phone": "+90 535 658 6172",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Finans Müdürü",
+        "links": [
+          "www.oguzkaraca.com"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "UFRS",
+        "Bağımsız denetim",
+        "Fizibilite",
+        "Maliyet analizleri",
+        "Vergi beyannameleri"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": " Yüksek Lisans",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2019-09",
+          "endDate": "2021-06",
+          "gpa": "2.35",
+          "location": ""
+        },
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": " Lisans",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2014-09",
+          "endDate": "2019-06",
+          "gpa": "2.76 / 4.00",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "Lise",
+          "major": "",
+          "startDate": "2015-06",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "UFRS",
+          "degree": "PhD",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "PwC Türkiye – İzmir",
+          "position": "Finans Müdürü",
+          "startDate": "2025-09",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "PwC Türkiye – İzmir",
+          "position": "Kıdemli Denetçi",
+          "startDate": "2024-06",
+          "endDate": "2025-04",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Halkbank – Ankara",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2023-04",
+          "endDate": "2024-06",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "EY Türkiye – Bursa",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2020-02",
+          "endDate": "2023-04",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sakarya Üniversitesi",
+          "position": "Finans Müdürü",
+          "startDate": "2025-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "position": "Yüksek Lisans – Muhasebe ve Denetim",
+          "startDate": "2019-09",
+          "endDate": "2021-06",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "position": "Lisans – Bankacılık ve Finans",
+          "startDate": "2015-06",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Atatürk Fen Lisesi",
+          "position": "Lise",
+          "startDate": "2015-06",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "UFRS",
+          "position": "Nakit Akış Yönetimi",
+          "startDate": "2025-09",
+          "endDate": "2025-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "UFRS",
+          "position": "SAP FI",
+          "startDate": "2025-09",
+          "endDate": "2025-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "UFRS",
+          "position": "Power BI",
+          "startDate": "2025-09",
+          "endDate": "2025-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "UFRS",
+          "position": "Bütçeleme",
+          "startDate": "2025-09",
+          "endDate": "2025-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Karaca\",\n    \"email\": \"oguz.karaca75@hotmail.com\",\n    \"phone\": \"+90 535 658 6172\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Finans Müdürü\",\n    \"links\": [\n      \"www.oguzkaraca.com\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"UFRS\",\n    \"Bağımsız denetim\",\n    \"Fizibilite\",\n    \"Maliyet analizleri\",\n    \"Vergi beyannameleri\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \" Yüksek Lisans\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"2.35\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \" Lisans\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"2.76 / 4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"2015-06\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"UFRS\",\n      \"degree\": \"PhD\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"PwC Türkiye – İzmir\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"PwC Türkiye – İzmir\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2025-04\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Halkbank – Ankara\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2023-04\",\n      \"endDate\": \"2024-06\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"EY Türkiye – Bursa\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2020-02\",\n      \"endDate\": \"2023-04\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sakarya Üniversitesi\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"position\": \"Yüksek Lisans – Muhasebe ve Denetim\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-06\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"position\": \"Lisans – Bankacılık ve Finans\",\n      \"startDate\": \"2015-06\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Atatürk Fen Lisesi\",\n      \"position\": \"Lise\",\n      \"startDate\": \"2015-06\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"UFRS\",\n      \"position\": \"Nakit Akış Yönetimi\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"UFRS\",\n      \"position\": \"SAP FI\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"UFRS\",\n      \"position\": \"Power BI\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"UFRS\",\n      \"position\": \"Bütçeleme\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.49,
+    "education": 3.55,
+    "work": 8.7,
+    "total": 14.739999999999998
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1318,
+        "generated": 188,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1416,
+        "generated": 290,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1363,
+        "generated": 780,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

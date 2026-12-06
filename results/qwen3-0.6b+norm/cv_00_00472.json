@@ -1,0 +1,267 @@
+{
+  "id": "cv_00_00472",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Doğan",
+        "email": "omerdogan86@outlook.com",
+        "phone": "+90 531 286 33 15",
+        "currentLocation": "Kocaeli",
+        "headline": "Kıdemli Proje Mühendisi",
+        "links": [
+          "www.linkedin.com/in/omerdogan"
+        ]
+      },
+      "skills": [
+        "GD&T",
+        "CATIA",
+        "Minitab",
+        "5S",
+        "MATLAB",
+        "SolidWorks",
+        "PLC",
+        "Takım Çalışması",
+        "Problem Çözme",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2016-04",
+          "endDate": "2019-03",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Master",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2005-06",
+          "endDate": "2009-03",
+          "gpa": "2.41",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2009-01",
+          "endDate": "2011-05",
+          "gpa": "85/100",
+          "location": "Antalya"
+        },
+        {
+          "school": "Kocaeli",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kocaeli",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Antalya",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan – Kocaeli",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2016",
+          "endDate": "2016",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "TUSAŞ – Antalya",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2015",
+          "endDate": "2015",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Otokar – Ankara",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2011",
+          "endDate": "2011",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ford Otosan – Antalya",
+          "position": "Üretim Mühendisi",
+          "startDate": "2009",
+          "endDate": "2009",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Roketsan – Kocaeli",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2020",
+          "endDate": "2020",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ömer Doğan\",\n    \"email\": \"omerdogan86@outlook.com\",\n    \"phone\": \"+90 531 286 33 15\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"Kıdemli Proje Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/omerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"GD&T\",\n    \"CATIA\",\n    \"Minitab\",\n    \"5S\",\n    \"MATLAB\",\n    \"SolidWorks\",\n    \"PLC\",\n    \"Takım Çalışması\",\n    \"Problem Çözme\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2016-04\",\n      \"endDate\": \"2019-03\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2009-03\",\n      \"gpa\": \"2.41\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2009-01\",\n      \"endDate\": \"2011-05\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Kocaeli\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kocaeli\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Antalya\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan – Kocaeli\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2016 –\",\n      \"endDate\": \"2016\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"TUSAŞ – Antalya\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2015 –\",\n      \"endDate\": \"2015\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Otokar – Ankara\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2011 –\",\n      \"endDate\": \"2011\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ford Otosan – Antalya\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2009 –\",\n      \"endDate\": \"2009\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Roketsan – Kocaeli\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2020 –\",\n      \"endDate\": \"2020\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.51,
+    "education": 9.25,
+    "work": 4.11,
+    "total": 15.870000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1348,
+        "generated": 203,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1446,
+        "generated": 850,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1393,
+        "generated": 362,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

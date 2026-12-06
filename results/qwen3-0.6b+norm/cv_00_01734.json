@@ -1,0 +1,190 @@
+{
+  "id": "cv_00_01734",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Koç",
+        "email": "duygukoc@gmail.com",
+        "phone": "+90 532 746 39 25",
+        "currentLocation": "İzmir",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/duygukoc",
+          "https://github.com/duygukoc"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Kotlin",
+        "TypeScript",
+        "Go",
+        "Linux",
+        "Kubernetes",
+        "Spring Boot",
+        "Node.js",
+        "Java",
+        "Microservices",
+        "Agile/Scrum",
+        "REST API",
+        "CI/CD",
+        "Docker",
+        "Code Review",
+        "MVC",
+        "Spring",
+        "Jira",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe – Anadil",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce – Beginner",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akbank Teknoloji, İzmir",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2021-01",
+          "endDate": "2023-04",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Trendyol, İstanbul",
+          "degree": "Bachelor",
+          "major": "Yazılım Mimari",
+          "startDate": "2016-02",
+          "endDate": "2019-03",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Obss, Kocaeli",
+          "degree": "Bachelor",
+          "major": "Java",
+          "startDate": "2013-05",
+          "endDate": "2016-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Beceriler",
+          "startDate": "2006-01",
+          "endDate": "2010-05",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol, İstanbul",
+          "position": "Yazılım Mimari",
+          "startDate": "Eyl 2016 — Ara 2019",
+          "endDate": "2016-09",
+          "location": "İstanbul",
+          "descriptionLines": [
+            11,
+            12
+          ]
+        },
+        {
+          "company": "Obss, Kocaeli",
+          "position": "Yazılım Geliştirici",
+          "startDate": " Eyl 2010 — Ağu 2013",
+          "endDate": "2010-09",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            16,
+            17
+          ]
+        },
+        {
+          "company": "Aselsan, Ankara",
+          "position": "Yazılım Geliştirici",
+          "startDate": " Eyl 2013 — Nis 2016",
+          "endDate": "2013-09",
+          "location": "Ankara",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        },
+        {
+          "company": "Mobven, Bursa",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": " Eyl 2008 — Tem 2008",
+          "endDate": "2008-09",
+          "location": "Bursa",
+          "descriptionLines": [
+            33,
+            34
+          ]
+        },
+        {
+          "company": "Trendyol, Antalya",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": " Haz 2009 — Tem 2009",
+          "endDate": "2009-06",
+          "location": "Antalya",
+          "descriptionLines": [
+            41,
+            42
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Duygu Koç\",\n    \"email\": \"duygukoc@gmail.com\",\n    \"phone\": \"+90 532 746 39 25\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/duygukoc\",\n      \"https://github.com/duygukoc\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Kotlin\",\n    \"TypeScript\",\n    \"Go\",\n    \"Linux\",\n    \"Kubernetes\",\n    \"Spring Boot\",\n    \"Node.js\",\n    \"Java\",\n    \"Microservices\",\n    \"Agile/Scrum\",\n    \"REST API\",\n    \"CI/CD\",\n    \"Docker\",\n    \"Code Review\",\n    \"MVC\",\n    \"Spring\",\n    \"Jira\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe – Anadil\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce – Beginner\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Akbank Teknoloji, İzmir\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2023-04\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Trendyol, İstanbul\",\n      \"degree\": \"Lisans – Bilgisayar Bilimleri\",\n      \"major\": \"Yazılım Mimari\",\n      \"startDate\": \"2016-02\",\n      \"endDate\": \"2019-03\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Obss, Kocaeli\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Java\",\n      \"startDate\": \"2013-05\",\n      \"endDate\": \"2016-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Lisans – Bilgisayar Bilimleri\",\n      \"major\": \"Beceriler\",\n      \"startDate\": \"2006-01\",\n      \"endDate\": \"2010-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol, İstanbul\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"Eyl 2016 — Ara 2019\",\n      \"endDate\": \"Eyl 2016\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [11, 12]\n    },\n    {\n      \"company\": \"Obss, Kocaeli\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \" Eyl 2010 — Ağu 2013\",\n      \"endDate\": \" Eyl 2010\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [16, 17]\n    },\n    {\n      \"company\": \"Aselsan, Ankara\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \" Eyl 2013 — Nis 2016\",\n      \"endDate\": \" Eyl 2013\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [21, 22]\n    },\n    {\n      \"company\": \"Mobven, Bursa\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \" Eyl 2008 — Tem 2008\",\n      \"endDate\": \" Eyl 2008\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [33, 34]\n    },\n    {\n      \"company\": \"Trendyol, Antalya\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \" Haz 2009 — Tem 2009\",\n      \"endDate\": \" Haz 2009\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [41, 42]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.43,
+    "education": 3.8,
+    "work": 4.99,
+    "total": 12.22
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1530,
+        "generated": 285,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1628,
+        "generated": 316,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1575,
+        "generated": 434,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

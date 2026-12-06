@@ -1,0 +1,124 @@
+{
+  "id": "cv_00_00035",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Özdemir",
+        "email": "berkozdemir99@gmail.com",
+        "phone": "+90 506 200 7641",
+        "currentLocation": "Sakarya, Türkiye",
+        "headline": "HAKKIMDA",
+        "links": []
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi – İşletme (MBA), Yüksek Lisans",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2016-09",
+          "endDate": "2018-03",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Boğaziçi Üniversitesi – İletişim, Lisans",
+          "degree": "Bachelor",
+          "major": "İletişim",
+          "startDate": "2011-09",
+          "endDate": "2015-03",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "",
+          "major": "Bilgisayar BİLGİSİ",
+          "startDate": "2006-09",
+          "endDate": "2010-03",
+          "gpa": "",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Procter & Gamble Ekim 2023 — Devam Ediyor, Antalya",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2023-08",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ogilvy İstanbul Mart 2021 — Mayıs 2023, Antalya",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-03",
+          "endDate": "2023-05",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ogilvy İstanbul Ocak 2017 — Aralık 2020, Antalya",
+          "position": "İçerik Editörü",
+          "startDate": "2017-01",
+          "endDate": "2020-12",
+          "location": "Antalya",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Berk Özdemir\",\n    \"email\": \"berkozdemir99@gmail.com\",\n    \"phone\": \"+90 506 200 7641\",\n    \"currentLocation\": \"Sakarya, Türkiye\",\n    \"headline\": \"HAKKIMDA\",\n    \"links\": []\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi – İşletme (MBA), Yüksek Lisans\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2018-03\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Boğaziçi Üniversitesi – İletişim, Lisans\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İletişim\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2015-03\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"Bilgisayar BİLGİSİ\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-03\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Procter & Gamble Ekim 2023 — Devam Ediyor, Antalya\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2023-08\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ogilvy İstanbul Mart 2021 — Mayıs 2023, Antalya\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ogilvy İstanbul Ocak 2017 — Aralık 2020, Antalya\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2020-12\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.04,
+    "education": 3.04,
+    "work": 3.01,
+    "total": 8.09
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1238,
+        "generated": 162,
+        "peak_memory_gb": 1.98,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1336,
+        "generated": 259,
+        "peak_memory_gb": 1.98,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1283,
+        "generated": 258,
+        "peak_memory_gb": 1.98,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

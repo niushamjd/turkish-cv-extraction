@@ -1,0 +1,176 @@
+{
+  "id": "cv_00_00396",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şükrü Güneş",
+        "email": "sgunes@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Kadıköy, İstanbul",
+        "headline": "Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte değerlendirmeyi",
+        "links": [
+          "linkedin.com/in/sukrugunes",
+          "github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Kubernetes",
+        "REST API",
+        "AWS",
+        "Go",
+        "PostgreSQL",
+        "MongoDB",
+        "C#",
+        "Spring Boot",
+        "Kafka",
+        "Kafka",
+        "Docker",
+        "Linux",
+        "Liderlik",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "language": "İtalyanca",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi, Bursa",
+          "degree": "Yüksek Lisans",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "09.2019",
+          "endDate": "06.2021",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Güler Lisesi, İzmir",
+          "degree": "Lise",
+          "major": "Teknik Beceriler",
+          "startDate": "09.2011",
+          "endDate": "06.2015",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Turkcell Teknoloji",
+          "degree": "Yazılım Geliştirici",
+          "major": "Yazılım Mimari",
+          "startDate": "04.2026",
+          "endDate": "Halen",
+          "gpa": "",
+          "location": "Kadıköy, İstanbul"
+        },
+        {
+          "school": "Uludağ Üniversitesi, Bursa",
+          "degree": "Bilgisayar Mühendisliği",
+          "major": "Lise",
+          "startDate": "09.2014",
+          "endDate": "06.2019",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Param",
+          "degree": "",
+          "major": "",
+          "startDate": "10.2019",
+          "endDate": "01.2022",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Backend Developer",
+          "startDate": "04.2026 – Halen",
+          "endDate": "10.2025",
+          "location": "Kadıköy, İstanbul",
+          "descriptionLines": [
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "10.2019 – 01.2022",
+          "endDate": "01.2022",
+          "location": "İstanbul",
+          "descriptionLines": [
+            18,
+            19
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "05.2022 – 10.2025",
+          "endDate": "10.2025",
+          "location": "İstanbul",
+          "descriptionLines": [
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Insider",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "06.2018 – 07.2018",
+          "endDate": "07.2018",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Şükrü Güneş\",\n    \"email\": \"sgunes@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Kadıköy, İstanbul\",\n    \"headline\": \"Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte değerlendirmeyi\",\n    \"links\": [\n      \"linkedin.com/in/sukrugunes\",\n      \"github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"REST API\",\n    \"AWS\",\n    \"Go\",\n    \"PostgreSQL\",\n    \"MongoDB\",\n    \"C#\",\n    \"Spring Boot\",\n    \"Kafka\",\n    \"Kafka\",\n    \"Docker\",\n    \"Linux\",\n    \"Liderlik\",\n    \"TypeScript\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İtalyanca\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi, Bursa\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09.2019\",\n      \"endDate\": \"06.2021\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Güler Lisesi, İzmir\",\n      \"degree\": \"Lise\",\n      \"major\": \"Teknik Beceriler\",\n      \"startDate\": \"09.2011\",\n      \"endDate\": \"06.2015\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Turkcell Teknoloji\",\n      \"degree\": \"Yazılım Geliştirici\",\n      \"major\": \"Yazılım Mimari\",\n      \"startDate\": \"04.2026\",\n      \"endDate\": \"Halen\",\n      \"gpa\": \"\",\n      \"location\": \"Kadıköy, İstanbul\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi, Bursa\",\n      \"degree\": \"Bilgisayar Mühendisliği\",\n      \"major\": \"Lise\",\n      \"startDate\": \"09.2014\",\n      \"endDate\": \"06.2019\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Param\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"10.2019\",\n      \"endDate\": \"01.2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"04.2026 – Halen\",\n      \"endDate\": \"10.2025\",\n      \"location\": \"Kadıköy, İstanbul\",\n      \"descriptionLines\": [11, 13]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"10.2019 – 01.2022\",\n      \"endDate\": \"01.2022\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [18, 19]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"05.2022 – 10.2025\",\n      \"endDate\": \"10.2025\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [11, 13]\n    },\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"06.2018 – 07.2018\",\n      \"endDate\": \"07.2018\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.93,
+    "education": 4.63,
+    "work": 3.98,
+    "total": 11.54
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1107,
+        "generated": 248,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1205,
+        "generated": 399,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1152,
+        "generated": 339,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

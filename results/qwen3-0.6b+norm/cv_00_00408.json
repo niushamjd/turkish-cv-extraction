@@ -1,0 +1,113 @@
+{
+  "id": "cv_00_00408",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Ekinci",
+        "email": "tugbaakinci94@gmail.com",
+        "phone": "+90 (507) 773 9722",
+        "currentLocation": "Bursa / Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/tugbaakinci"
+        ]
+      },
+      "skills": [
+        "SolidWorks",
+        "ISO 9001",
+        "5S",
+        "FMEA",
+        "GD&T",
+        "PLC",
+        "Minitab",
+        "MATLAB",
+        "Problem Çözme",
+        "Turkish",
+        "English"
+      ],
+      "languages": [
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "English",
+          "level": "Cotü"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Bachelor",
+          "major": "Teknik Bilimler",
+          "startDate": "2007-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Beko",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "03/2013 - 04/2013",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Kalite Mühendisi",
+          "startDate": "09/2009 - 04/2013",
+          "endDate": "2013-04",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Ekinci\",\n    \"email\": \"tugbaakinci94@gmail.com\",\n    \"phone\": \"+90 (507) 773 9722\",\n    \"currentLocation\": \"Bursa / Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/tugbaakinci\"\n    ]\n  },\n  \"skills\": [\n    \"SolidWorks\",\n    \"ISO 9001\",\n    \"5S\",\n    \"FMEA\",\n    \"GD&T\",\n    \"PLC\",\n    \"Minitab\",\n    \"MATLAB\",\n    \"Problem Çözme\",\n    \"Turkish\",\n    \"English\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"Cotü\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Teknik Bilimler\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Beko\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"03/2013 - 04/2013\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"09/2009 - 04/2013\",\n      \"endDate\": \"04/2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.72,
+    "education": 1.42,
+    "work": 1.91,
+    "total": 6.05
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1092,
+        "generated": 222,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1190,
+        "generated": 98,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1137,
+        "generated": 153,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

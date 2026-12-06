@@ -1,0 +1,180 @@
+{
+  "id": "cv_00_01996",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Şimşek",
+        "email": "erensimsek@yandex.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Beşiktaş / İstanbul",
+        "headline": "Pazarlama Müdürü | Hürriyet 02/2025 — Günümüz",
+        "links": [
+          "https://www.linkedin.com/in/erensimsek",
+          "https://www.linkedin.com/in/erensimsek"
+        ]
+      },
+      "skills": [
+        "Pazarlama Müdürü",
+        "Dijital Pazarlama Takım Lideri",
+        "Yazılım Mühendisi",
+        "Marka Yönetimi",
+        "SEO",
+        "CRM",
+        "Google Analytics",
+        "Hootsuite",
+        "Canva",
+        "Excel",
+        "Adobe Photoshop",
+        "TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu – Önlisans – İşletme",
+        "GPA: 84/100",
+        "Teknik Beceriler"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Beşiktaş / İstanbul",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2012-06",
+          "endDate": "2014-02",
+          "gpa": "84/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu – Önlisans – İşletme",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2014-02",
+          "endDate": "2018-07",
+          "gpa": "84/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "Ülker",
+          "degree": "GPA: 84/100",
+          "major": "Pazarlama",
+          "startDate": "2014-02",
+          "endDate": "2018-07",
+          "gpa": "84/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "Ülker",
+          "degree": "GPA: 84/100",
+          "major": "Pazarlama",
+          "startDate": "2012-06",
+          "endDate": "2012-08",
+          "gpa": "84/100",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hürriyet 02/2025 — Günümüz",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2025-02",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            6,
+            13
+          ]
+        },
+        {
+          "company": "Koton 12/2022 — 12/24",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2022-12",
+          "endDate": "12-24",
+          "location": "Beşiktaş / İstanbul",
+          "descriptionLines": [
+            8,
+            13
+          ]
+        },
+        {
+          "company": "Sabancı Holding 08/2018 — 07/2022",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2018-08",
+          "endDate": "2022-07",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            13
+          ]
+        },
+        {
+          "company": "Ülker 02/2014 — 02/2018",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2014-02",
+          "endDate": "2018-02",
+          "location": "Beşiktaş / İstanbul",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Eren Şimşek\",\n    \"email\": \"erensimsek@yandex.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Beşiktaş / İstanbul\",\n    \"headline\": \"Pazarlama Müdürü | Hürriyet 02/2025 — Günümüz\",\n    \"links\": [\n      \"https://www.linkedin.com/in/erensimsek\",\n      \"https://www.linkedin.com/in/erensimsek\"\n    ]\n  },\n  \"skills\": [\n    \"Pazarlama Müdürü\",\n    \"Dijital Pazarlama Takım Lideri\",\n    \"Yazılım Mühendisi\",\n    \"Marka Yönetimi\",\n    \"SEO\",\n    \"CRM\",\n    \"Google Analytics\",\n    \"Hootsuite\",\n    \"Canva\",\n    \"Excel\",\n    \"Adobe Photoshop\",\n    \"TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu – Önlisans – İşletme\",\n    \"GPA: 84/100\",\n    \"Teknik Beceriler\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Beşiktaş / İstanbul\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2014-02\",\n      \"gpa\": \"84/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu – Önlisans – İşletme\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2018-07\",\n      \"gpa\": \"84/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Ülker\",\n      \"degree\": \"GPA: 84/100\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2018-07\",\n      \"gpa\": \"84/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Ülker\",\n      \"degree\": \"GPA: 84/100\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2012-08\",\n      \"gpa\": \"84/100\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hürriyet 02/2025 — Günümüz\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2025-02\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [6, 13]\n    },\n    {\n      \"company\": \"Koton 12/2022 — 12/24\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2022-12\",\n      \"endDate\": \"12-24\",\n      \"location\": \"Beşiktaş / İstanbul\",\n      \"descriptionLines\": [8, 13]\n    },\n    {\n      \"company\": \"Sabancı Holding 08/2018 — 07/2022\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2018-08\",\n      \"endDate\": \"2022-07\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [10, 13]\n    },\n    {\n      \"company\": \"Ülker 02/2014 — 02/2018\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2018-02\",\n      \"location\": \"Beşiktaş / İstanbul\",\n      \"descriptionLines\": [20, 21]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 4.02,
+    "education": 4.12,
+    "work": 4.12,
+    "total": 12.26
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1246,
+        "generated": 362,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1344,
+        "generated": 367,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1291,
+        "generated": 369,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

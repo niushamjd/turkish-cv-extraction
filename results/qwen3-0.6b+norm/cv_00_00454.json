@@ -1,0 +1,154 @@
+{
+  "id": "cv_00_00454",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Koç",
+        "email": "omerkoc96@hotmail.com",
+        "phone": "+90 541 987 34 92",
+        "currentLocation": "Maltepe / İstanbul",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/omerkoc",
+          "merok.com/merok"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Flutter",
+        "JavaScript",
+        "PostgreSQL",
+        "Linux",
+        "Java",
+        "Kotlin",
+        "AWS",
+        "C#",
+        "Docker",
+        "SQL",
+        "Git",
+        "Scrum",
+        "Agile",
+        "REST API",
+        "CI/CD",
+        "Java SE"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Japonca",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi, Sakarya",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2020-09",
+          "endDate": "2022-09",
+          "gpa": "2.66",
+          "location": ""
+        },
+        {
+          "school": "Sakarya Üniversitesi, Sakarya",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2015-09",
+          "endDate": "2019-09",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sakarya Üniversitesi, Sakarya",
+          "degree": "PhD",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2026",
+          "endDate": "Hâlen",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan",
+          "position": "Junior Yazılım Mühendisi",
+          "startDate": "Temmuz 2023 – Nisan 2026",
+          "endDate": "2026-04",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer",
+          "startDate": "Temmuz 2017 – Eylül 2017",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "BBVA Teknoloji",
+          "position": "Garanti BBVA Teknoloji",
+          "startDate": " Şubat 2020 – Mayıs 2023",
+          "endDate": "2023-05",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ömer Koç\",\n    \"email\": \"omerkoc96@hotmail.com\",\n    \"phone\": \"+90 541 987 34 92\",\n    \"currentLocation\": \"Maltepe / İstanbul\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/omerkoc\",\n      \"merok.com/merok\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Flutter\",\n    \"JavaScript\",\n    \"PostgreSQL\",\n    \"Linux\",\n    \"Java\",\n    \"Kotlin\",\n    \"AWS\",\n    \"C#\",\n    \"Docker\",\n    \"SQL\",\n    \"Git\",\n    \"Scrum\",\n    \"Agile\",\n    \"REST API\",\n    \"CI/CD\",\n    \"Java SE\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"C2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi, Sakarya\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2022-09\",\n      \"gpa\": \"2.66\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sakarya Üniversitesi, Sakarya\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-09\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sakarya Üniversitesi, Sakarya\",\n      \"degree\": \"PhD\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"Eylül 2026 – Hâlen\",\n      \"endDate\": \"Hâlen\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Junior Yazılım Mühendisi\",\n      \"startDate\": \"Temmuz 2023 – Nisan 2026\",\n      \"endDate\": \"Nisan 2026\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Temmuz 2017 – Eylül 2017\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BBVA Teknoloji\",\n      \"position\": \"Garanti BBVA Teknoloji\",\n      \"startDate\": \" Şubat 2020 – Mayıs 2023\",\n      \"endDate\": \"Mayis 2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.15,
+    "education": 2.91,
+    "work": 3.47,
+    "total": 9.530000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1351,
+        "generated": 252,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1449,
+        "generated": 221,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1396,
+        "generated": 292,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

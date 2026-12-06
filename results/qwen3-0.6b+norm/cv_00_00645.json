@@ -1,0 +1,164 @@
+{
+  "id": "cv_00_00645",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cağla Nur Güler",
+        "email": "caglaguler@gmail.com",
+        "phone": "+90 532 179 98 45",
+        "currentLocation": "İstanbul",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/caglaguler",
+          "github.com/"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Kotlin",
+        "Redis",
+        "Spring Boot",
+        "Flutter",
+        "PostgreSQL",
+        ".NET Core",
+        "Swift"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Kurslar ve Sertifikalar",
+          "level": "AWS Certified Developer – Associate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2015",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Param, İstanbul",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2018-10",
+          "endDate": "2020",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan, İstanbul",
+          "degree": "PhD",
+          "major": "Yazılım Geliştirici",
+          "startDate": "2014-10",
+          "endDate": "2018",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Papara, Antalya",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2012-10",
+          "endDate": "2015",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven, İzmir",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2022-07",
+          "endDate": "7/25",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan, İstanbul",
+          "position": "Senior Backend Developer",
+          "startDate": "2020-04",
+          "endDate": "4/22",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Param, İstanbul",
+          "position": " Kıdemli Yazılım Mühendisi",
+          "startDate": "2018-10",
+          "endDate": "2020-04",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara, Antalya",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2014-07",
+          "endDate": "8/22",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol, Ankara",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2011-06",
+          "endDate": "7/25",
+          "location": "Ankara",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Cağla Nur Güler\",\n    \"email\": \"caglaguler@gmail.com\",\n    \"phone\": \"+90 532 179 98 45\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/caglaguler\",\n      \"github.com/\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Kotlin\",\n    \"Redis\",\n    \"Spring Boot\",\n    \"Flutter\",\n    \"PostgreSQL\",\n    \".NET Core\",\n    \"Swift\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Kurslar ve Sertifikalar\",\n      \"level\": \"AWS Certified Developer – Associate\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Param, İstanbul\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2018-10\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan, İstanbul\",\n      \"degree\": \"PhD\",\n      \"major\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2014-10\",\n      \"endDate\": \"2018\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Papara, Antalya\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2012-10\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven, İzmir\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"7/2022\",\n      \"endDate\": \"7/25\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan, İstanbul\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"4/2020\",\n      \"endDate\": \"4/22\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Param, İstanbul\",\n      \"position\": \" Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"10/2018\",\n      \"endDate\": \"4/2020\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara, Antalya\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"7/2014\",\n      \"endDate\": \"8/22\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol, Ankara\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"6/2011\",\n      \"endDate\": \"7/25\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.99,
+    "education": 3.83,
+    "work": 4.28,
+    "total": 11.100000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1552,
+        "generated": 218,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1650,
+        "generated": 300,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1597,
+        "generated": 347,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

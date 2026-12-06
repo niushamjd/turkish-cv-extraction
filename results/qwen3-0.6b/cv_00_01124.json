@@ -1,0 +1,181 @@
+{
+  "id": "cv_00_01124",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Aktaş",
+        "email": "begumaktas80@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Sakarya / Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://linkedin.com/in/begumaktas"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "ANSYS",
+        "SolidWorks",
+        "ISO 9001",
+        "FMEA",
+        "CATIA",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        },
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi – Endüstri Mühendisliği (Yüksek Lisans)",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2011-09",
+          "endDate": "2013-03",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Akdeniz Üniversitesi – Endüstri Mühendisliği (Lisans)",
+          "degree": "Lisans",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2006-09",
+          "endDate": "2011-03",
+          "gpa": "",
+          "location": "Antalya"
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "BİLGİSAYAR BİLGİSİ",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tofaş",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2023-05",
+          "endDate": "2025-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            5,
+            8,
+            10,
+            11,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2020-12",
+          "endDate": "2022-12",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            9,
+            11,
+            13,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Makine Mühendisi",
+          "startDate": "2014-01",
+          "endDate": "2017-02",
+          "location": "İzmir",
+          "descriptionLines": [
+            19,
+            21,
+            22,
+            24
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Stajyer Mühendis",
+          "startDate": "2010-07",
+          "endDate": "2010-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            28,
+            29,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Begüm Aktaş\",\n    \"email\": \"begumaktas80@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Sakarya / Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/begumaktas\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"ANSYS\",\n    \"SolidWorks\",\n    \"ISO 9001\",\n    \"FMEA\",\n    \"CATIA\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    },\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi – Endüstri Mühendisliği (Yüksek Lisans)\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-03\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Akdeniz Üniversitesi – Endüstri Mühendisliği (Lisans)\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2011-03\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"BİLGİSAYAR BİLGİSİ\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [5, 8, 10, 11, 16, 17, 18]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2020-12\",\n      \"endDate\": \"2022-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [9, 11, 13, 15, 17, 18]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2017-02\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [19, 21, 22, 24]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2010-07\",\n      \"endDate\": \"2010-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [28, 29, 30]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.98,
+    "education": 3.66,
+    "work": 4.43,
+    "total": 11.07
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1394,
+        "generated": 236,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1492,
+        "generated": 300,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1439,
+        "generated": 359,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

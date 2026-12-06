@@ -1,0 +1,159 @@
+{
+  "id": "cv_00_01655",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İrem Arslan",
+        "email": "irem_arslan@gmail.com",
+        "phone": "+90 541 687 80 32",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Dijital Pazarlama Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/iremarslan",
+          "https://www.linkedin.com/in/irem_arslan"
+        ]
+      },
+      "skills": [
+        "SEO",
+        "Canva",
+        "Meta Ads",
+        "Google Ads",
+        "Hootsuite",
+        "SEM",
+        "Rakip analizi ve pazar araştırmalarının yürütülmesi",
+        "Canva ile web sitesi trafiğinin analiz edilip raporlanması",
+        "E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi",
+        "Marka sosyal medya hesaplarının içerik takviminin hazırlanması",
+        "Kıdemli Marka Yöneticisi",
+        "Eti Gıda",
+        "Pazarlama Uzman Yardımcısı",
+        "Hürriyet"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce – Temel",
+          "level": "İleri"
+        },
+        {
+          "language": "Fransızca – Temel",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi, Denizli",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2005-09",
+          "endDate": "2010-06",
+          "gpa": "3.70/4.00",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Koleji, Antalya",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "GNO: 3.70/4.00",
+          "degree": "PhD",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2025-05",
+          "endDate": "2025-05",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Medianova",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "07/2018/06/2021",
+          "endDate": "07/2018/06/2021",
+          "location": "Mavi",
+          "descriptionLines": []
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "04/2016/01/2018",
+          "endDate": "04/2016/01/2018",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "11/2010/09/2014",
+          "endDate": "11/2010/09/2014",
+          "location": "Hürriyet",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "06/2009/08/2009",
+          "endDate": "06/2009/08/2009",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"İrem Arslan\",\n    \"email\": \"irem_arslan@gmail.com\",\n    \"phone\": \"+90 541 687 80 32\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Dijital Pazarlama Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/iremarslan\",\n      \"https://www.linkedin.com/in/irem_arslan\"\n    ]\n  },\n  \"skills\": [\n    \"SEO\",\n    \"Canva\",\n    \"Meta Ads\",\n    \"Google Ads\",\n    \"Hootsuite\",\n    \"SEM\",\n    \"Rakip analizi ve pazar araştırmalarının yürütülmesi\",\n    \"Canva ile web sitesi trafiğinin analiz edilip raporlanması\",\n    \"E-posta bültenlerinin hazırlanması ve açılma oranlarının takibi\",\n    \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\",\n    \"Kıdemli Marka Yöneticisi\",\n    \"Eti Gıda\",\n    \"Pazarlama Uzman Yardımcısı\",\n    \"Hürriyet\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce – Temel\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Fransızca – Temel\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi, Denizli\",\n      \"degree\": \"Lisans – Reklamcılık\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"09/2005\",\n      \"endDate\": \"06/2010\",\n      \"gpa\": \"3.70/4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji, Antalya\",\n      \"degree\": \"Lise\",\n      \"major\": \"\",\n      \"startDate\": \"09/2002\",\n      \"endDate\": \"06/2006\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"GNO: 3.70/4.00\",\n      \"degree\": \"PhD\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"25/05/2025\",\n      \"endDate\": \"25/05/2025\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"07/2018/06/2021\",\n      \"endDate\": \"07/2018/06/2021\",\n      \"location\": \"Mavi\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"04/2016/01/2018\",\n      \"endDate\": \"04/2016/01/2018\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"11/2010/09/2014\",\n      \"endDate\": \"11/2010/09/2014\",\n      \"location\": \"Hürriyet\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"06/2009/08/2009\",\n      \"endDate\": \"06/2009/08/2009\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.93,
+    "education": 2.88,
+    "work": 4.79,
+    "total": 11.6
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1437,
+        "generated": 335,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1535,
+        "generated": 232,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1482,
+        "generated": 422,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

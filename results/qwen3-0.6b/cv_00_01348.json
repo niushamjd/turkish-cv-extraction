@@ -1,0 +1,116 @@
+{
+  "id": "cv_00_01348",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Esra Yıldırım",
+        "email": "esra_yildirim@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "LinkedIn Recruiter",
+          "Eğitim ve Gelişim",
+          "Bordro",
+          "İş Hukuku",
+          "Yetkinlik Bazlı Mülakat",
+          "DİLLER",
+          "İngilizce - Upper-",
+          "Intermediate"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "English",
+          "level": "Upper-"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Lisans",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "2020-05",
+          "endDate": "2025-03",
+          "gpa": "2.36",
+          "location": ""
+        },
+        {
+          "school": "Samsun Fen Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2017-05",
+          "endDate": "2021-03",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Enerjisa, İstanbul",
+          "position": "İsranı Uzmanı",
+          "startDate": "2020-03",
+          "endDate": "2026-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kariyer.net, İstanbul",
+          "position": "Stajyer",
+          "startDate": "2024-01",
+          "endDate": "2024-present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Esra Yıldırım\",\n    \"email\": \"esra_yildirim@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"LinkedIn Recruiter\",\n      \"Eğitim ve Gelişim\",\n      \"Bordro\",\n      \"İş Hukuku\",\n      \"Yetkinlik Bazlı Mülakat\",\n      \"DİLLER\",\n      \"İngilizce - Upper-\",\n      \"Intermediate\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"Upper-\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"2020-05\",\n      \"endDate\": \"2025-03\",\n      \"gpa\": \"2.36\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Samsun Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2017-05\",\n      \"endDate\": \"2021-03\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Enerjisa, İstanbul\",\n      \"position\": \"İsranı Uzmanı\",\n      \"startDate\": \"2020-03\",\n      \"endDate\": \"2026-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kariyer.net, İstanbul\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"2024-present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.22,
+    "education": 2.01,
+    "work": 1.76,
+    "total": 5.99
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1057,
+        "generated": 190,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1155,
+        "generated": 163,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1102,
+        "generated": 141,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

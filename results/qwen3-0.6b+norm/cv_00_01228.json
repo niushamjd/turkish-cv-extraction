@@ -1,0 +1,175 @@
+{
+  "id": "cv_00_01228",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Güneş",
+        "email": "gul.gunes10@gmail.com",
+        "phone": "+90 5397311287",
+        "currentLocation": "Eskişehir / Türkiye",
+        "headline": "Yazılım Mimari",
+        "links": [
+          "https://www.linkedin.com/in/gul.gunes10",
+          "https://github.com/ayse"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu – Ankara",
+          "degree": "Associate",
+          "major": "Halkla İlişkiler",
+          "startDate": "2018-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Fen Lisesi – Tekirdağ",
+          "degree": "",
+          "major": "",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Param – İstanbul",
+          "degree": "",
+          "major": "",
+          "startDate": "2019-06",
+          "endDate": "2019-07",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Garanti BBVA Teknoloji – Bursa",
+          "degree": "",
+          "major": "",
+          "startDate": "2018-07",
+          "endDate": "2018-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Aselsan – İstanbul",
+          "degree": "",
+          "major": "",
+          "startDate": "2017-01",
+          "endDate": "2019-01",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Mobil – İzmir",
+          "degree": "",
+          "major": "",
+          "startDate": "2025-02",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven – İzmir",
+          "position": "Yazılım Mimarı",
+          "startDate": "2025-02",
+          "endDate": "2025-02",
+          "location": "",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji – Bursa",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2018-07",
+          "endDate": "2018-08",
+          "location": "",
+          "descriptionLines": [
+            14,
+            16
+          ]
+        },
+        {
+          "company": "Aselsan – İstanbul",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2021-01",
+          "endDate": "2024-12",
+          "location": "",
+          "descriptionLines": [
+            9,
+            12
+          ]
+        },
+        {
+          "company": "Param – İstanbul",
+          "position": "Stajyer",
+          "startDate": "2019-06",
+          "endDate": "2019-07",
+          "location": "",
+          "descriptionLines": [
+            22,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gül Güneş\",\n    \"email\": \"gul.gunes10@gmail.com\",\n    \"phone\": \"+90 5397311287\",\n    \"currentLocation\": \"Eskişehir / Türkiye\",\n    \"headline\": \"Yazılım Mimari\",\n    \"links\": [\n      \"https://www.linkedin.com/in/gul.gunes10\",\n      \"https://github.com/ayse\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"A1\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu – Ankara\",\n      \"degree\": \"Önlisans\",\n      \"major\": \"Halkla İlişkiler\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Fen Lisesi – Tekirdağ\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Param – İstanbul\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2019-06\",\n      \"endDate\": \"2019-07\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Garanti BBVA Teknoloji – Bursa\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2018-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Aselsan – İstanbul\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2019-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Mobil – İzmir\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2025-02\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven – İzmir\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"31-02-2025\",\n      \"endDate\": \"31-02-2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [16, 18]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji – Bursa\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"07-2018\",\n      \"endDate\": \"08-2018\",\n      \"location\": \"\",\n      \"descriptionLines\": [14, 16]\n    },\n    {\n      \"company\": \"Aselsan – İstanbul\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"01-2021\",\n      \"endDate\": \"12-2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [9, 12]\n    },\n    {\n      \"company\": \"Param – İstanbul\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06-2019\",\n      \"endDate\": \"07-2019\",\n      \"location\": \"\",\n      \"descriptionLines\": [22, 24]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.08,
+    "education": 4.89,
+    "work": 3.85,
+    "total": 10.82
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1180,
+        "generated": 168,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1278,
+        "generated": 419,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1225,
+        "generated": 308,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

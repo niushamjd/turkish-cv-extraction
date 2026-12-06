@@ -1,0 +1,153 @@
+{
+  "id": "cv_00_00478",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Özkan",
+        "email": "aliozkan86@yandex.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Eskişehir / Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "www.linkedin.com/in/aliozkan",
+          "www.aliozkan.com"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "HR • Mülakat Teknikleri",
+        "İngilizce – Beginner",
+        "Türkçe – Anadil"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe – Anadil",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce – Beginner",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Bilgisayar Bilgisi",
+          "startDate": "2016-03",
+          "endDate": "",
+          "gpa": "74",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Bordro Uzmanı",
+          "degree": "",
+          "major": "",
+          "startDate": "2018-04",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Migros",
+          "degree": "",
+          "major": "",
+          "startDate": "2016-05",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Turkcell",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-03",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mühendisi",
+          "startDate": "2023-05",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "İş Tecrübesi",
+          "startDate": "2022-05",
+          "endDate": "2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Bordro Uzmanı",
+          "position": "Kariyer.net",
+          "startDate": "2018-05",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ali Özkan\",\n    \"email\": \"aliozkan86@yandex.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Eskişehir / Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/aliozkan\",\n      \"www.aliozkan.com\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"HR • Mülakat Teknikleri\",\n    \"İngilizce – Beginner\",\n    \"Türkçe – Anadil\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe – Anadil\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce – Beginner\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Halkla İlişkiler, Önlisans\",\n      \"major\": \"Bilgisayar Bilgisi\",\n      \"startDate\": \"2016-03\",\n      \"endDate\": \"\",\n      \"gpa\": \"74\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bordro Uzmanı\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2018-04\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Migros\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2016-05\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Turkcell\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-03\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"İş Tecrübesi\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Bordro Uzmanı\",\n      \"position\": \"Kariyer.net\",\n      \"startDate\": \"2018-05\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.47,
+    "education": 3.38,
+    "work": 2.26,
+    "total": 8.11
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 829,
+        "generated": 225,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 927,
+        "generated": 307,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 874,
+        "generated": 196,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

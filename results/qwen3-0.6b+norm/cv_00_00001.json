@@ -1,0 +1,133 @@
+{
+  "id": "cv_00_00001",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Can Işık",
+        "email": "eren.isik14@yandex.com | 0530-580-15-49 | Ankara",
+        "currentLocation": "Ankara",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/erenisik",
+          "github.com/erenisik"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Kubernetes",
+        "REST API",
+        "Flutter",
+        "React",
+        "Go",
+        "Kafka",
+        "Git",
+        "BİLGİSAYAR BİLGİSİ",
+        "Eskişehir Osmangazi Üniversitesi",
+        "Elektrik-Elektronik Mühendisliği"
+      ],
+      "languages": [
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi, Eskişehir",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi, Eskişehir",
+          "degree": "Bachelor",
+          "major": "BİLGİSAYAR BİLGİSİ",
+          "startDate": "2016-09",
+          "endDate": "2020-09",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi, Eskişehir",
+          "degree": "Master",
+          "major": "Yabancı Dil",
+          "startDate": "2016-09",
+          "endDate": "2020-09",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2025-03",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2020-09",
+          "endDate": "2024-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Eren Can Işık\",\n    \"email\": \"eren.isik14@yandex.com | 0530-580-15-49 | Ankara\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/erenisik\",\n      \"github.com/erenisik\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"REST API\",\n    \"Flutter\",\n    \"React\",\n    \"Go\",\n    \"Kafka\",\n    \"Git\",\n    \"BİLGİSAYAR BİLGİSİ\",\n    \"Eskişehir Osmangazi Üniversitesi\",\n    \"Elektrik-Elektronik Mühendisliği\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi, Eskişehir\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi, Eskişehir\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"BİLGİSAYAR BİLGİSİ\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-09\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi, Eskişehir\",\n      \"degree\": \"Master\",\n      \"major\": \"Yabancı Dil\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-09\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2025-03\",\n      \"endDate\": \"Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.78,
+    "education": 2.98,
+    "work": 1.62,
+    "total": 7.38
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 883,
+        "generated": 253,
+        "peak_memory_gb": 1.88,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 981,
+        "generated": 272,
+        "peak_memory_gb": 1.91,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 928,
+        "generated": 134,
+        "peak_memory_gb": 1.91,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

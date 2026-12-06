@@ -167,3 +167,26 @@ Scored on those 14 CVs only (missing CVs excluded; not comparable to a full run)
 - 0 parse failures; description pointers 100% exact.
 - Only errors: currentLocation 4/14 with extra detail ("Sakarya, Türkiye", "Beşiktaş / İstanbul") where the label is the city; one missed degree. Arguably a label-convention issue rather than a reading error.
 - Latency on the free tier is not usable as a speed result: 4.6 s to 770 s per CV (median 15 s) with no recorded rate-limit retries, so the time is server-side queueing.
+
+## 9. Qwen3-0.6B zero-shot on numbered text lines (the "before" score for fine-tuning)
+
+Setup: `Qwen/Qwen3-0.6B` (bf16) via mlx-lm 0.32.2 on the M1 Pro, `baselines/qwen3_text.py`, same input and prompts as Gemini (`prompts.build_prompt` on the frozen lines), chat template with thinking off, greedy, max 2048 new tokens. The same script loads a LoRA adapter for the fine-tuned run.
+
+| 100 test CVs | raw | + postprocess |
+|---|---|---|
+| basic | 0.709 | 0.709 |
+| education | 0.311 | 0.405 |
+| work | 0.338 | 0.379 |
+| **overall** | **0.455** (P 0.43, R 0.49) | **0.497** |
+
+- Speed: 10 s per CV (median 9.6 s), 1.9 GB peak memory; model load 41 s.
+- Easy fields work: name 0.92, email 0.88, languages found 0.94, skills 0.75.
+- Typical zero-shot errors of a 0.6B model:
+  - education entries duplicated: 416 predicted vs 183 gold (#entries P 0.42), e.g. the same school repeated four times;
+  - fields merged or misplaced: phone and city put into the email field, section headings ("BİLGİSAYAR BİLGİSİ") and schools listed as skills, school and city in one string ("TOBB ... – Ankara");
+  - description pointers mostly not given (324/433 predicted jobs have empty `descriptionLines`; exact 3.8%);
+  - same format problems as the VLM (degree "Lisans", dates as printed), but post-normalization helps less here (+0.04) because the values themselves are often wrong;
+  - hallucination rate 28.8% (headline 79%, language level 80% of empty cases).
+- 1% parse failures.
+
+This is the baseline the LoRA fine-tuning has to beat; most of these errors (format, entry structure, pointers) are exactly what supervised examples teach.

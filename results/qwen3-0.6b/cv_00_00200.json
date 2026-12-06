@@ -1,0 +1,134 @@
+{
+  "id": "cv_00_00200",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Kemal Yılmaz",
+        "email": "pinar_yilmaz@hotmail.com | +90 537 236 1222",
+        "phone": "+90 537 236 1222",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://linkedin.com/in/ayseyilmaz",
+          "https://github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "React",
+        "Node.js",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans – Yazılım Mühendisliği",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2015-01",
+          "endDate": "2020-03",
+          "gpa": "68",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans – Yazılım Mühendisliği",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2015-01",
+          "endDate": "2020-03",
+          "gpa": "68",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans – Yazılım Mühendisliği",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2015-01",
+          "endDate": "2020-03",
+          "gpa": "68",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "HAKKIMDA",
+          "position": "Yazılım Mühendisi",
+          "startDate": "2015-03",
+          "endDate": "2024-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Backend Developer",
+          "startDate": "2020-04",
+          "endDate": "2024-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2026-09",
+          "endDate": "2026-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Pınar Kemal Yılmaz\",\n    \"email\": \"pinar_yilmaz@hotmail.com | +90 537 236 1222\",\n    \"phone\": \"+90 537 236 1222\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/ayseyilmaz\",\n      \"https://github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"React\",\n    \"Node.js\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans – Yazılım Mühendisliği\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2020-03\",\n      \"gpa\": \"68\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans – Yazılım Mühendisliği\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2020-03\",\n      \"gpa\": \"68\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans – Yazılım Mühendisliği\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2020-03\",\n      \"gpa\": \"68\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"HAKKIMDA\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"2015-03\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2020-04\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"2026-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.48,
+    "education": 3.16,
+    "work": 2.46,
+    "total": 8.1
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1136,
+        "generated": 213,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1234,
+        "generated": 275,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1181,
+        "generated": 208,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

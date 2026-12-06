@@ -1,0 +1,160 @@
+{
+  "id": "cv_00_00239",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hüseyin Uçar",
+        "email": "huseyin.ucar65@gmail.com",
+        "phone": "",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/huseyinucar",
+          "https://github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "Kotlin",
+        "SQL",
+        "Spring Boot",
+        "Swift",
+        "JavaScript",
+        "Redis",
+        "CI/CD",
+        "AWS",
+        "C#",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi – Yazılım Mühendisliği",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2002-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "1998-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Mimari",
+          "startDate": "2016-04",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            8,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "company": "Peak Games",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2014-01",
+          "endDate": "2016",
+          "location": "Antalya",
+          "descriptionLines": [
+            11,
+            13,
+            15,
+            17,
+            18,
+            19,
+            21
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Backend Developer",
+          "startDate": "2010-01",
+          "endDate": "2014",
+          "location": "İstanbul",
+          "descriptionLines": [
+            17,
+            18,
+            20,
+            22
+          ]
+        },
+        {
+          "company": "Turkish Technology 2007 — 2010",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2007-01",
+          "endDate": "2010",
+          "location": "Bursa",
+          "descriptionLines": [
+            23,
+            25,
+            26,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hüseyin Uçar\",\n    \"email\": \"huseyin.ucar65@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/huseyinucar\",\n      \"https://github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"Kotlin\",\n    \"SQL\",\n    \"Spring Boot\",\n    \"Swift\",\n    \"JavaScript\",\n    \"Redis\",\n    \"CI/CD\",\n    \"AWS\",\n    \"C#\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi – Yazılım Mühendisliği\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2002-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"1998-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2016-04\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [8, 10, 12, 13, 14, 15, 16]\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2016\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [11, 13, 15, 17, 18, 19, 21]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2010-01\",\n      \"endDate\": \"2014\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [17, 18, 20, 22]\n    },\n    {\n      \"company\": \"Turkish Technology 2007 — 2010\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2007-01\",\n      \"endDate\": \"2010\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [23, 25, 26, 28]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.37,
+    "education": 2.02,
+    "work": 4.19,
+    "total": 8.58
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1416,
+        "generated": 185,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1514,
+        "generated": 146,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1461,
+        "generated": 363,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

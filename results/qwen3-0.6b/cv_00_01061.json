@@ -1,0 +1,191 @@
+{
+  "id": "cv_00_01061",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Yıldırım",
+        "email": "duyguyildirim@yandex.com",
+        "phone": "",
+        "currentLocation": "Sakarya / Türkiye",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/duyguyildirim"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "English",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": ""
+        },
+        {
+          "school": "Sakarya / Türkiye",
+          "degree": "",
+          "major": "",
+          "startDate": "2007-02",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Turkcell",
+          "degree": "",
+          "major": "",
+          "startDate": "2004-07",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Lisans",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sosyal Medya Uzmanı",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2/2017 / 12/2017",
+          "endDate": "present",
+          "location": "Sakarya / Türkiye",
+          "descriptionLines": []
+        },
+        {
+          "company": "Pazarlama Müdürü",
+          "position": "Pazarlama Müdürü",
+          "startDate": "5/2014 / 12/2016",
+          "endDate": "present",
+          "location": "Hürriyet",
+          "descriptionLines": []
+        },
+        {
+          "company": "Dijital Pazarlama Takım Lideri",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "11/2010 / 4/2014",
+          "endDate": "present",
+          "location": "Koton",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sosyal Medya Uzmanı",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2/2007 / 3/2009",
+          "endDate": "present",
+          "location": "Procter & Gamble",
+          "descriptionLines": []
+        },
+        {
+          "company": "İçerik Editörü",
+          "position": "İçerik Editörü",
+          "startDate": "7/2004 / 8/2004",
+          "endDate": "present",
+          "location": "Turkcell",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Duygu Yıldırım\",\n    \"email\": \"duyguyildirim@yandex.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Sakarya / Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/duyguyildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sakarya / Türkiye\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2007-02\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Turkcell\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2004-07\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sosyal Medya Uzmanı\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2/2017 / 12/2017\",\n      \"endDate\": \"present\",\n      \"location\": \"Sakarya / Türkiye\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Pazarlama Müdürü\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"5/2014 / 12/2016\",\n      \"endDate\": \"present\",\n      \"location\": \"Hürriyet\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Dijital Pazarlama Takım Lideri\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"11/2010 / 4/2014\",\n      \"endDate\": \"present\",\n      \"location\": \"Koton\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sosyal Medya Uzmanı\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2/2007 / 3/2009\",\n      \"endDate\": \"present\",\n      \"location\": \"Procter & Gamble\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İçerik Editörü\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"7/2004 / 8/2004\",\n      \"endDate\": \"present\",\n      \"location\": \"Turkcell\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 1.89,
+    "education": 6.38,
+    "work": 4.14,
+    "total": 12.41
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 875,
+        "generated": 151,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 973,
+        "generated": 594,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 920,
+        "generated": 386,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

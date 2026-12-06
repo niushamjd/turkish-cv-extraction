@@ -1,0 +1,166 @@
+{
+  "id": "cv_00_01361",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gizem Uçar",
+        "email": "gizem.ucar@gmail.com",
+        "phone": "+905459677340",
+        "currentLocation": "Kayseri",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/gizemucar",
+          "github.com/"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "REST API",
+        "Agile/Scrum",
+        "Spring Boot",
+        "MongoDB",
+        "CI/CD",
+        "Code Review",
+        "Test Development"
+      ],
+      "languages": [
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme Yönetimi",
+          "startDate": "2007-09",
+          "endDate": "2009-06",
+          "gpa": "3,46/4,00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Ankara Lisesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2006-06",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BBVA Teknoloji",
+          "position": "Yazılım Mühendisi",
+          "startDate": "12/2019 – 05/2023",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "07/2008 – 09/2008",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Stajyeri",
+          "startDate": "06/2007 – 07/2007",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            33,
+            34,
+            35,
+            36
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gizem Uçar\",\n    \"email\": \"gizem.ucar@gmail.com\",\n    \"phone\": \"+905459677340\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/gizemucar\",\n      \"github.com/\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"REST API\",\n    \"Agile/Scrum\",\n    \"Spring Boot\",\n    \"MongoDB\",\n    \"CI/CD\",\n    \"Code Review\",\n    \"Test Development\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Önlisans – İşletme Yönetimi\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"09/2007\",\n      \"endDate\": \"06/2009\",\n      \"gpa\": \"3,46/4,00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Ankara Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"06/2006\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"BBVA Teknoloji\",\n      \"position\": \"Yazılım Mühendisi\",\n      \"startDate\": \"12/2019 – 05/2023\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"07/2008 – 09/2008\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [46, 47, 48]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"06/2007 – 07/2007\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [33, 34, 35, 36]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.77,
+    "education": 2.81,
+    "work": 3.96,
+    "total": 9.54
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1616,
+        "generated": 215,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1714,
+        "generated": 213,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1661,
+        "generated": 326,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

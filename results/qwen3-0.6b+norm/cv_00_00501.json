@@ -1,0 +1,152 @@
+{
+  "id": "cv_00_00501",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Polat",
+        "email": "oguz_polat@hotmail.com",
+        "phone": "+90 551 568 3020",
+        "currentLocation": "Ankara",
+        "headline": "Finansal Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/oguzpolat"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Bütçeleme",
+        "Excel",
+        "VUK",
+        "Bloomberg",
+        "SQL",
+        "Nakit Akış Yönetimi",
+        "Bütçeleme",
+        "Vergi Beyannameleri",
+        "Maliyet Analizi",
+        "Operasyonel Giderlerin %10 Azaltılması",
+        "Bağımsız Denetim Projeleri",
+        "Fizibilite ve Finansal Modelleme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Rusça",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2018-09",
+          "endDate": "2020-06",
+          "gpa": "3,84/4,00",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi – Ankara",
+          "degree": "Bachelor",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Deloitte Türkiye",
+          "degree": "Finans Stajyeri",
+          "major": "",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Borusan Holding",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2023-01",
+          "endDate": "2023-01",
+          "location": "Ankara",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetim Stajyeri",
+          "startDate": "2014-07",
+          "endDate": "2014-07",
+          "location": "Ankara",
+          "descriptionLines": [
+            22,
+            23
+          ]
+        },
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finans Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-07",
+          "location": "Ankara",
+          "descriptionLines": [
+            33,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Polat\",\n    \"email\": \"oguz_polat@hotmail.com\",\n    \"phone\": \"+90 551 568 3020\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Finansal Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/oguzpolat\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Bütçeleme\",\n    \"Excel\",\n    \"VUK\",\n    \"Bloomberg\",\n    \"SQL\",\n    \"Nakit Akış Yönetimi\",\n    \"Bütçeleme\",\n    \"Vergi Beyannameleri\",\n    \"Maliyet Analizi\",\n    \"Operasyonel Giderlerin %10 Azaltılması\",\n    \"Bağımsız Denetim Projeleri\",\n    \"Fizibilite ve Finansal Modelleme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Yüksek Lisans – Finans\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"3,84/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi – Ankara\",\n      \"degree\": \"Lisans – Bankacılık ve Finans\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Deloitte Türkiye\",\n      \"degree\": \"Finans Stajyeri\",\n      \"major\": \"\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2023-01\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [16, 18]\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2014-07\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [22, 23]\n    },\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finans Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-07\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [33, 35]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.3,
+    "education": 3.03,
+    "work": 2.89,
+    "total": 9.219999999999999
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1342,
+        "generated": 277,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1440,
+        "generated": 251,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1387,
+        "generated": 241,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

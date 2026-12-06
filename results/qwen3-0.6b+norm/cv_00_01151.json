@@ -1,0 +1,140 @@
+{
+  "id": "cv_00_01151",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Can Erkan",
+        "email": "can_erkan@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Konak / İzmir",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://linkedin.com/in/",
+          "https://github.com/canerkan"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Linux",
+        "Kubernetes",
+        "AWS",
+        "Docker",
+        "Flutter",
+        "Go",
+        "Swift"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Master",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2011-03",
+          "endDate": "2013-03",
+          "gpa": "90/100",
+          "location": "Marmara Üniversitesi"
+        },
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Master",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2007-03",
+          "endDate": "2011-03",
+          "gpa": "90/100",
+          "location": "Marmara Üniversitesi"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan, Ankara",
+          "position": "Senior Backend Developer",
+          "startDate": "Nisan 2019 / Nisan 2022",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara, İstanbul",
+          "position": "Takım Lideri",
+          "startDate": "Maysı 2022 / Eylül 2025",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara, İstanbul",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "Feb 2016 / Mar 2019",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Param, Antalya",
+          "position": "Backend Developer",
+          "startDate": "Haziran 2014 / Ocak 2016",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Param, Antalya",
+          "position": "Backend Developer",
+          "startDate": "Feb 2012 / Mar 2014",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Can Erkan\",\n    \"email\": \"can_erkan@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Konak / İzmir\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/\",\n      \"https://github.com/canerkan\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Linux\",\n    \"Kubernetes\",\n    \"AWS\",\n    \"Docker\",\n    \"Flutter\",\n    \"Go\",\n    \"Swift\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Yazılım Mühendisliği, Yüksek Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2011-03\",\n      \"endDate\": \"2013-03\",\n      \"gpa\": \"90/100\",\n      \"location\": \"Marmara Üniversitesi\"\n    },\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Yazılım Mühendisliği, Yüksek Lisans\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2007-03\",\n      \"endDate\": \"2011-03\",\n      \"gpa\": \"90/100\",\n      \"location\": \"Marmara Üniversitesi\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan, Ankara\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"Nisan 2019 / Nisan 2022\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara, İstanbul\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"Maysı 2022 / Eylül 2025\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara, İstanbul\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"Feb 2016 / Mar 2019\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Param, Antalya\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"Haziran 2014 / Ocak 2016\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Param, Antalya\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"Feb 2012 / Mar 2014\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.32,
+    "education": 2.81,
+    "work": 3.99,
+    "total": 9.120000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1427,
+        "generated": 176,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1525,
+        "generated": 216,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1472,
+        "generated": 336,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

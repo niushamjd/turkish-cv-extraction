@@ -1,0 +1,126 @@
+{
+  "id": "cv_00_01837",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ZEYNEP ÖZKAN",
+        "email": "zeynep.ozkan25@gmail.com",
+        "phone": "+90 530 976 38 48",
+        "currentLocation": "",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/zeynepozkan",
+          "https://github.com/zeynepozkan"
+        ]
+      },
+      "skills": [
+        "CRM",
+        "Marka Yönetimi",
+        "E-posta Pazarlaması",
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "Canva",
+        "Hootsuite",
+        "Yabancı Diller",
+        "İngilizce: Orta",
+        "Meta Certified Digital Marketing Associate"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi – Reklamcılık (Lisans) 2010 / 2014, İstanbul",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "2.31",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Koleji 2010, Kocaeli",
+          "degree": "Yetenekler",
+          "major": "",
+          "startDate": "2010",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner 2015 / Devam Ediyor",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2015-04",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Procter & Gamble 2012 / 2012",
+          "position": "Stajyer",
+          "startDate": "2012-04",
+          "endDate": "2012-04",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ülker 2013 / 2013",
+          "position": "Stajyer",
+          "startDate": "2013-04",
+          "endDate": "2013-04",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"ZEYNEP ÖZKAN\",\n    \"email\": \"zeynep.ozkan25@gmail.com\",\n    \"phone\": \"+90 530 976 38 48\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/zeynepozkan\",\n      \"https://github.com/zeynepozkan\"\n    ]\n  },\n  \"skills\": [\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"E-posta Pazarlaması\",\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"Canva\",\n    \"Hootsuite\",\n    \"Yabancı Diller\",\n    \"İngilizce: Orta\",\n    \"Meta Certified Digital Marketing Associate\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi – Reklamcılık (Lisans) 2010 / 2014, İstanbul\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"2.31\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji 2010, Kocaeli\",\n      \"degree\": \"Yetenekler\",\n      \"major\": \"\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner 2015 / Devam Ediyor\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2015-04\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Procter & Gamble 2012 / 2012\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012-04\",\n      \"endDate\": \"2012-04\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ülker 2013 / 2013\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013-04\",\n      \"endDate\": \"2013-04\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.6,
+    "education": 2.04,
+    "work": 2.51,
+    "total": 7.15
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 929,
+        "generated": 236,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1027,
+        "generated": 174,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 974,
+        "generated": 224,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

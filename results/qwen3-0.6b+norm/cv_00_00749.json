@@ -1,0 +1,117 @@
+{
+  "id": "cv_00_00749",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Yiğit Arslan",
+        "email": "yigit.arslan49@gmail.com",
+        "phone": "+90 544 228 99 77",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/yigitarslan"
+        ]
+      },
+      "skills": [],
+      "languages": []
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tofaş – Antalya",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2026-09",
+          "endDate": "Hâlen",
+          "location": "Antalya",
+          "descriptionLines": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "company": "Şişecam – İstanbul",
+          "position": "Fabrika Müdürü",
+          "startDate": "2023-08",
+          "endDate": "2026-06",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "company": "Ford Otosan – Antalya",
+          "position": "Stajyer",
+          "startDate": "2018-06",
+          "endDate": "2018-07",
+          "location": "Antalya",
+          "descriptionLines": [
+            28,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Yiğit Arslan\",\n    \"email\": \"yigit.arslan49@gmail.com\",\n    \"phone\": \"+90 544 228 99 77\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/yigitarslan\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": []\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Tofaş – Antalya\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"09/2026\",\n      \"endDate\": \"Hâlen\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [12, 13, 14, 15, 16]\n    },\n    {\n      \"company\": \"Şişecam – İstanbul\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"08/2023\",\n      \"endDate\": \"06/2026\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [10, 11, 12, 13, 14, 15, 16]\n    },\n    {\n      \"company\": \"Ford Otosan – Antalya\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"06/2018\",\n      \"endDate\": \"07/2018\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [28, 29]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 1.56,
+    "education": 1.34,
+    "work": 3.25,
+    "total": 6.15
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1150,
+        "generated": 112,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1248,
+        "generated": 87,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1195,
+        "generated": 272,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

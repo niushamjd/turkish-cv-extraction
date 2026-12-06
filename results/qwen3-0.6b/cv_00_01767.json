@@ -1,0 +1,178 @@
+{
+  "id": "cv_00_01767",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Özkan",
+        "email": "tolga.ozkan85@gmail.com",
+        "phone": "+90 537 982 64 98",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Power BI",
+        "SQL",
+        "Excel",
+        "SAP FI",
+        "VUK",
+        "Netsis",
+        "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+        "Excel sistemine geçiş projesinde kilit kullanıcı olarak görev",
+        "Finansal Modelleme",
+        "Muhasebe Uzmanı",
+        "Denetim Stajyeri"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe – Anadil",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce – İleri",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Özyeğin Üniversitesi, İstanbul",
+          "degree": "Lisans – İşletme",
+          "major": "",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "İleri, Ankara",
+          "degree": "PhD",
+          "major": "",
+          "startDate": "2019-07",
+          "endDate": "2021-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Halkbank, Bursa",
+          "degree": "Finans Müdürü",
+          "major": "",
+          "startDate": "2023-11",
+          "endDate": "present",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Halkbank, Kocaeli",
+          "degree": "Müfettiş Yardımcısı",
+          "major": "",
+          "startDate": "2016-07",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Finans Müdürü",
+          "startDate": "2023-11",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Deloitte Türkiye, İzmir",
+          "position": "Finans Müdürü",
+          "startDate": "2022-01",
+          "endDate": "2023-11",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA, Antalya",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2019-07",
+          "endDate": "2021-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Halkbank, Bursa",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2016-07",
+          "endDate": "2019-06",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Halkbank, Kocaeli",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Bankası, Antalya",
+          "position": "Denetim Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Tolga Özkan\",\n    \"email\": \"tolga.ozkan85@gmail.com\",\n    \"phone\": \"+90 537 982 64 98\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"SQL\",\n    \"Excel\",\n    \"SAP FI\",\n    \"VUK\",\n    \"Netsis\",\n    \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n    \"Excel sistemine geçiş projesinde kilit kullanıcı olarak görev\",\n    \"Finansal Modelleme\",\n    \"Muhasebe Uzmanı\",\n    \"Denetim Stajyeri\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe – Anadil\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce – İleri\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Özyeğin Üniversitesi, İstanbul\",\n      \"degree\": \"Lisans – İşletme\",\n      \"major\": \"\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"İleri, Ankara\",\n      \"degree\": \"PhD\",\n      \"major\": \"\",\n      \"startDate\": \"2019-07\",\n      \"endDate\": \"2021-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Halkbank, Bursa\",\n      \"degree\": \"Finans Müdürü\",\n      \"major\": \"\",\n      \"startDate\": \"2023-11\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Halkbank, Kocaeli\",\n      \"degree\": \"Müfettiş Yardımcısı\",\n      \"major\": \"\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2023-11\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Deloitte Türkiye, İzmir\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2023-11\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA, Antalya\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2019-07\",\n      \"endDate\": \"2021-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Halkbank, Bursa\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2019-06\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Halkbank, Kocaeli\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Bankası, Antalya\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.86,
+    "education": 4.31,
+    "work": 4.49,
+    "total": 11.66
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1294,
+        "generated": 244,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1392,
+        "generated": 382,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1339,
+        "generated": 404,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

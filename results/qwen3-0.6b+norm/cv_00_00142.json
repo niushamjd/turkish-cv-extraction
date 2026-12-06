@@ -1,0 +1,106 @@
+{
+  "id": "cv_00_00142",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Özkan",
+        "email": "tolgaozkan95@outlook.com",
+        "phone": "+90 538 822 6396",
+        "currentLocation": "Samsun",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "linkedin.com/in/tolgaozkan",
+          "tolgaozkan95@outlook.com",
+          "https://www.tolgaozkan.com"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "3.69/4"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tolga Özkan",
+          "position": "Pazarlama Müdürü | Boyner",
+          "startDate": "2026-02",
+          "endDate": "present",
+          "location": "Samsun",
+          "descriptionLines": []
+        },
+        {
+          "company": "Tolga Özkan",
+          "position": "Pazarlama Müdürü | Turkcell",
+          "startDate": "2024-08",
+          "endDate": "2025-08",
+          "location": "Samsun",
+          "descriptionLines": []
+        },
+        {
+          "company": "Tolga Özkan",
+          "position": "Pazarlama Müdürü | Coca-Cola İçecek",
+          "startDate": "2021-03",
+          "endDate": "2023-02",
+          "location": "Samsun",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Özkan\",\n    \"email\": \"tolgaozkan95@outlook.com\",\n    \"phone\": \"+90 538 822 6396\",\n    \"currentLocation\": \"Samsun\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"linkedin.com/in/tolgaozkan\",\n      \"tolgaozkan95@outlook.com\",\n      \"https://www.tolgaozkan.com\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"3.69/4\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Tolga Özkan\",\n      \"position\": \"Pazarlama Müdürü | Boyner\",\n      \"startDate\": \"2026-02\",\n      \"endDate\": \"present\",\n      \"location\": \"Samsun\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Tolga Özkan\",\n      \"position\": \"Pazarlama Müdürü | Turkcell\",\n      \"startDate\": \"2024-08\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Samsun\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Tolga Özkan\",\n      \"position\": \"Pazarlama Müdürü | Coca-Cola İçecek\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"Samsun\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 1.96,
+    "education": 1.38,
+    "work": 2.8,
+    "total": 6.14
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1127,
+        "generated": 159,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1225,
+        "generated": 91,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1172,
+        "generated": 219,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "cv_00_00816",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Şahin",
+        "email": "gul.sahin@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Mersin, Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/gulsahin"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Kafka",
+        "Docker",
+        "React",
+        "AWS",
+        "RabbitMQ",
+        ".NET Core",
+        "Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması",
+        "CI/CD süreçlerinin kurulması ve otomasyonu",
+        "Docker kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe (Anadil)",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Konuşma",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Mersin, Türkiye",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-07",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Lisans – Elektrik-Elektronik Mühendisliği",
+          "major": "",
+          "startDate": "2011-09",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Akbank Teknoloji",
+          "degree": "",
+          "major": "",
+          "startDate": "2014-07",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2018-02",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sahibinden.com",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "",
+          "startDate": "2021-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sahibinden.com",
+          "position": "Junior Yazılım Mühendisi",
+          "startDate": "2018-02",
+          "endDate": "2021-01",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2014-07",
+          "endDate": "2014-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gül Şahin\",\n    \"email\": \"gul.sahin@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Mersin, Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/gulsahin\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Kafka\",\n    \"Docker\",\n    \"React\",\n    \"AWS\",\n    \"RabbitMQ\",\n    \".NET Core\",\n    \"Veritabanı sorgularının optimize edilerek yanıt sürelerinin %40 azaltılması\",\n    \"CI/CD süreçlerinin kurulması ve otomasyonu\",\n    \"Docker kullanarak mikroservis tabanlı sipariş yönetim sisteminin geliştirilmesi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe (Anadil)\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Konuşma\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Mersin, Türkiye\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Lisans – Elektrik-Elektronik Mühendisliği\",\n      \"major\": \"\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Akbank Teknoloji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2018-02\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sahibinden.com\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Junior Yazılım Mühendisi\",\n      \"startDate\": \"2018-02\",\n      \"endDate\": \"2021-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2014-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.44,
+    "education": 8.23,
+    "work": 2.35,
+    "total": 14.02
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1158,
+        "generated": 294,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1256,
+        "generated": 733,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1203,
+        "generated": 193,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

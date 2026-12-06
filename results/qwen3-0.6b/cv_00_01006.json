@@ -1,0 +1,175 @@
+{
+  "id": "cv_00_01006",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ayşe Ekinci",
+        "email": "ayse.ekinci97@gmail.com",
+        "phone": "+90 531 501 2015",
+        "currentLocation": "",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "linkedin.com/in/ayseekinci",
+          "github.com/ayseekinci"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Power BI",
+        "BigQuery",
+        "Airflow",
+        "Makine Öğrenmesi",
+        "Power BI",
+        "NumPy",
+        "SQL",
+        "Airflow",
+        "BigQuery",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe (Anadil)",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Vodafone Türkiye",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-06",
+          "endDate": "present",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Turkish Airlines",
+          "degree": "",
+          "major": "",
+          "startDate": "2016-07",
+          "endDate": "2020-12",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Köç Sistem",
+          "degree": "",
+          "major": "",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İlgi Alanları",
+          "degree": "",
+          "major": "",
+          "startDate": "2016-10",
+          "endDate": "2020-12",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Devam Ediyor Vodafone Türkiye",
+          "startDate": "2022-06",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Orta Doğu Teknik Üniversitesi",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2016-07",
+          "endDate": "2020-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Köç Sistem",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ayşe Ekinci\",\n    \"email\": \"ayse.ekinci97@gmail.com\",\n    \"phone\": \"+90 531 501 2015\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/ayseekinci\",\n      \"github.com/ayseekinci\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"NumPy\",\n    \"Power BI\",\n    \"BigQuery\",\n    \"Airflow\",\n    \"Makine Öğrenmesi\",\n    \"Power BI\",\n    \"NumPy\",\n    \"SQL\",\n    \"Airflow\",\n    \"BigQuery\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe (Anadil)\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Vodafone Türkiye\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-06\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Turkish Airlines\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2020-12\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Köç Sistem\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-09\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İlgi Alanları\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2016-10\",\n      \"endDate\": \"2020-12\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Devam Ediyor Vodafone Türkiye\",\n      \"startDate\": \"2022-06\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Orta Doğu Teknik Üniversitesi\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2020-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Köç Sistem\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.7,
+    "education": 3.64,
+    "work": 3.41,
+    "total": 9.75
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 815,
+        "generated": 234,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 913,
+        "generated": 331,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 860,
+        "generated": 305,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "cv_00_01693",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "CANSU ERKAN",
+        "email": "cansu_erkan@outlook.com",
+        "phone": "+90 536 670 98 84",
+        "currentLocation": "Bursa",
+        "headline": "İş Tecrübesi",
+        "links": [
+          "linkedin.com/in/cansuerkan",
+          "github.com/ayse"
+        ]
+      },
+      "skills": [
+        "İş Hukuku",
+        "SAP HR",
+        "Mülakat Teknikleri",
+        "LinkedIn Recruiter",
+        "Excel",
+        "Yetkinlik Bazlı Mülakat",
+        "İşe Alım",
+        "Performans Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Upper-Intermediate"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Psikoloji",
+          "startDate": "2021-01",
+          "endDate": "2026-09",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Holding",
+          "position": "İş İnsan Kaynakları Uzmanı",
+          "startDate": "2026 / Present",
+          "endDate": "Present",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"CANSU ERKAN\",\n    \"email\": \"cansu_erkan@outlook.com\",\n    \"phone\": \"+90 536 670 98 84\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"İş Tecrübesi\",\n    \"links\": [\n      \"linkedin.com/in/cansuerkan\",\n      \"github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"İş Hukuku\",\n    \"SAP HR\",\n    \"Mülakat Teknikleri\",\n    \"LinkedIn Recruiter\",\n    \"Excel\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"İşe Alım\",\n    \"Performans Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-Intermediate\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Psikoloji\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2026-09\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"İş İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2026 / Present\",\n      \"endDate\": \"Present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.5,
+    "education": 1.17,
+    "work": 1.1,
+    "total": 4.77
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 769,
+        "generated": 231,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 867,
+        "generated": 86,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 814,
+        "generated": 78,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

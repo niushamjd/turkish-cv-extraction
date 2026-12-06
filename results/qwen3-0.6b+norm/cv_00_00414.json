@@ -1,0 +1,133 @@
+{
+  "id": "cv_00_00414",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Nazlı Çetin",
+        "email": "nazlicetin98@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Konya",
+        "headline": "Veri Bilimi ve Analitik Alanında 1 Yıldır Çalışıyorum.",
+        "links": [
+          "github.com/nazlicetin"
+        ]
+      },
+      "skills": [
+        "Spark",
+        "NumPy",
+        "Excel",
+        "Airflow",
+        "DİL BİLGİSİ",
+        "İstatistiksel Modelleme",
+        "Veri Mühendisi",
+        "Veri Bilimci",
+        "Kampanya etkinliği",
+        "A/B testler",
+        "Talep tahmini modeli",
+        "Stok maliyetlerin azaltılması",
+        "İstatistiksel Modelleme tabanlı duygu analizi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe - Anadil",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce - B1",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Erciyes Üniversitesi, Kayseri",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2026-09",
+          "endDate": "2026-09",
+          "gpa": "3.46",
+          "location": "Kayseri"
+        },
+        {
+          "school": "Erciyes Üniversitesi, Kayseri",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2020-09",
+          "endDate": "2025-06",
+          "gpa": "3.55",
+          "location": "Kayseri"
+        },
+        {
+          "school": "Adana Anadolu Lisesi, Adana",
+          "degree": "6/2021",
+          "major": "",
+          "startDate": "2021-06",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank",
+          "position": "Veri Bilimci",
+          "startDate": "2026",
+          "endDate": "2026",
+          "location": "Konya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "Veri Mühendisi",
+          "startDate": "2025",
+          "endDate": "2026-08",
+          "location": "Adana",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Nazlı Çetin\",\n    \"email\": \"nazlicetin98@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Konya\",\n    \"headline\": \"Veri Bilimi ve Analitik Alanında 1 Yıldır Çalışıyorum.\",\n    \"links\": [\n      \"github.com/nazlicetin\"\n    ]\n  },\n  \"skills\": [\n    \"Spark\",\n    \"NumPy\",\n    \"Excel\",\n    \"Airflow\",\n    \"DİL BİLGİSİ\",\n    \"İstatistiksel Modelleme\",\n    \"Veri Mühendisi\",\n    \"Veri Bilimci\",\n    \"Kampanya etkinliği\",\n    \"A/B testler\",\n    \"Talep tahmini modeli\",\n    \"Stok maliyetlerin azaltılması\",\n    \"İstatistiksel Modelleme tabanlı duygu analizi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe - Anadil\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce - B1\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Erciyes Üniversitesi, Kayseri\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"2026-09\",\n      \"gpa\": \"3.46\",\n      \"location\": \"Kayseri\"\n    },\n    {\n      \"school\": \"Erciyes Üniversitesi, Kayseri\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"3.55\",\n      \"location\": \"Kayseri\"\n    },\n    {\n      \"school\": \"Adana Anadolu Lisesi, Adana\",\n      \"degree\": \"6/2021\",\n      \"major\": \"\",\n      \"startDate\": \"2021-06\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"23/2026\",\n      \"endDate\": \"22/2026\",\n      \"location\": \"Konya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"22/2025\",\n      \"endDate\": \"8/2026\",\n      \"location\": \"Adana\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.27,
+    "education": 3.21,
+    "work": 1.83,
+    "total": 8.31
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1130,
+        "generated": 286,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1228,
+        "generated": 244,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1175,
+        "generated": 143,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

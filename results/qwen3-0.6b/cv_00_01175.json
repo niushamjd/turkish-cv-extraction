@@ -1,0 +1,123 @@
+{
+  "id": "cv_00_01175",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "KAAN YILMAZ",
+        "email": "kyilmaz@gmail.com",
+        "phone": "+905071856281",
+        "currentLocation": "Kocaeli",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "linkedin.com/in/kaanyilmaz",
+          "github.com/"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "scikit-learn",
+        "Makine Öğrenmesi",
+        "NumPy",
+        "NLP",
+        "Dil Bilgisi",
+        "İngilizce"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi Meslek Yüksekokulu",
+          "degree": "Önlisans – Bilgisayar Programcılığı",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2011-01",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2018-01",
+          "endDate": "2022-10",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2022-01",
+          "endDate": "2025-12",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "Koç Sistem",
+          "startDate": "2014-01",
+          "endDate": "2018-01",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2018-01",
+          "endDate": "2025-12",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"KAAN YILMAZ\",\n    \"email\": \"kyilmaz@gmail.com\",\n    \"phone\": \"+905071856281\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/kaanyilmaz\",\n      \"github.com/\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Tableau\",\n    \"Power BI\",\n    \"scikit-learn\",\n    \"Makine Öğrenmesi\",\n    \"NumPy\",\n    \"NLP\",\n    \"Dil Bilgisi\",\n    \"İngilizce\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Önlisans – Bilgisayar Programcılığı\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2011-01\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2022-10\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2025-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"Koç Sistem\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2018-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2025-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.32,
+    "education": 1.33,
+    "work": 3.16,
+    "total": 6.8100000000000005
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 906,
+        "generated": 197,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1004,
+        "generated": 99,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 951,
+        "generated": 292,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

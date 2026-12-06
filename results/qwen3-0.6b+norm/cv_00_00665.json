@@ -1,0 +1,115 @@
+{
+  "id": "cv_00_00665",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": null,
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2009-01",
+          "endDate": "2014",
+          "gpa": "3.34/4",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2023-01",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2021-01",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            15,
+            16
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2018-01",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": [
+            17
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2017-01",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": [
+            19
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Stajyer",
+          "startDate": "2013-01",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Selin Işık\",\n    \"email\": \"selin.isik@yandex.com\",\n    \"phone\": \"0530 507 50 19\",\n    \"currentLocation\": \"Kocaeli / Türkiye\",\n    \"headline\": \"İş Deneyimi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/selinisik\",\n      \"https://www.linkedin.com/in/selinisik\"\n    ]\n  },\n  \"skills\": [\n    \"SEO ile web sitesi trafiğinin analiz edilip raporlanması\",\n    \"Marka sosyal medya hesaplarının içerik takviminin hazırlanması\",\n    \"Rakip analizi ve pazar araştırmalarının yürütülmesi\",\n    \"Adobe Photoshop kampanyalarının planlanması, yönetimi ve bütçe optimizasyonu\",\n    \"Dijital Pazarlama Takım Lideri | Turkcell 2023 – 2025\",\n    \"Dijital Pazarlama Takım Lideri | Eti Gıda 2021 – 2022\",\n    \"Dijital Pazarlama Takım Lideri | DeFacto 2018 – 2021\",\n    \"Sosyal Medya Uzmanı | Hürriyet 2017 – 2018\",\n    \"Sosyal Medya Uzmanı | Eti Gıda 2014 – 2017\",\n    \"Yeni ürün lansmanı için 360 derece iletişim planının hazırlanması\",\n    \"Influencer iş birliklerinin yürütülmesi\",\n    \"Meta Ads\",\n    \"Hootsuite\",\n    \"Google Analytics\",\n    \"CRM\",\n    \"Excel\",\n    \"Marka Yönetimi\",\n    \"Google Analytics\",\n    \"SEO\",\n    \"SEM\",\n    \"Meta Ads\",\n    \"Hootsuite\",\n    \"Adobe Photoshop\",\n    \"HubSpot\"\n  },\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2009-01\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"3.34/4\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [10, 11, 12, 13]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [15, 16]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": [17]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": [19]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 5.77,
+    "education": 1.5,
+    "work": 5.18,
+    "total": 12.45
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1272,
+        "generated": 502,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1370,
+        "generated": 89,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1317,
+        "generated": 356,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

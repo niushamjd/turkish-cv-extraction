@@ -1,0 +1,224 @@
+{
+  "id": "cv_00_00365",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "EREN GÜNDOĞDU",
+        "email": "erengundogdu@gmail.com",
+        "phone": "+90 545 564 6037",
+        "currentLocation": "Konak, İzmir",
+        "headline": "İş Tecrübesi",
+        "links": [
+          "www.linkedin.com/in/erengundogdu"
+        ]
+      },
+      "skills": [
+        "Maliyet Muhasebesi",
+        "Nakit Akış Yönetimi",
+        "SQL",
+        "Microsoft Office",
+        "Liderlik",
+        "Power BI",
+        "SAP FI",
+        "Bloomberg",
+        "UFRS"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi – İktisat (Lisans)",
+          "degree": "Bachelor",
+          "major": "İktisat",
+          "startDate": "09.2008",
+          "endDate": "06.2012",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi – Lise",
+          "degree": "Lise",
+          "major": "Lise",
+          "startDate": "09.2004",
+          "endDate": "06.2008",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Tüpraş",
+          "degree": "Denetim Stajyeri",
+          "major": "Denetim",
+          "startDate": "06.2011",
+          "endDate": "08.2011",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Anadolu Efes",
+          "degree": "Finans Müdürü",
+          "major": "Finans",
+          "startDate": "11.2019",
+          "endDate": "10.2023",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Anadolu Efes",
+          "degree": "Bütçe ve Raporlama Müdürü",
+          "major": "Bütçe ve Raporlama",
+          "startDate": "07.2016",
+          "endDate": "09.2019",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Tüpraş",
+          "degree": "Denetçi Yardımcısı",
+          "major": "Denetim",
+          "startDate": "05.2014",
+          "endDate": "06.2016",
+          "gpa": "",
+          "location": "Antalya"
+        },
+        {
+          "school": "Power BI",
+          "degree": "Maliyet Muhasebesi",
+          "major": "Maliyet Muhasebesi",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "SQL",
+          "degree": "Nakit Akış Yönetimi",
+          "major": "SQL",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Excel",
+          "degree": "Liderlik",
+          "major": "Liderlik",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "SAP FI",
+          "degree": "Maliyet Muhasebesi",
+          "major": "Maliyet Muhasebesi",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Bloomberg",
+          "degree": "Finansal Analist",
+          "major": "Finans",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Konak, İzmir",
+          "position": "İş Tecrübesi",
+          "startDate": "02.2024",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Mali Müşavir",
+          "position": "Finans Müdürü",
+          "startDate": "11.2019",
+          "endDate": "10.2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Anadolu Efes",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "07.2016",
+          "endDate": "09.2019",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "05.2014",
+          "endDate": "06.2016",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Halkbank",
+          "position": "Denetim Stajyeri",
+          "startDate": "06.2011",
+          "endDate": "08.2011",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"EREN GÜNDOĞDU\",\n    \"email\": \"erengundogdu@gmail.com\",\n    \"phone\": \"+90 545 564 6037\",\n    \"currentLocation\": \"Konak, İzmir\",\n    \"headline\": \"İş Tecrübesi\",\n    \"links\": [\n      \"www.linkedin.com/in/erengundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"Maliyet Muhasebesi\",\n    \"Nakit Akış Yönetimi\",\n    \"SQL\",\n    \"Microsoft Office\",\n    \"Liderlik\",\n    \"Power BI\",\n    \"SAP FI\",\n    \"Bloomberg\",\n    \"UFRS\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi – İktisat (Lisans)\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İktisat\",\n      \"startDate\": \"09.2008\",\n      \"endDate\": \"06.2012\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi – Lise\",\n      \"degree\": \"Lise\",\n      \"major\": \"Lise\",\n      \"startDate\": \"09.2004\",\n      \"endDate\": \"06.2008\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Tüpraş\",\n      \"degree\": \"Denetim Stajyeri\",\n      \"major\": \"Denetim\",\n      \"startDate\": \"06.2011\",\n      \"endDate\": \"08.2011\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Anadolu Efes\",\n      \"degree\": \"Finans Müdürü\",\n      \"major\": \"Finans\",\n      \"startDate\": \"11.2019\",\n      \"endDate\": \"10.2023\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Anadolu Efes\",\n      \"degree\": \"Bütçe ve Raporlama Müdürü\",\n      \"major\": \"Bütçe ve Raporlama\",\n      \"startDate\": \"07.2016\",\n      \"endDate\": \"09.2019\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Tüpraş\",\n      \"degree\": \"Denetçi Yardımcısı\",\n      \"major\": \"Denetim\",\n      \"startDate\": \"05.2014\",\n      \"endDate\": \"06.2016\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Power BI\",\n      \"degree\": \"Maliyet Muhasebesi\",\n      \"major\": \"Maliyet Muhasebesi\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"SQL\",\n      \"degree\": \"Nakit Akış Yönetimi\",\n      \"major\": \"SQL\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Excel\",\n      \"degree\": \"Liderlik\",\n      \"major\": \"Liderlik\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"SAP FI\",\n      \"degree\": \"Maliyet Muhasebesi\",\n      \"major\": \"Maliyet Muhasebesi\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bloomberg\",\n      \"degree\": \"Finansal Analist\",\n      \"major\": \"Finans\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Konak, İzmir\",\n      \"position\": \"İş Tecrübesi\",\n      \"startDate\": \"02.2024\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Mali Müşavir\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"11.2019\",\n      \"endDate\": \"10.2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"07.2016\",\n      \"endDate\": \"09.2019\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"05.2014\",\n      \"endDate\": \"06.2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"06.2011\",\n      \"endDate\": \"08.2011\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.65,
+    "education": 8.42,
+    "work": 3.66,
+    "total": 14.73
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1171,
+        "generated": 221,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1269,
+        "generated": 762,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1216,
+        "generated": 327,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

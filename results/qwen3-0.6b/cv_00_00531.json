@@ -1,0 +1,147 @@
+{
+  "id": "cv_00_00531",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Güneş",
+        "email": "bgunes@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/berkgunes",
+          "berkgunes.com"
+        ]
+      },
+      "skills": [
+        "AutoCAD",
+        "FMEA",
+        "SolidWorks",
+        "MATLAB",
+        "ANSYS",
+        "Takım Çalışması",
+        "DİL BİLGİSİ",
+        "Profil"
+      ],
+      "languages": [
+        {
+          "language": "Turkish",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "Fransızca",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul, Türkiye",
+          "degree": "Lise",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "09/2015",
+          "endDate": "06/2019",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Anadolu Lisesi",
+          "degree": "Lise",
+          "major": "09/2010 / 06/2014",
+          "startDate": "09/2010",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Fabrika Müdürü",
+          "startDate": "2026-05",
+          "endDate": "2026-05",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kordsa",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2023-03",
+          "endDate": "2026-04",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kordsa",
+          "position": "Stajyer Mühendis",
+          "startDate": "2018-06",
+          "endDate": "2018-08",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Roketsan",
+          "position": "Kalite Mühendisi",
+          "startDate": "2020-01",
+          "endDate": "2022-09",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Roketsan",
+          "position": "Stajyer Mühendis",
+          "startDate": "2018-06",
+          "endDate": "2018-08",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Berk Güneş\",\n    \"email\": \"bgunes@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/berkgunes\",\n      \"berkgunes.com\"\n    ]\n  },\n  \"skills\": [\n    \"AutoCAD\",\n    \"FMEA\",\n    \"SolidWorks\",\n    \"MATLAB\",\n    \"ANSYS\",\n    \"Takım Çalışması\",\n    \"DİL BİLGİSİ\",\n    \"Profil\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Turkish\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"C2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"İstanbul, Türkiye\",\n      \"degree\": \"Lise\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"09/2015\",\n      \"endDate\": \"06/2019\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Anadolu Lisesi\",\n      \"degree\": \"Lise\",\n      \"major\": \"09/2010 / 06/2014\",\n      \"startDate\": \"09/2010\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2026-05\",\n      \"endDate\": \"2026-05\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2023-03\",\n      \"endDate\": \"2026-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"2022-09\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.97,
+    "education": 2.18,
+    "work": 3.89,
+    "total": 9.040000000000001
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1256,
+        "generated": 235,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1354,
+        "generated": 166,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1301,
+        "generated": 343,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

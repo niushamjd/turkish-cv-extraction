@@ -1,0 +1,225 @@
+{
+  "id": "cv_00_01896",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ECE ÜNAL",
+        "email": "eunal@gmail.com",
+        "phone": "+90 545 461 58 77",
+        "currentLocation": "Keçiören / Ankara",
+        "headline": "Hakkımda",
+        "links": [
+          "https://www.linkedin.com/in/eceunal"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Maliyet Muhasebesi",
+        "Fizibilite ve Finansal Modelleme",
+        "Muhasebe Uzmanı"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Almanca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "ECE ÜNAL",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilgisi",
+          "startDate": "2010-09",
+          "endDate": "2014-06",
+          "gpa": "2.61",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Maliye (Lisans)",
+          "major": "Maliye",
+          "startDate": "2010-09",
+          "endDate": "2014-06",
+          "gpa": "2.61",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "KPMG Türkiye, İzmir",
+          "degree": "PhD",
+          "major": "Finans",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ford Otosan, İstanbul",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2022-08",
+          "endDate": "2024-04",
+          "location": "İstanbul",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "KPMG Türkiye, İzmir",
+          "position": "Finans Müdürü",
+          "startDate": "2017-08",
+          "endDate": "2020-04",
+          "location": "İzmir",
+          "descriptionLines": [
+            15,
+            18
+          ]
+        },
+        {
+          "company": "Garanti BBVA, İzmir",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            23,
+            24
+          ]
+        },
+        {
+          "company": "İş Bankası, Kocaeli",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2014-10",
+          "endDate": "2016-02",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            34,
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ECE ÜNAL\",\n    \"email\": \"eunal@gmail.com\",\n    \"phone\": \"+90 545 461 58 77\",\n    \"currentLocation\": \"Keçiören / Ankara\",\n    \"headline\": \"Hakkımda\",\n    \"links\": [\n      \"https://www.linkedin.com/in/eceunal\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Maliyet Muhasebesi\",\n    \"Fizibilite ve Finansal Modelleme\",\n    \"Muhasebe Uzmanı\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"ECE ÜNAL\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilgisi\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"2.61\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Maliye (Lisans)\",\n      \"major\": \"Maliye\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"2.61\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"KPMG Türkiye, İzmir\",\n      \"degree\": \"PhD\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ford Otosan, İstanbul\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2022-08\",\n      \"endDate\": \"2024-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [16, 18]\n    },\n    {\n      \"company\": \"KPMG Türkiye, İzmir\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2017-08\",\n      \"endDate\": \"2020-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [15, 18]\n    },\n    {\n      \"company\": \"Garanti BBVA, İzmir\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [23, 24]\n    },\n    {\n      \"company\": \"İş Bankası, Kocaeli\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2014-10\",\n      \"endDate\": \"2016-02\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [34, 38]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.44,
+    "education": 8.58,
+    "work": 3.68,
+    "total": 14.7
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1283,
+        "generated": 202,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1381,
+        "generated": 789,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1328,
+        "generated": 324,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

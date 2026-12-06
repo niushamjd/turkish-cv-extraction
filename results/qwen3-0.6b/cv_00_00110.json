@@ -1,0 +1,130 @@
+{
+  "id": "cv_00_00110",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Karaca",
+        "email": "begumkaraca86@gmail.com",
+        "phone": "+905356652520",
+        "currentLocation": "Beşiktaş / İstanbul",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/begumkaraca"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": " Yüksek Lisans",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2021-05",
+          "endDate": "2023-04",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Çukurova Üniversitesi",
+          "degree": " Lisans",
+          "major": "Kamu Yönetimi",
+          "startDate": "2017-05",
+          "endDate": "2021-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Şimşek Fen Lisesi",
+          "degree": "",
+          "major": "BİLGİSAYAR BİLGİSİ",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "İş Hukuku, Performans Yönetimi, Yetkinlik Bazlı Mülakat, LinkedIn Recruiter, Eğitim ve Gelişim, Takım",
+          "startDate": "2021-03",
+          "endDate": "2023-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kocluk Sertifikası (ICF)",
+          "position": "",
+          "startDate": "2021-03",
+          "endDate": "2023-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Begüm Karaca\",\n    \"email\": \"begumkaraca86@gmail.com\",\n    \"phone\": \"+905356652520\",\n    \"currentLocation\": \"Beşiktaş / İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/begumkaraca\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \" Yüksek Lisans\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2021-05\",\n      \"endDate\": \"2023-04\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Çukurova Üniversitesi\",\n      \"degree\": \" Lisans\",\n      \"major\": \"Kamu Yönetimi\",\n      \"startDate\": \"2017-05\",\n      \"endDate\": \"2021-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Şimşek Fen Lisesi\",\n      \"degree\": \"\",\n      \"major\": \"BİLGİSAYAR BİLGİSİ\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İş Hukuku, Performans Yönetimi, Yetkinlik Bazlı Mülakat, LinkedIn Recruiter, Eğitim ve Gelişim, Takım\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2023-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kocluk Sertifikası (ICF)\",\n      \"position\": \"\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2023-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 1.63,
+    "education": 2.59,
+    "work": 2.97,
+    "total": 7.1899999999999995
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1097,
+        "generated": 125,
+        "peak_memory_gb": 1.98,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1195,
+        "generated": 221,
+        "peak_memory_gb": 1.98,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1142,
+        "generated": 263,
+        "peak_memory_gb": 1.98,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

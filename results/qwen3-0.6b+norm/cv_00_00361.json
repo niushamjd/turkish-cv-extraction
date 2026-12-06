@@ -1,0 +1,188 @@
+{
+  "id": "cv_00_00361",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ÇAĞLA TEKİN",
+        "email": "ctekin@gmail.com",
+        "phone": "+90 (546) 495 1952",
+        "currentLocation": "",
+        "headline": "Proje Mühendisi",
+        "links": [
+          "www.linkedin.com/in/caglatekin"
+        ]
+      },
+      "skills": [
+        "SAP PP",
+        "CATIA",
+        "Minitab",
+        "5S",
+        "Lean Manufacturing",
+        "Six Sigma"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2002-08",
+          "endDate": "2006",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2004-04",
+          "endDate": "2004",
+          "gpa": "85/100",
+          "location": "Antalya"
+        },
+        {
+          "school": "Bosch Türkiye",
+          "degree": "Bachelor",
+          "major": "Ar-Ge Takım Lideri",
+          "startDate": "2013-06",
+          "endDate": "2016",
+          "gpa": "85/100",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Aselsan – Kocaeli",
+          "degree": "Bachelor",
+          "major": "Üretim Müdürü",
+          "startDate": "2010-06",
+          "endDate": "2012",
+          "gpa": "85/100",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Kariyer Hedefi",
+          "degree": "",
+          "major": "",
+          "startDate": "2018",
+          "endDate": "2021",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "CTEkin",
+          "position": "Proje Mühendisi",
+          "startDate": "2018-01",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "BSH Türkiye",
+          "position": "Fabrika Müdürü",
+          "startDate": "2016-01",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Bosch Türkiye",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2013-01",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2010-01",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kordsa",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2006-01",
+          "endDate": "2010",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Arçelik",
+          "position": "Kalite Mühendisi",
+          "startDate": "2004-01",
+          "endDate": "2004",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Arçelik",
+          "position": "Üretim Stajyeri",
+          "startDate": "2005-01",
+          "endDate": "2005",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Üretim Stajyeri",
+          "startDate": "2002-01",
+          "endDate": "2006",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ÇAĞLA TEKİN\",\n    \"email\": \"ctekin@gmail.com\",\n    \"phone\": \"+90 (546) 495 1952\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Proje Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/caglatekin\"\n    ]\n  },\n  \"skills\": [\n    \"SAP PP\",\n    \"CATIA\",\n    \"Minitab\",\n    \"5S\",\n    \"Lean Manufacturing\",\n    \"Six Sigma\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2002-08\",\n      \"endDate\": \"2006\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2004-04\",\n      \"endDate\": \"2004\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Bosch Türkiye\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2013-06\",\n      \"endDate\": \"2016\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Aselsan – Kocaeli\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Üretim Müdürü\",\n      \"startDate\": \"2010-06\",\n      \"endDate\": \"2012\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Kariyer Hedefi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2021\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"CTEkin\",\n      \"position\": \"Proje Mühendisi\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2010-01\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2006-01\",\n      \"endDate\": \"2010\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2004-01\",\n      \"endDate\": \"2004\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2005-01\",\n      \"endDate\": \"2005\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2002-01\",\n      \"endDate\": \"2006\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.07,
+    "education": 4.54,
+    "work": 5.47,
+    "total": 12.08
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1243,
+        "generated": 161,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1341,
+        "generated": 404,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1288,
+        "generated": 493,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

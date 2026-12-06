@@ -1,0 +1,150 @@
+{
+  "id": "cv_00_01032",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gökhan Aslan",
+        "email": "gokhan.aslan46@gmail.com",
+        "phone": "+90 533 440 86 65",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Veri Analisti",
+        "links": [
+          "linkedin.com/in/gokhanaslan",
+          "github.com/ayse"
+        ]
+      },
+      "skills": [
+        "R",
+        "Excel",
+        "Python",
+        "TensorFlow",
+        "Power BI",
+        "Makine Öğrenmesi",
+        "Hadoop",
+        "Liderlik",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Sertifika",
+          "level": "TensorFlow Developer Certificate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Lisans – Ekonometri",
+          "major": "",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "10/2026",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Veri Mühendisi",
+          "startDate": "10/2023",
+          "endDate": "03/2025",
+          "location": "",
+          "descriptionLines": [
+            12,
+            17
+          ]
+        },
+        {
+          "company": "Migros",
+          "position": "Veri Mühendisi",
+          "startDate": "10/2020",
+          "endDate": "04/2023",
+          "location": "",
+          "descriptionLines": [
+            11,
+            14
+          ]
+        },
+        {
+          "company": "Yapı Kredi",
+          "position": "Veri Mühendisi",
+          "startDate": "12/2020",
+          "endDate": "04/2023",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Akbank",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "06/2019",
+          "endDate": "08/2019",
+          "location": "",
+          "descriptionLines": [
+            19,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gökhan Aslan\",\n    \"email\": \"gokhan.aslan46@gmail.com\",\n    \"phone\": \"+90 533 440 86 65\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": [\n      \"linkedin.com/in/gokhanaslan\",\n      \"github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"R\",\n    \"Excel\",\n    \"Python\",\n    \"TensorFlow\",\n    \"Power BI\",\n    \"Makine Öğrenmesi\",\n    \"Hadoop\",\n    \"Liderlik\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Sertifika\",\n      \"level\": \"TensorFlow Developer Certificate\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Lisans – Ekonometri\",\n      \"major\": \"\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"10/2026\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [16, 18]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"10/2023\",\n      \"endDate\": \"03/2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [12, 17]\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"10/2020\",\n      \"endDate\": \"04/2023\",\n      \"location\": \"\",\n      \"descriptionLines\": [11, 14]\n    },\n    {\n      \"company\": \"Yapı Kredi\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"12/2020\",\n      \"endDate\": \"04/2023\",\n      \"location\": \"\",\n      \"descriptionLines\": [10, 11]\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"06/2019\",\n      \"endDate\": \"08/2019\",\n      \"location\": \"\",\n      \"descriptionLines\": [19, 22]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.63,
+    "education": 1.3,
+    "work": 4.1,
+    "total": 8.03
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1227,
+        "generated": 219,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1325,
+        "generated": 84,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1272,
+        "generated": 365,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

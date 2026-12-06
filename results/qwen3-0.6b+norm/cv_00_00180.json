@@ -1,0 +1,134 @@
+{
+  "id": "cv_00_00180",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ismail Çakır",
+        "email": "ismailcakir97@outlook.com",
+        "phone": "+90 543 461 77 83",
+        "currentLocation": "Kocaeli, Türkiye",
+        "headline": "Senior Backend Developer",
+        "links": [
+          "https://linkedin.com/in/ayseyilmaz",
+          "https://github.com/ayse"
+        ]
+      },
+      "skills": [
+        "JavaScript",
+        ".NET Core",
+        "Python",
+        "AWS",
+        "Agile/Scrum",
+        "Performans iyileştirme",
+        "Frontend Geliştirme",
+        "Dil Bilgisi",
+        "Ödeme sistemleri entegrasyonu",
+        "Kod inceleme",
+        "Mentorluk"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji, Ankara",
+          "position": "Senior Backend Developer",
+          "startDate": "2025",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti, Antalya",
+          "position": "Backend Developer",
+          "startDate": "10/2023 – 9/2025",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan, Antalya",
+          "position": "Stajyer",
+          "startDate": "7/2020 – 9/2020",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan, Antalya",
+          "position": "Stajyer",
+          "startDate": "6/2021 – 7/2021",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Getir, İstanbul",
+          "position": "Yazılım Stajyeri",
+          "startDate": "6/2021 – 7/2021",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ismail Çakır\",\n    \"email\": \"ismailcakir97@outlook.com\",\n    \"phone\": \"+90 543 461 77 83\",\n    \"currentLocation\": \"Kocaeli, Türkiye\",\n    \"headline\": \"Senior Backend Developer\",\n    \"links\": [\n      \"https://linkedin.com/in/ayseyilmaz\",\n      \"https://github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"JavaScript\",\n    \".NET Core\",\n    \"Python\",\n    \"AWS\",\n    \"Agile/Scrum\",\n    \"Performans iyileştirme\",\n    \"Frontend Geliştirme\",\n    \"Dil Bilgisi\",\n    \"Ödeme sistemleri entegrasyonu\",\n    \"Kod inceleme\",\n    \"Mentorluk\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Lisans – Bilgisayar Mühendisliği\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji, Ankara\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"12/2025 – Hâlen\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti, Antalya\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"10/2023 – 9/2025\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan, Antalya\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"7/2020 – 9/2020\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan, Antalya\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"6/2021 – 7/2021\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Getir, İstanbul\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"6/2021 – 7/2021\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.79,
+    "education": 1.5,
+    "work": 3.92,
+    "total": 8.21
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1383,
+        "generated": 231,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1481,
+        "generated": 96,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1428,
+        "generated": 340,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "id": "cv_00_01985",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "CANSU KEMAL",
+        "email": "cansu.unal42@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Ankara",
+        "headline": "Veri Bilimci",
+        "links": [
+          "github.com/cansuunal",
+          "linkedin.com/in/cansuunal"
+        ]
+      },
+      "skills": [
+        "Hadoop",
+        "SQL",
+        "PyTorch",
+        "Power BI",
+        "Looker",
+        "Diller",
+        "İngilizce",
+        "Makine Öğrenmesi Mühendisi",
+        "Stajyer Veri Analisti",
+        "Hepsiburada"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2015-07",
+          "endDate": "2020-05",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Hobiler",
+          "degree": "",
+          "major": "",
+          "startDate": "2021-03",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Yüzme",
+          "degree": "",
+          "major": "",
+          "startDate": "2020-05",
+          "endDate": "2021-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kitap okumak",
+          "degree": "",
+          "major": "",
+          "startDate": "2021-03",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Seyahat",
+          "degree": "",
+          "major": "",
+          "startDate": "2021-03",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İş Tecrübesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Makine Öğrenmesi Mühendisi",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "BECERILER",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hadoop",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "SQL",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "PyTorch",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Power BI",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İstatistiksel Modelleme",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Spark",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Looker",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Diller",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İngilizce",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hobiler",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Yüzme",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kitap okumak",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Seyahat",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İş Tecrübesi",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Makine Öğrenmesi Mühendisi",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "BECERILER",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hadoop",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "SQL",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "PyTorch",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Power BI",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İstatistiksel Modelleme",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Spark",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Looker",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Diller",
+          "degree": "",
+          "major": "",
+          "startDate": "2022-05",
+          "endDate": "2022-05",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Beceriler",
+          "position": "Hobiler",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2019 / 2019",
+          "endDate": "2019 / 2019",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "BBVA",
+          "position": "Garanti BBVA",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hadoop",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SQL",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "PyTorch",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Power BI",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Looker",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Spark",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hadoop",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SQL",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SQL",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SQL",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "SQL",
+          "position": "Veri Bilimci",
+          "startDate": "2022 / Present",
+          "endDate": "2022 / Present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"CANSU KEMAL\",\n    \"email\": \"cansu.unal42@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Bilimci\",\n    \"links\": [\n      \"github.com/cansuunal\",\n      \"linkedin.com/in/cansuunal\"\n    ]\n  },\n  \"skills\": [\n    \"Hadoop\",\n    \"SQL\",\n    \"PyTorch\",\n    \"Power BI\",\n    \"Looker\",\n    \"Diller\",\n    \"İngilizce\",\n    \"Makine Öğrenmesi Mühendisi\",\n    \"Stajyer Veri Analisti\",\n    \"Hepsiburada\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2020-05\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Hobiler\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yüzme\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2020-05\",\n      \"endDate\": \"2021-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kitap okumak\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Seyahat\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İş Tecrübesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Makine Öğrenmesi Mühendisi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"BECERILER\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hadoop\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"SQL\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"PyTorch\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Power BI\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İstatistiksel Modelleme\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Spark\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Looker\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Diller\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İngilizce\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hobiler\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yüzme\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kitap okumak\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Seyahat\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İş Tecrübesi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Makine Öğrenmesi Mühendisi\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"BECERILER\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hadoop\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"SQL\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"PyTorch\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Power BI\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İstatistiksel Modelleme\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Spark\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Looker\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Diller\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2022-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Beceriler\",\n      \"position\": \"Hobiler\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2019 / 2019\",\n      \"endDate\": \"2019 / 2019\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BBVA\",\n      \"position\": \"Garanti BBVA\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hadoop\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SQL\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"PyTorch\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Power BI\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Looker\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Spark\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hadoop\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SQL\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SQL\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SQL\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"SQL\",\n      \"position\": \"Veri Bilimci\",\n      \"startDate\": \"2022 / Present\",\n      \"endDate\": \"2022 / Present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.52,
+    "education": 21.26,
+    "work": 8.84,
+    "total": 32.620000000000005
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1147,
+        "generated": 218,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1245,
+        "generated": 1989,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1192,
+        "generated": 840,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

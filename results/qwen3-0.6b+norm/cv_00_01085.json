@@ -1,0 +1,130 @@
+{
+  "id": "cv_00_01085",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer GÜNDOĞDU",
+        "email": "omergundogdu@hotmail.com",
+        "phone": "+90 538 409 5652",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/omergundogdu"
+        ]
+      },
+      "skills": [
+        "SAP FI",
+        "Bütçeleme",
+        "Logo Tiger",
+        "SQL",
+        "Bloomberg",
+        "Proje Yönetimi",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi – Ankara",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2019-01",
+          "endDate": "2023",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Eskişehir Fen Lisesi – Eskişehir",
+          "degree": "HighSchool",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2019",
+          "endDate": "",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Devam ediyor İş Bankası",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2025-04",
+          "endDate": "2025-04",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Eskişehir Fen Lisesi – Eskişehir",
+          "position": "Lise",
+          "startDate": "2019-01",
+          "endDate": "2019-01",
+          "location": "Eskişehir",
+          "descriptionLines": []
+        },
+        {
+          "company": "İşletme",
+          "position": "Lisans – İşletme",
+          "startDate": "2019-01",
+          "endDate": "2019-01",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ankara Üniversitesi – Ankara",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2023-01",
+          "endDate": "2024-01",
+          "location": "Ankara",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ömer GÜNDOĞDU\",\n    \"email\": \"omergundogdu@hotmail.com\",\n    \"phone\": \"+90 538 409 5652\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/omergundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"SAP FI\",\n    \"Bütçeleme\",\n    \"Logo Tiger\",\n    \"SQL\",\n    \"Bloomberg\",\n    \"Proje Yönetimi\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi – Ankara\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2023\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Eskişehir Fen Lisesi – Eskişehir\",\n      \"degree\": \"Lise\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Devam ediyor İş Bankası\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2025-04\",\n      \"endDate\": \"2025-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Eskişehir Fen Lisesi – Eskişehir\",\n      \"position\": \"Lise\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2019-01\",\n      \"location\": \"Eskişehir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İşletme\",\n      \"position\": \"Lisans – İşletme\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2019-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ankara Üniversitesi – Ankara\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.14,
+    "education": 1.85,
+    "work": 3.09,
+    "total": 7.08
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 769,
+        "generated": 176,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 867,
+        "generated": 159,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 814,
+        "generated": 291,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "cv_00_01990",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "MERVE DENİZ SARI",
+        "email": "msari@gmail.com",
+        "phone": "",
+        "currentLocation": "",
+        "headline": "Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte değerlendirmeyi hedefliyorum.",
+        "links": [
+          "https://logo.clearbit.com/merve-deniz-sari",
+          "https://logo.clearbit.com/merve-deniz-sari"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "REST API",
+        "Kafka",
+        "AWS",
+        "Git",
+        "Jira",
+        "Redis",
+        "Linux",
+        "C#",
+        "AWS",
+        "Proje Yönetimi",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        },
+        {
+          "language": "Almanca",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi, İstanbul",
+          "degree": "Lisans",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2003-04",
+          "endDate": "2008-03",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi, İstanbul",
+          "degree": "Lisans",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2003-04",
+          "endDate": "2008-03",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Atatürk Koleji, Kocaeli",
+          "degree": "Haziran",
+          "major": "",
+          "startDate": "2003-05",
+          "endDate": "",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Logo Yazılım, Bursa",
+          "position": "Senior Backend Developer",
+          "startDate": "2018-03",
+          "endDate": "2019-05",
+          "location": "",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Logo Yazılım, İstanbul",
+          "position": "Yazılım Mimari",
+          "startDate": "2016-02",
+          "endDate": "2017-09",
+          "location": "",
+          "descriptionLines": [
+            17,
+            18
+          ]
+        },
+        {
+          "company": "Mobven, Ankara",
+          "position": "Takım Lideri",
+          "startDate": "2013-02",
+          "endDate": "2016-05",
+          "location": "",
+          "descriptionLines": [
+            19,
+            21
+          ]
+        },
+        {
+          "company": "Mobven, Ankara",
+          "position": "Junior Yazılım Mühendisi",
+          "startDate": "2011-06",
+          "endDate": "2013-05",
+          "location": "",
+          "descriptionLines": [
+            22,
+            23
+          ]
+        },
+        {
+          "company": "Logo Yazılım, İzmir",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2007-04",
+          "endDate": "2007-12",
+          "location": "",
+          "descriptionLines": [
+            34,
+            35
+          ]
+        },
+        {
+          "company": "Logo Yazılım, İstanbul",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2008-05",
+          "endDate": "2011-05",
+          "location": "",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"MERVE DENİZ SARI\",\n    \"email\": \"msari@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte değerlendirmeyi hedefliyorum.\",\n    \"links\": [\n      \"https://logo.clearbit.com/merve-deniz-sari\",\n      \"https://logo.clearbit.com/merve-deniz-sari\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"REST API\",\n    \"Kafka\",\n    \"AWS\",\n    \"Git\",\n    \"Jira\",\n    \"Redis\",\n    \"Linux\",\n    \"C#\",\n    \"AWS\",\n    \"Proje Yönetimi\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi, İstanbul\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2003-04\",\n      \"endDate\": \"2008-03\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi, İstanbul\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2003-04\",\n      \"endDate\": \"2008-03\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Atatürk Koleji, Kocaeli\",\n      \"degree\": \"Haziran\",\n      \"major\": \"\",\n      \"startDate\": \"2003-05\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Logo Yazılım, Bursa\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2018-03\",\n      \"endDate\": \"2019-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [16, 18]\n    },\n    {\n      \"company\": \"Logo Yazılım, İstanbul\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2016-02\",\n      \"endDate\": \"2017-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [17, 18]\n    },\n    {\n      \"company\": \"Mobven, Ankara\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2013-02\",\n      \"endDate\": \"2016-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [19, 21]\n    },\n    {\n      \"company\": \"Mobven, Ankara\",\n      \"position\": \"Junior Yazılım Mühendisi\",\n      \"startDate\": \"2011-06\",\n      \"endDate\": \"2013-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [22, 23]\n    },\n    {\n      \"company\": \"Logo Yazılım, İzmir\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2007-04\",\n      \"endDate\": \"2007-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [34, 35]\n    },\n    {\n      \"company\": \"Logo Yazılım, İstanbul\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2008-05\",\n      \"endDate\": \"2011-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [30, 31]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.03,
+    "education": 3.0,
+    "work": 5.02,
+    "total": 11.049999999999999
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1380,
+        "generated": 255,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1478,
+        "generated": 245,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1425,
+        "generated": 448,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

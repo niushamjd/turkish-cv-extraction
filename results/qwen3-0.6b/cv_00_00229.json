@@ -1,0 +1,102 @@
+{
+  "id": "cv_00_00229",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Koç",
+        "email": "tugbakoc@hotmail.com",
+        "phone": "+90 532 173 43 16",
+        "currentLocation": "Üsküdar / İstanbul",
+        "headline": "Marka Yöneticisi",
+        "links": [
+          "linkedin.com/in/tugbakoc",
+          "https://www.linkedin.com/in/tugbakoc"
+        ]
+      },
+      "skills": [
+        "Adobe Photoshop",
+        "HubSpot",
+        "Google Analytics",
+        "Meta Ads",
+        "Excel",
+        "Zaman Yönetimi",
+        "İngilizce - İleri",
+        "Japonca - Çok İyi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Japonca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Lisans – İşletme",
+          "major": "İşletme",
+          "startDate": "2022",
+          "endDate": "2026",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Koç\",\n    \"email\": \"tugbakoc@hotmail.com\",\n    \"phone\": \"+90 532 173 43 16\",\n    \"currentLocation\": \"Üsküdar / İstanbul\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": [\n      \"linkedin.com/in/tugbakoc\",\n      \"https://www.linkedin.com/in/tugbakoc\"\n    ]\n  },\n  \"skills\": [\n    \"Adobe Photoshop\",\n    \"HubSpot\",\n    \"Google Analytics\",\n    \"Meta Ads\",\n    \"Excel\",\n    \"Zaman Yönetimi\",\n    \"İngilizce - İleri\",\n    \"Japonca - Çok İyi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Lisans – İşletme\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.5,
+    "education": 1.19,
+    "work": 0.86,
+    "total": 4.55
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1033,
+        "generated": 220,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1131,
+        "generated": 81,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1078,
+        "generated": 50,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

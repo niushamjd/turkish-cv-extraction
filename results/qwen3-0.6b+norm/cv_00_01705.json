@@ -1,0 +1,165 @@
+{
+  "id": "cv_00_01705",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Halil Can Yılmaz",
+        "email": "halil.yilmaz90@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "İstanbul",
+        "headline": "Finans ve muhasebe alanında 7 yıldır çalışıyorum.",
+        "links": [
+          "linkedin.com/in/ayseyilmaz",
+          "github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "Power BI",
+        "Bloomberg",
+        "SAP FI",
+        "Excel",
+        "UFRS",
+        "Netsis",
+        "SMMM Ruhsatı",
+        "CFA Level I",
+        "Logo Tiger",
+        "Nakit Akış Yönetimi",
+        "Etkili İletişim",
+        "Microsoft Office",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2015-01",
+          "endDate": "2019-01",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "İktisat (Lisans)",
+          "degree": "Bachelor",
+          "major": "İktisat",
+          "startDate": "2021-05",
+          "endDate": "2023-05",
+          "gpa": "3.65/4.00",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Master",
+          "major": "Finans (Yüksek Lisans)",
+          "startDate": "2015-01",
+          "endDate": "2019-01",
+          "gpa": "2.44",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İş Bankası – İstanbul",
+          "position": "Finans Müdürü",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Tüpraş – İzmir",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sabancı Holding – İzmir",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2018",
+          "endDate": "2018",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "PwC Türkiye – Kocaeli",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2018",
+          "endDate": "2018",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Anadolu Efes – Kocaeli",
+          "position": "Finans Stajyeri",
+          "startDate": "2015",
+          "endDate": "2019",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yıldız Teknik Üniversitesi",
+          "position": "Finans (Yüksek Lisans)",
+          "startDate": "2015",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Halil Can Yılmaz\",\n    \"email\": \"halil.yilmaz90@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Finans ve muhasebe alanında 7 yıldır çalışıyorum.\",\n    \"links\": [\n      \"linkedin.com/in/ayseyilmaz\",\n      \"github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\",\n    \"Power BI\",\n    \"Bloomberg\",\n    \"SAP FI\",\n    \"Excel\",\n    \"UFRS\",\n    \"Netsis\",\n    \"SMMM Ruhsatı\",\n    \"CFA Level I\",\n    \"Logo Tiger\",\n    \"Nakit Akış Yönetimi\",\n    \"Etkili İletişim\",\n    \"Microsoft Office\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2019-01\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"İktisat (Lisans)\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İktisat\",\n      \"startDate\": \"2021-05\",\n      \"endDate\": \"2023-05\",\n      \"gpa\": \"3.65/4.00\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Finans (Yüksek Lisans)\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2019-01\",\n      \"gpa\": \"2.44\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"İş Bankası – İstanbul\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Tüpraş – İzmir\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sabancı Holding – İzmir\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2018\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"PwC Türkiye – Kocaeli\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2018\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Anadolu Efes – Kocaeli\",\n      \"position\": \"Finans Stajyeri\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2019\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yıldız Teknik Üniversitesi\",\n      \"position\": \"Finans (Yüksek Lisans)\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.01,
+    "education": 3.2,
+    "work": 4.43,
+    "total": 10.64
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1321,
+        "generated": 252,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1419,
+        "generated": 270,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1366,
+        "generated": 395,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

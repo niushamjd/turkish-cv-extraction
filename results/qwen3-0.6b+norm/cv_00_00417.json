@@ -1,0 +1,128 @@
+{
+  "id": "cv_00_00417",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Naz Özkan",
+        "email": "berk.ozkan52@gmail.com",
+        "phone": "+90 532 147 19 63",
+        "currentLocation": "Antalya",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": [
+          "https://berk.ozkan52@gmail.com",
+          "https://berk.ozkan52.com"
+        ]
+      },
+      "skills": [
+        "BİLGİSAYAR BİLGİSİ",
+        "İşe Alım",
+        "Eğitim ve Gelişim",
+        "Yetkinlik Bazlı Mülakat",
+        "Performans Yönetimi",
+        "İş Hukuku",
+        "Excel",
+        "Bordro",
+        "SAP HR",
+        "LinkedIn Recruiter",
+        "Liderlik",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2022",
+          "endDate": "",
+          "gpa": "75/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "2023 / Halen Uludağ Üniversitesi – Bursa",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2023",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Berk.ozkan52@gmail.com",
+          "position": "Stajyer",
+          "startDate": "2025",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "BİM – İzmir",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2025",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Türk Hava Yolları – İstanbul",
+          "position": "Stajyer",
+          "startDate": "2026",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Berk Naz Özkan\",\n    \"email\": \"berk.ozkan52@gmail.com\",\n    \"phone\": \"+90 532 147 19 63\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"https://berk.ozkan52@gmail.com\",\n      \"https://berk.ozkan52.com\"\n    ]\n  },\n  \"skills\": [\n    \"BİLGİSAYAR BİLGİSİ\",\n    \"İşe Alım\",\n    \"Eğitim ve Gelişim\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"Performans Yönetimi\",\n    \"İş Hukuku\",\n    \"Excel\",\n    \"Bordro\",\n    \"SAP HR\",\n    \"LinkedIn Recruiter\",\n    \"Liderlik\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"\",\n      \"gpa\": \"75/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"2023 / Halen Uludağ Üniversitesi – Bursa\",\n      \"degree\": \"Lisans\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Berk.ozkan52@gmail.com\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BİM – İzmir\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Türk Hava Yolları – İstanbul\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.88,
+    "education": 2.11,
+    "work": 2.39,
+    "total": 7.38
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 932,
+        "generated": 251,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1030,
+        "generated": 158,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 977,
+        "generated": 194,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

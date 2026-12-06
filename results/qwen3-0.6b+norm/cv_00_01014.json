@@ -1,0 +1,106 @@
+{
+  "id": "cv_00_01014",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "FATMA UZUN",
+        "email": "fatmauzun@gmail.com",
+        "phone": "+90 5338876614",
+        "currentLocation": "Sarıyer, İstanbul",
+        "headline": "Profesyonel Deneyim",
+        "links": [
+          "https://www.linkedin.com/in/fatmauzun"
+        ]
+      },
+      "skills": [
+        "Adobe Photoshop",
+        "Google Analytics",
+        "HubSpot",
+        "Canva",
+        "E-posta Pazarlaması",
+        "Excel",
+        "Meta Ads",
+        "Google Ads",
+        "İçerik Pazarlaması",
+        "Marka Yönetimi",
+        "Hootsuite",
+        "CRM"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi Teknik Bilimler Meslek Yüksekokulu, Ankara",
+          "degree": "Associate",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2023-09",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Holding",
+          "position": "İçerik Editörü",
+          "startDate": "2025-09",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"FATMA UZUN\",\n    \"email\": \"fatmauzun@gmail.com\",\n    \"phone\": \"+90 5338876614\",\n    \"currentLocation\": \"Sarıyer, İstanbul\",\n    \"headline\": \"Profesyonel Deneyim\",\n    \"links\": [\n      \"https://www.linkedin.com/in/fatmauzun\"\n    ]\n  },\n  \"skills\": [\n    \"Adobe Photoshop\",\n    \"Google Analytics\",\n    \"HubSpot\",\n    \"Canva\",\n    \"E-posta Pazarlaması\",\n    \"Excel\",\n    \"Meta Ads\",\n    \"Google Ads\",\n    \"İçerik Pazarlaması\",\n    \"Marka Yönetimi\",\n    \"Hootsuite\",\n    \"CRM\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi Teknik Bilimler Meslek Yüksekokulu, Ankara\",\n      \"degree\": \"Önlisans\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.67,
+    "education": 1.47,
+    "work": 1.11,
+    "total": 5.25
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 854,
+        "generated": 235,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 952,
+        "generated": 111,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 899,
+        "generated": 75,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

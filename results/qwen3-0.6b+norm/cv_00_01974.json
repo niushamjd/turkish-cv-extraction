@@ -1,0 +1,131 @@
+{
+  "id": "cv_00_01974",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "HALİL ÖZDEMİR",
+        "email": "halil_ozdemir@yandex.com",
+        "phone": "+90 5389919460",
+        "currentLocation": "İstanbul",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.kariyer.net",
+          "https://www.kariyer.net"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "Bordro",
+        "SAP HR",
+        "LinkedIn Recruiter",
+        "Workday",
+        "Mülakat Teknikleri",
+        "Dil Bilgisi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2017-05",
+          "endDate": "2017-05",
+          "gpa": "3.45/4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "2005-09",
+          "endDate": "2009-09",
+          "gpa": "2.67/4.00",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Kariyer.net",
+          "position": "Stajyer",
+          "startDate": "Eylül 2017 – Mayıs 2020",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "Eylül 2013 – Temmuz 2014",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "Eylül 2012 – Eylül 2013",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "Eylül 2009 – Eylül 2012",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"HALİL ÖZDEMİR\",\n    \"email\": \"halil_ozdemir@yandex.com\",\n    \"phone\": \"+90 5389919460\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.kariyer.net\",\n      \"https://www.kariyer.net\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Bordro\",\n    \"SAP HR\",\n    \"LinkedIn Recruiter\",\n    \"Workday\",\n    \"Mülakat Teknikleri\",\n    \"Dil Bilgisi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2017-05\",\n      \"endDate\": \"2017-05\",\n      \"gpa\": \"3.45/4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-09\",\n      \"gpa\": \"2.67/4.00\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"Eylül 2017 – Mayıs 2020\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"Eylül 2013 – Temmuz 2014\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"Eylül 2012 – Eylül 2013\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"Eylül 2009 – Eylül 2012\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.28,
+    "education": 2.39,
+    "work": 3.18,
+    "total": 7.85
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1175,
+        "generated": 190,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1273,
+        "generated": 198,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1220,
+        "generated": 280,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

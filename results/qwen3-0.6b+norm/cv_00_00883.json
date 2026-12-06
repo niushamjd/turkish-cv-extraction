@@ -1,0 +1,173 @@
+{
+  "id": "cv_00_00883",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "SILA YILDIZ",
+        "email": "silayildiz85@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Mersin, Türkiye",
+        "headline": "Dijital pazarlama Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/sila-yildiz",
+          "https://www.de facto.com"
+        ]
+      },
+      "skills": [
+        "Google Analytics",
+        "E-posta Pazarlaması",
+        "CRM",
+        "Marka Yönetimi",
+        "Excel",
+        "Google Ads",
+        "SEO",
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "Meta Ads",
+        "Canva",
+        "Hootsuite"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Almanca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "SILA YILDIZ",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2017",
+          "gpa": "90/100",
+          "location": "Mersin, Türkiye"
+        },
+        {
+          "school": "İstanbul Teknik Üniversitesi – Lisans – Halkla İlişkiler ve Tanıtım",
+          "degree": "Bachelor",
+          "major": "Halkla İlişkiler ve Tanıtım",
+          "startDate": "2013-09",
+          "endDate": "2017",
+          "gpa": "90/100",
+          "location": "İstanbul"
+        },
+        {
+          "school": "DeFacto",
+          "degree": "Master",
+          "major": "Dijital Pazarlama",
+          "startDate": "2017-12",
+          "endDate": "2021-05",
+          "gpa": "85/100",
+          "location": "DeFacto"
+        },
+        {
+          "school": "Medianova",
+          "degree": "Stajyer",
+          "major": "Stajyer",
+          "startDate": "2016-07",
+          "endDate": "2016-08",
+          "gpa": "",
+          "location": "Medianova"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Müdürü | DeFacto 11/2025 — Günümüz",
+          "startDate": "2025-11",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Koton",
+          "position": "Kıdemli Marka Yöneticisi | Koton 04/2024 — 11/2025",
+          "startDate": "2024-04",
+          "endDate": "2025-11",
+          "location": "",
+          "descriptionLines": [
+            12,
+            13
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Müdürü | DeFacto 10/2021 — 03/2024",
+          "startDate": "2021-10",
+          "endDate": "2024-03",
+          "location": "",
+          "descriptionLines": [
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Stajyer | Medianova 07/2016 — 08/2016",
+          "startDate": "2016-07",
+          "endDate": "2016-08",
+          "location": "",
+          "descriptionLines": [
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"SILA YILDIZ\",\n    \"email\": \"silayildiz85@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Mersin, Türkiye\",\n    \"headline\": \"Dijital pazarlama Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/sila-yildiz\",\n      \"https://www.de facto.com\"\n    ]\n  },\n  \"skills\": [\n    \"Google Analytics\",\n    \"E-posta Pazarlaması\",\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Excel\",\n    \"Google Ads\",\n    \"SEO\",\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"Meta Ads\",\n    \"Canva\",\n    \"Hootsuite\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"SILA YILDIZ\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017\",\n      \"gpa\": \"90/100\",\n      \"location\": \"Mersin, Türkiye\"\n    },\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi – Lisans – Halkla İlişkiler ve Tanıtım\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Halkla İlişkiler ve Tanıtım\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017\",\n      \"gpa\": \"90/100\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"DeFacto\",\n      \"degree\": \"Master\",\n      \"major\": \"Dijital Pazarlama\",\n      \"startDate\": \"12/2017\",\n      \"endDate\": \"5/2021\",\n      \"gpa\": \"85/100\",\n      \"location\": \"DeFacto\"\n    },\n    {\n      \"school\": \"Medianova\",\n      \"degree\": \"Stajyer\",\n      \"major\": \"Stajyer\",\n      \"startDate\": \"07/2016\",\n      \"endDate\": \"08/2016\",\n      \"gpa\": \"\",\n      \"location\": \"Medianova\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Müdürü | DeFacto 11/2025 — Günümüz\",\n      \"startDate\": \"11/2025\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [10, 11]\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Kıdemli Marka Yöneticisi | Koton 04/2024 — 11/2025\",\n      \"startDate\": \"04/2024\",\n      \"endDate\": \"11/2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [12, 13]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Müdürü | DeFacto 10/2021 — 03/2024\",\n      \"startDate\": \"10/2021\",\n      \"endDate\": \"03/2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [14, 15]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Stajyer | Medianova 07/2016 — 08/2016\",\n      \"startDate\": \"07/2016\",\n      \"endDate\": \"08/2016\",\n      \"location\": \"\",\n      \"descriptionLines\": [22]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.15,
+    "education": 4.07,
+    "work": 4.08,
+    "total": 11.3
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1167,
+        "generated": 263,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1265,
+        "generated": 348,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1212,
+        "generated": 354,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

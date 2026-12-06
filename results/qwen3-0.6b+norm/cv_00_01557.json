@@ -1,0 +1,167 @@
+{
+  "id": "cv_00_01557",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar",
+        "email": "pinarguler@yandex.com",
+        "phone": "+90 546 575 12 83",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "linkedin.com/in/pinarguler",
+          "github.com/pinarguler"
+        ]
+      },
+      "skills": [
+        "Node.js",
+        "CI/CD",
+        "Redis",
+        "React"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Üniversitesi Meslek Yüksekokulu – İşletme Yönetimi (Önlisans)",
+          "degree": "Bachelor",
+          "major": "İşletme Yönetimi",
+          "startDate": "2005-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan",
+          "degree": "Bachelor",
+          "major": "Yazılım Mimari",
+          "startDate": "2014-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan",
+          "degree": "Master",
+          "major": "Yazılım Mimari",
+          "startDate": "2010-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan",
+          "degree": "Master",
+          "major": "Yazılım Mimari",
+          "startDate": "2010-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Param 2007 – 2009",
+          "degree": "Bachelor",
+          "major": "Yazılım Geliştirici",
+          "startDate": "2007-01",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mimari",
+          "startDate": "2020-11",
+          "endDate": "2021-12",
+          "location": "İstanbul",
+          "descriptionLines": [
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": " Kıdemli Yazılım Mühendisi",
+          "startDate": "2016-01",
+          "endDate": "2019-12",
+          "location": "İstanbul",
+          "descriptionLines": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Param 2007 – 2009",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2007-01",
+          "endDate": "2009-01",
+          "location": "İstanbul",
+          "descriptionLines": [
+            31
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Pınar\",\n    \"email\": \"pinarguler@yandex.com\",\n    \"phone\": \"+90 546 575 12 83\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/pinarguler\",\n      \"github.com/pinarguler\"\n    ]\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"CI/CD\",\n    \"Redis\",\n    \"React\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Üniversitesi Meslek Yüksekokulu – İşletme Yönetimi (Önlisans)\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2005-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mimari\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan\",\n      \"degree\": \"Master\",\n      \"major\": \"Yazılım Mimari\",\n      \"startDate\": \"2010-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan\",\n      \"degree\": \"Master\",\n      \"major\": \"Yazılım Mimari\",\n      \"startDate\": \"2010-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Param 2007 – 2009\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2007-01\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"2020-11\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [11, 13, 14, 16, 17, 18, 19, 20, 21]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \" Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2019-12\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [15, 16, 17, 18, 19, 20, 21]\n    },\n    {\n      \"company\": \"Param 2007 – 2009\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2007-01\",\n      \"endDate\": \"2009-01\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [31]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.05,
+    "education": 3.98,
+    "work": 3.41,
+    "total": 9.44
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1257,
+        "generated": 161,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1355,
+        "generated": 349,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1302,
+        "generated": 291,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

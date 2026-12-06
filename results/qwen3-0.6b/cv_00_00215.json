@@ -1,0 +1,166 @@
+{
+  "id": "cv_00_00215",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Kara",
+        "email": "akara@yandex.com",
+        "phone": "+90 535 753 12 55",
+        "currentLocation": "İstanbul, Türkiye",
+        "headline": "Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte değerlendirmeyi hedefliyorum.",
+        "links": [
+          "github.com/alikara"
+        ]
+      },
+      "skills": [],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Almanca",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi Teknik Bilimler Meslek Yüksekokulu – Bilgisayar",
+          "degree": "Bachelor",
+          "major": "Programcılığı, Önlisans",
+          "startDate": "09/2006",
+          "endDate": "06/2008",
+          "location": "İstanbul",
+          "gpa": "2.58"
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "Bachelor",
+          "major": "09/2001 — 06/2005",
+          "startDate": "09/2001",
+          "endDate": "06/2005",
+          "location": "Eskişehir",
+          "gpa": "2.58"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Senior Backend Developer | Hepsiburada 11/2020 — 10/24",
+          "startDate": "2019-09",
+          "endDate": "2024",
+          "location": "İstanbul",
+          "descriptionLines": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Takım Lideri | Mobven 12/2014 — 07/2017",
+          "startDate": "2017-09",
+          "endDate": "2017",
+          "location": "İstanbul",
+          "descriptionLines": [
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Backend Developer | Param 09/2011 — 07/2014",
+          "startDate": "2011-09",
+          "endDate": "2014",
+          "location": "İstanbul",
+          "descriptionLines": [
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Stajyeri | Obss 07/2006 — 08/2006",
+          "startDate": "2006-07",
+          "endDate": "2006",
+          "location": "İstanbul",
+          "descriptionLines": [
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Stajyeri | Papara 07/2007 — 09/2007",
+          "startDate": "2007-07",
+          "endDate": "2007",
+          "location": "İstanbul",
+          "descriptionLines": [
+            35,
+            36,
+            37,
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ali Kara\",\n    \"email\": \"akara@yandex.com\",\n    \"phone\": \"+90 535 753 12 55\",\n    \"currentLocation\": \"İstanbul, Türkiye\",\n    \"headline\": \"Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte değerlendirmeyi hedefliyorum.\",\n    \"links\": [\n      \"github.com/alikara\"\n    ]\n  },\n  \"skills\": [],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi Teknik Bilimler Meslek Yüksekokulu – Bilgisayar\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Programcılığı, Önlisans\",\n      \"startDate\": \"09/2006\",\n      \"endDate\": \"06/2008\",\n      \"location\": \"İstanbul\",\n      \"gpa\": \"2.58\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"09/2001 — 06/2005\",\n      \"startDate\": \"09/2001\",\n      \"endDate\": \"06/2005\",\n      \"location\": \"Eskişehir\",\n      \"gpa\": \"2.58\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Senior Backend Developer | Hepsiburada 11/2020 — 10/24\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2024\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Takım Lideri | Mobven 12/2014 — 07/2017\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2017\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [17, 18, 19, 20]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Backend Developer | Param 09/2011 — 07/2014\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2014\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [21, 22, 23, 24]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Stajyeri | Obss 07/2006 — 08/2006\",\n      \"startDate\": \"2006-07\",\n      \"endDate\": \"2006\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [29, 30, 31, 32]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Stajyeri | Papara 07/2007 — 09/2007\",\n      \"startDate\": \"2007-07\",\n      \"endDate\": \"2007\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [35, 36, 37, 38]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.41,
+    "education": 2.7,
+    "work": 6.06,
+    "total": 11.17
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1585,
+        "generated": 181,
+        "peak_memory_gb": 2.08,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1683,
+        "generated": 202,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1630,
+        "generated": 524,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

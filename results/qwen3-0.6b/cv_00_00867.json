@@ -1,0 +1,169 @@
+{
+  "id": "cv_00_00867",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Güneş",
+        "email": "omer.gunes42@outlook.com | 0 (536) 306 69 42 | Ankara",
+        "phone": "0 (536) 306 69 42",
+        "currentLocation": "Ankara",
+        "headline": "HAKKIMDA",
+        "links": [
+          "https://www.linkedin.com/in/omergunes"
+        ]
+      },
+      "skills": [
+        "MATLAB",
+        "AutoCAD",
+        "Kaizen",
+        "Minitab",
+        "GD&T",
+        "FMEA",
+        "ISO 9001",
+        "ANSYS",
+        "ANSYS",
+        "ANSYS",
+        "ANSYS",
+        "ANSYS"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Önlisans – İşletme Yönetimi",
+          "major": "İşletme Yönetimi",
+          "startDate": "2010-09",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "BSH Türkiye",
+          "degree": "",
+          "major": "Ar-Ge Mühendisi",
+          "startDate": "07-2013",
+          "endDate": "04-2016",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Karsan",
+          "degree": "",
+          "major": "",
+          "startDate": "07-2013",
+          "endDate": "04-2016",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Karsan",
+          "degree": "",
+          "major": "",
+          "startDate": "07-2010",
+          "endDate": "09-2010",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Aselsan",
+          "degree": "",
+          "major": "",
+          "startDate": "06-2011",
+          "endDate": "08-2011",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BSH Türkiye",
+          "position": "Fabrika Müdürü",
+          "startDate": "10.2016 - Günümüz",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Karsan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "07.2013 - 04.2016",
+          "endDate": "present",
+          "location": "Karsan",
+          "descriptionLines": []
+        },
+        {
+          "company": "Karsan",
+          "position": "Stajyer",
+          "startDate": "07.2010 - 09.2010",
+          "endDate": "present",
+          "location": "Karsan",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kordsa",
+          "position": "Proses Mühendisi",
+          "startDate": "09.2012 - 07.2013",
+          "endDate": "present",
+          "location": "Kordsa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Stajyer Mühendis",
+          "startDate": "06.2011 - 08.2011",
+          "endDate": "present",
+          "location": "Aselsan",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ömer Güneş\",\n    \"email\": \"omer.gunes42@outlook.com | 0 (536) 306 69 42 | Ankara\",\n    \"phone\": \"0 (536) 306 69 42\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"HAKKIMDA\",\n    \"links\": [\n      \"https://www.linkedin.com/in/omergunes\"\n    ]\n  },\n  \"skills\": [\n    \"MATLAB\",\n    \"AutoCAD\",\n    \"Kaizen\",\n    \"Minitab\",\n    \"GD&T\",\n    \"FMEA\",\n    \"ISO 9001\",\n    \"ANSYS\",\n    \"ANSYS\",\n    \"ANSYS\",\n    \"ANSYS\",\n    \"ANSYS\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Önlisans – İşletme Yönetimi\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"BSH Türkiye\",\n      \"degree\": \"\",\n      \"major\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"07-2013\",\n      \"endDate\": \"04-2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Karsan\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"07-2013\",\n      \"endDate\": \"04-2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Karsan\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"07-2010\",\n      \"endDate\": \"09-2010\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Aselsan\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"06-2011\",\n      \"endDate\": \"08-2011\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"10.2016 - Günümüz\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"07.2013 - 04.2016\",\n      \"endDate\": \"present\",\n      \"location\": \"Karsan\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"07.2010 - 09.2010\",\n      \"endDate\": \"present\",\n      \"location\": \"Karsan\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"09.2012 - 07.2013\",\n      \"endDate\": \"present\",\n      \"location\": \"Kordsa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"06.2011 - 08.2011\",\n      \"endDate\": \"present\",\n      \"location\": \"Aselsan\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.61,
+    "education": 4.48,
+    "work": 4.0,
+    "total": 11.09
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1079,
+        "generated": 222,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1177,
+        "generated": 351,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1124,
+        "generated": 350,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "cv_00_00304",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Melis Şahin",
+        "email": "msahin@hotmail.com",
+        "phone": "+90 533 203 86 71",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/melis-sahin",
+          "https://github.com/melis-sahin"
+        ]
+      },
+      "skills": [
+        "Node.js",
+        "RabbitMQ",
+        "Kotlin",
+        "CI/CD",
+        "Java",
+        "Go",
+        "SQL",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe (Anadil)",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce (İyi)",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilişim Sistemleri",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "68",
+          "location": "Gazi Üniversitesi"
+        },
+        {
+          "school": "Samsun Anadolu Lisesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "HighSchool",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Havelsan, İzmir",
+          "degree": "Stajyer Yazılım Geliştirici",
+          "major": "",
+          "startDate": "2012-06",
+          "endDate": "2012-07",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Trendyol, İzmir",
+          "degree": "Stajyer Yazılım Geliştirici",
+          "major": "",
+          "startDate": "2014-02",
+          "endDate": "2016-11",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol, İzmir",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "06/2012 - 07/2012",
+          "endDate": "2012-07",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan, İzmir",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "06/2012 - 07/2012",
+          "endDate": "2012-07",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sahibinden.com, Antalya",
+          "position": "Yazılım Mimarı",
+          "startDate": "02/2022 - 05/2025",
+          "endDate": "2025-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Insider, İstanbul",
+          "position": "Senior Backend Developer",
+          "startDate": "02/2019 - 05/2020",
+          "endDate": "2020-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti, Ankara",
+          "position": "Takım Lideri",
+          "startDate": "04/2017 - 08/2018",
+          "endDate": "2018-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Mobven, Kocaeli",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "08/2020 - 11/2021",
+          "endDate": "2021-11",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sahibinden.com, Antalya",
+          "position": "Yazılım Mimari",
+          "startDate": "02/2022 - 05/2025",
+          "endDate": "2025-05",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Melis Şahin\",\n    \"email\": \"msahin@hotmail.com\",\n    \"phone\": \"+90 533 203 86 71\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/melis-sahin\",\n      \"https://github.com/melis-sahin\"\n    ]\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"RabbitMQ\",\n    \"Kotlin\",\n    \"CI/CD\",\n    \"Java\",\n    \"Go\",\n    \"SQL\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe (Anadil)\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce (İyi)\",\n      \"level\": \"İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Yazılım Mühendisliği, Lisans\",\n      \"major\": \"Bilişim Sistemleri\",\n      \"startDate\": \"09/2009\",\n      \"endDate\": \"06/2013\",\n      \"gpa\": \"68\",\n      \"location\": \"Gazi Üniversitesi\"\n    },\n    {\n      \"school\": \"Samsun Anadolu Lisesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"09/2004\",\n      \"endDate\": \"06/2008\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Havelsan, İzmir\",\n      \"degree\": \"Stajyer Yazılım Geliştirici\",\n      \"major\": \"\",\n      \"startDate\": \"06/2012\",\n      \"endDate\": \"07/2012\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Trendyol, İzmir\",\n      \"degree\": \"Stajyer Yazılım Geliştirici\",\n      \"major\": \"\",\n      \"startDate\": \"02/2014\",\n      \"endDate\": \"11/2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol, İzmir\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"06/2012 - 07/2012\",\n      \"endDate\": \"07/2012\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan, İzmir\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"06/2012 - 07/2012\",\n      \"endDate\": \"07/2012\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sahibinden.com, Antalya\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"02/2022 - 05/2025\",\n      \"endDate\": \"05/2025\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Insider, İstanbul\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"02/2019 - 05/2020\",\n      \"endDate\": \"05/2020\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti, Ankara\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"04/2017 - 08/2018\",\n      \"endDate\": \"08/2018\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Mobven, Kocaeli\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"08/2020 - 11/2021\",\n      \"endDate\": \"11/2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sahibinden.com, Antalya\",\n      \"position\": \"Yazılım Mimari\",\n      \"startDate\": \"02/2022 - 05/2025\",\n      \"endDate\": \"05/2025\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.82,
+    "education": 4.53,
+    "work": 6.17,
+    "total": 13.52
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1502,
+        "generated": 219,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1600,
+        "generated": 385,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1547,
+        "generated": 548,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

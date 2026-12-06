@@ -1,0 +1,143 @@
+{
+  "id": "cv_00_01673",
+  "method": "qwen3-0.6b+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ebru Bulut",
+        "email": "ebulut@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "Antalya, Türkiye",
+        "headline": "Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte",
+        "links": [
+          "linkedin.com/in/ebrubulut",
+          "ebulut@gmail.com"
+        ]
+      },
+      "skills": [
+        "Kubernetes",
+        "Kotlin",
+        "Microservices",
+        "RabbitMQ",
+        "Node.js",
+        "Linux",
+        "Flutter",
+        "SQL",
+        "React",
+        "Redis",
+        "TypeScript",
+        "Liderlik",
+        "DİL BİLGİSİ",
+        "Türkçe (Anadil)",
+        "İngilizce (Temel)"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Boğaziçi Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2008-09",
+          "endDate": "2010-06",
+          "gpa": "2,80/4,00",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Anadolu Lisesi",
+          "degree": "Other",
+          "major": "",
+          "startDate": "2008-06",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji, Bursa",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2012-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan, İzmir",
+          "position": "Stajyer",
+          "startDate": "2010-08",
+          "endDate": "2012-03",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA Teknoloji, Bursa",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2008-06",
+          "endDate": "2008-07",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA Teknoloji, Kocaeli",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2009-06",
+          "endDate": "2009-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ebru Bulut\",\n    \"email\": \"ebulut@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"Antalya, Türkiye\",\n    \"headline\": \"Yazılım geliştirme alanında edindiğim tecrübeyi dinamik ve yenilikçi bir ekipte\",\n    \"links\": [\n      \"linkedin.com/in/ebrubulut\",\n      \"ebulut@gmail.com\"\n    ]\n  },\n  \"skills\": [\n    \"Kubernetes\",\n    \"Kotlin\",\n    \"Microservices\",\n    \"RabbitMQ\",\n    \"Node.js\",\n    \"Linux\",\n    \"Flutter\",\n    \"SQL\",\n    \"React\",\n    \"Redis\",\n    \"TypeScript\",\n    \"Liderlik\",\n    \"DİL BİLGİSİ\",\n    \"Türkçe (Anadil)\",\n    \"İngilizce (Temel)\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Boğaziçi Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2008-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"2,80/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Anadolu Lisesi\",\n      \"degree\": \"Other\",\n      \"major\": \"\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji, Bursa\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan, İzmir\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2010-08\",\n      \"endDate\": \"2012-03\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji, Bursa\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji, Kocaeli\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2009-06\",\n      \"endDate\": \"2009-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.06,
+    "education": 2.08,
+    "work": 3.26,
+    "total": 8.4
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1147,
+        "generated": 271,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1245,
+        "generated": 168,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1192,
+        "generated": 290,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

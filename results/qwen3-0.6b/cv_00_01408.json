@@ -1,0 +1,156 @@
+{
+  "id": "cv_00_01408",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şeyma Erdoğan",
+        "email": "seymaerdogan@gmail.com",
+        "phone": "+90 532 123 45 67",
+        "currentLocation": "",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "linkedin.com/in/seymaerdogan",
+          "github.com/ayse"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Yüksek Lisans – Kurumsal İletişim",
+          "major": "Kurumsal İletişim",
+          "startDate": "09.2021",
+          "endDate": "06.2026",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Anadolu Lisesi",
+          "degree": "Teknik Beceriler",
+          "major": "- Google Analytics",
+          "startDate": "02.2022",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Lisans – Pazarlama",
+          "major": "Pazarlama",
+          "startDate": "06.2022",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "HighSchool",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "",
+          "position": "",
+          "startDate": "2026-08",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2025-08",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2025-08",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Gazi Üniversitesi",
+          "position": "Yüksek Lisans – Kurumsal İletişim",
+          "startDate": "2021-09",
+          "endDate": "2026-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Gazi Üniversitesi",
+          "position": "Lisans – Pazarlama",
+          "startDate": "2022-06",
+          "endDate": "2022-06",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Şeyma Erdoğan\",\n    \"email\": \"seymaerdogan@gmail.com\",\n    \"phone\": \"+90 532 123 45 67\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"linkedin.com/in/seymaerdogan\",\n      \"github.com/ayse\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Yüksek Lisans – Kurumsal İletişim\",\n      \"major\": \"Kurumsal İletişim\",\n      \"startDate\": \"09.2021\",\n      \"endDate\": \"06.2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Anadolu Lisesi\",\n      \"degree\": \"Teknik Beceriler\",\n      \"major\": \"- Google Analytics\",\n      \"startDate\": \"02.2022\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Lisans – Pazarlama\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"06.2022\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"\",\n      \"position\": \"\",\n      \"startDate\": \"2026-08\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-08\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2025-08\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Gazi Üniversitesi\",\n      \"position\": \"Yüksek Lisans – Kurumsal İletişim\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Gazi Üniversitesi\",\n      \"position\": \"Lisans – Pazarlama\",\n      \"startDate\": \"2022-06\",\n      \"endDate\": \"2022-06\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.07,
+    "education": 3.14,
+    "work": 3.45,
+    "total": 8.66
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 873,
+        "generated": 176,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 971,
+        "generated": 287,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 918,
+        "generated": 321,
+        "peak_memory_gb": 2.13,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

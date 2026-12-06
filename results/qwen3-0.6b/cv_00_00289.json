@@ -1,0 +1,153 @@
+{
+  "id": "cv_00_00289",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hülya Tekin",
+        "email": "hulya.tekin68@gmail.com",
+        "phone": "+90 530 503 64 26",
+        "currentLocation": "İzmir, Türkiye",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/hulyatekin",
+          "https://www.linkedin.com/in/hulyatekin68"
+        ]
+      },
+      "skills": [
+        "PLC",
+        "Six Sigma",
+        "AutoCAD",
+        "GD&T",
+        "FMEA",
+        "SolidWorks",
+        "Minitab",
+        "5S",
+        "MATLAB",
+        "Lean Manufacturing",
+        "Six Sigma Green Belt",
+        "PMP",
+        "Yabancı",
+        "Diller",
+        "İngilizce (A2)",
+        "Japonca (A1)",
+        "Sertifikalar ve Kurslar"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Japonca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi – Makine Mühendisliği",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "TUSAŞ",
+          "degree": "Makine Mühendisi",
+          "major": "Makine Mühendisliği",
+          "startDate": "2006-09",
+          "endDate": "2008-03",
+          "gpa": "",
+          "location": "Antalya"
+        },
+        {
+          "school": "Aselsan",
+          "degree": "Makine Mühendisi",
+          "major": "Makine Mühendisliği",
+          "startDate": "2008-08",
+          "endDate": "2009-09",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "TUSAŞ",
+          "position": "Fabrika Müdürü",
+          "startDate": "07/2016",
+          "endDate": "03/2018",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Roketsan",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "01/2013",
+          "endDate": "01/2016",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Müdürü",
+          "startDate": "09/2009",
+          "endDate": "10/2012",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Makine Mühendisi",
+          "startDate": "08/2008",
+          "endDate": "09/2009",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hülya Tekin\",\n    \"email\": \"hulya.tekin68@gmail.com\",\n    \"phone\": \"+90 530 503 64 26\",\n    \"currentLocation\": \"İzmir, Türkiye\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/hulyatekin\",\n      \"https://www.linkedin.com/in/hulyatekin68\"\n    ]\n  },\n  \"skills\": [\n    \"PLC\",\n    \"Six Sigma\",\n    \"AutoCAD\",\n    \"GD&T\",\n    \"FMEA\",\n    \"SolidWorks\",\n    \"Minitab\",\n    \"5S\",\n    \"MATLAB\",\n    \"Lean Manufacturing\",\n    \"Six Sigma Green Belt\",\n    \"PMP\",\n    \"Yabancı\",\n    \"Diller\",\n    \"İngilizce (A2)\",\n    \"Japonca (A1)\",\n    \"Sertifikalar ve Kurslar\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"A1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi – Makine Mühendisliği\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"TUSAŞ\",\n      \"degree\": \"Makine Mühendisi\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2008-03\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Aselsan\",\n      \"degree\": \"Makine Mühendisi\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2008-08\",\n      \"endDate\": \"2009-09\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"07/2016\",\n      \"endDate\": \"03/2018\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"01/2013\",\n      \"endDate\": \"01/2016\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"09/2009\",\n      \"endDate\": \"10/2012\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"08/2008\",\n      \"endDate\": \"09/2009\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.37,
+    "education": 3.12,
+    "work": 3.3,
+    "total": 9.79
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1350,
+        "generated": 288,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1448,
+        "generated": 259,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1395,
+        "generated": 280,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

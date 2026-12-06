@@ -1,0 +1,178 @@
+{
+  "id": "cv_00_00214",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ece Tekin",
+        "email": "etekin@gmail.com | +905436531824 | www.linkedin.com/in/ecetekin",
+        "phone": "+905436531824",
+        "currentLocation": "Ankara",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "https://www.linkedin.com/in/ecetekin",
+          "https://www.linkedin.com/in/ecetekin"
+        ]
+      },
+      "skills": [
+        "Google Analytics",
+        "SEM",
+        "Marka Yönetimi",
+        "Excel",
+        "Meta Ads",
+        "SEO",
+        "Google Analytics",
+        "Google Ads",
+        "Canva"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi, Eskişehir",
+          "degree": "Lisans",
+          "major": "Pazarlama",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "85",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Unilever Türkiye, Antalya",
+          "degree": "BİLGİSAYAR BİLGİSİ",
+          "major": "SEM",
+          "startDate": "2016-01",
+          "endDate": "2017-02",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Sabancı Holding, Ankara",
+          "degree": "Dijital Pazarlama Uzmanı",
+          "major": "Dijital Pazarlama",
+          "startDate": "2014-02",
+          "endDate": "2015-09",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Turkcell, Bursa",
+          "degree": "Stajyer",
+          "major": "",
+          "startDate": "2012-07",
+          "endDate": "2012-08",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2023-08 / Halen",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            8,
+            10,
+            11,
+            13
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2020-07 / 2023-03",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "Unilever Türkiye",
+          "position": "İçerik Editörü",
+          "startDate": "2016-01 / 2017-02",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            10,
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2014-02 / 2015-09",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            6,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2011-07 / 2011-08",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            32,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Ece Tekin\",\n    \"email\": \"etekin@gmail.com | +905436531824 | www.linkedin.com/in/ecetekin\",\n    \"phone\": \"+905436531824\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"https://www.linkedin.com/in/ecetekin\",\n      \"https://www.linkedin.com/in/ecetekin\"\n    ]\n  },\n  \"skills\": [\n    \"Google Analytics\",\n    \"SEM\",\n    \"Marka Yönetimi\",\n    \"Excel\",\n    \"Meta Ads\",\n    \"SEO\",\n    \"Google Analytics\",\n    \"Google Ads\",\n    \"Canva\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi, Eskişehir\",\n      \"degree\": \"Lisans\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"85\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Unilever Türkiye, Antalya\",\n      \"degree\": \"BİLGİSAYAR BİLGİSİ\",\n      \"major\": \"SEM\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2017-02\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Sabancı Holding, Ankara\",\n      \"degree\": \"Dijital Pazarlama Uzmanı\",\n      \"major\": \"Dijital Pazarlama\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2015-09\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Turkcell, Bursa\",\n      \"degree\": \"Stajyer\",\n      \"major\": \"\",\n      \"startDate\": \"2012-07\",\n      \"endDate\": \"2012-08\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2023-08 / Halen\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [8, 10, 11, 13]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2020-07 / 2023-03\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [12, 14]\n    },\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2016-01 / 2017-02\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [10, 11, 13]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2014-02 / 2015-09\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [6, 15, 16, 17]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2011-07 / 2011-08\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [32, 33]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.53,
+    "education": 3.83,
+    "work": 4.59,
+    "total": 10.95
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1240,
+        "generated": 211,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1338,
+        "generated": 337,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1285,
+        "generated": 412,
+        "peak_memory_gb": 2.03,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

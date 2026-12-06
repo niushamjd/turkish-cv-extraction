@@ -1,0 +1,177 @@
+{
+  "id": "cv_00_00905",
+  "method": "qwen3-0.6b",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "TUĞBA KAYA",
+        "email": "tugbakaya@gmail.com",
+        "phone": "+90 (505) 221 5831",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/",
+          "tugbakaya"
+        ]
+      },
+      "skills": [
+        "Power BI",
+        "UFRS",
+        "Bütçeleme",
+        "Nakit Akış Yönetimi",
+        "Dil Bilgisi",
+        "İngilizce",
+        "İş Deneyimi",
+        "Kıdemli Finansal Analist",
+        "Halkbank, Bursa",
+        "Maliyet analizleri ile operasyonel giderlerin %10 azaltılması",
+        "Vergi beyannamelerinin hazırlanması ve mevzuat takibi",
+        "Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi",
+        "Denetçi Yardımcısı",
+        "Ziraat Bankası, İzmir",
+        "Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi",
+        "Yatırım projeleri için fizibilite ve finansal modelleme",
+        "Nakit akış tahminlerinin hazırlanması ve takibi",
+        "Muhasebe ve Denetim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2016-02",
+          "endDate": "2016",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Doktora",
+          "major": "İşletme (MBA)",
+          "startDate": "2012-09",
+          "endDate": "2016",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Yüksek Lisans",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2006-09",
+          "endDate": "2010",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "GNO: 3.86",
+          "degree": "",
+          "major": "",
+          "startDate": "",
+          "endDate": "",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Gündoğdu Koleji",
+          "degree": "",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Halandan Bursa",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "02/2016 / Hâlen",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            13,
+            14
+          ]
+        },
+        {
+          "company": "Halandan Bursa",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "07/2013 / 10/2015",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            23,
+            24
+          ]
+        },
+        {
+          "company": "Ziraat Bankası, İzmir",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "08/2010 / 02/2013",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            31,
+            32
+          ]
+        },
+        {
+          "company": "Kocaeli Üniversitesi",
+          "position": "Muhasebe ve Denetim, Yüksek Lisans",
+          "startDate": "09/2012 / 06/2016",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"TUĞBA KAYA\",\n    \"email\": \"tugbakaya@gmail.com\",\n    \"phone\": \"+90 (505) 221 5831\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/\",\n      \"tugbakaya\"\n    ]\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"UFRS\",\n    \"Bütçeleme\",\n    \"Nakit Akış Yönetimi\",\n    \"Dil Bilgisi\",\n    \"İngilizce\",\n    \"İş Deneyimi\",\n    \"Kıdemli Finansal Analist\",\n    \"Halkbank, Bursa\",\n    \"Maliyet analizleri ile operasyonel giderlerin %10 azaltılması\",\n    \"Vergi beyannamelerinin hazırlanması ve mevzuat takibi\",\n    \"Aylık ve yıllık bütçe hazırlık süreçlerinin yürütülmesi\",\n    \"Denetçi Yardımcısı\",\n    \"Ziraat Bankası, İzmir\",\n    \"Bağımsız denetim projelerinde saha çalışmalarının yürütülmesi\",\n    \"Yatırım projeleri için fizibilite ve finansal modelleme\",\n    \"Nakit akış tahminlerinin hazırlanması ve takibi\",\n    \"Muhasebe ve Denetim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2016-02\",\n      \"endDate\": \"2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Doktora\",\n      \"major\": \"İşletme (MBA)\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Yüksek Lisans\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"GNO: 3.86\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gündoğdu Koleji\",\n      \"degree\": \"\",\n      \"major\": \"\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Halandan Bursa\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"02/2016 / Hâlen\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [13, 14]\n    },\n    {\n      \"company\": \"Halandan Bursa\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"07/2013 / 10/2015\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [23, 24]\n    },\n    {\n      \"company\": \"Ziraat Bankası, İzmir\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"08/2010 / 02/2013\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [31, 32]\n    },\n    {\n      \"company\": \"Kocaeli Üniversitesi\",\n      \"position\": \"Muhasebe ve Denetim, Yüksek Lisans\",\n      \"startDate\": \"09/2012 / 06/2016\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 4.21,
+    "education": 4.34,
+    "work": 4.16,
+    "total": 12.71
+  },
+  "meta": {
+    "adapter": null,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1157,
+        "generated": 356,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1255,
+        "generated": 342,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1202,
+        "generated": 328,
+        "peak_memory_gb": 2.12,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}
