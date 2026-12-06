@@ -152,3 +152,18 @@ All four are digital PDFs (no OCR needed): 1, 1, 3 and 3 pages. First look at te
 - **Fix:** Word's Symbol-font bullets come out as private-use glyphs (U+F0B7) on their own line: 27 junk lines in one CV. `page_lines` now drops lines consisting only of such icons (106 -> 79 lines). The frozen benchmark lines are unchanged (checked on all 100 test CVs).
 - **Reading-order failure, fixed:** on a two-column CV (left: about/education/skills/languages, right: contact/experience/projects) XY-cut interleaved the columns, e.g. the "EĞİTİM" heading landed between two experience bullets. Cause: the full-width name bridges the gutter, so the page has no column gap at the top level, and the 1-2 pt gaps between interleaved lines of the two columns cut it into thin strips. Fix: when a level has no column gap, first cut only at the widest row gap if that uncovers real columns (gutter, ≥10 lines per side, both sides spanning ≥75% of the height, not table rows). The span condition was needed: without it, 2 of 2000 synthetic CVs (date | content tables) were read as columns. With it, the line order of all 2000 synthetic CVs and the 100 benchmark CVs is unchanged, and the real CV reads column by column. Synthetic layouts had no full-width header above two columns, so this is an argument for real CVs in the test set.
 - **Formats not in the generator:** Europass layout, dates as `DD/MM/YYYY` ("01/02/2022 – 01/07/2022"), seasons and durations instead of dates ("Yaz 2025", "4 yıl"), an open range written "EKİ 2024-", academic sections (thesis, conference talks). Worth adding to the synthetic generator.
+
+## 8. Gemini 3.5 Flash on numbered text lines (İpek), partial
+
+Setup: `models/gemini-3.5-flash` via the OpenAI-compatible endpoint, free tier, `prompts.build_prompt` on the frozen lines, temperature 0, reasoning effort "none". As of 2026-12-06, 14/100 test CVs done (the first 14 of `splits/test.txt`: 6 classic, 4 banner, 3 sidebar, 1 timeline); the free daily quota stops each run after a few CVs.
+
+Scored on those 14 CVs only (missing CVs excluded; not comparable to a full run):
+
+| | Gemini 3.5 Flash | Qwen2.5-VL-3B | Qwen + norm |
+|---|---|---|---|
+| overall F1 | 0.993 | 0.639 | 0.783 |
+| hallucination rate | 0.0% | 14.3% | |
+
+- 0 parse failures; description pointers 100% exact.
+- Only errors: currentLocation 4/14 with extra detail ("Sakarya, Türkiye", "Beşiktaş / İstanbul") where the label is the city; one missed degree. Arguably a label-convention issue rather than a reading error.
+- Latency on the free tier is not usable as a speed result: 4.6 s to 770 s per CV (median 15 s) with no recorded rate-limit retries, so the time is server-side queueing.
