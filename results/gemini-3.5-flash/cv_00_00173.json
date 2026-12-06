@@ -1,0 +1,111 @@
+{
+  "id": "cv_00_00173",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Erkan",
+        "email": "erenerkan@gmail.com",
+        "phone": "+905077978125",
+        "currentLocation": "Ankara",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/erenerkan"
+        ]
+      },
+      "skills": [
+        "BigQuery",
+        "Python",
+        "Excel",
+        "A/B Testi",
+        "NumPy",
+        "İstatistiksel Modelleme",
+        "PyTorch"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Arçelik",
+          "position": "Veri Analisti",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            9,
+            13
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Stajyer",
+          "startDate": "2024-06",
+          "endDate": "2024-08",
+          "location": "Bursa",
+          "descriptionLines": [
+            17,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Eren Erkan\",\n    \"email\": \"erenerkan@gmail.com\",\n    \"phone\": \"+905077978125\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/erenerkan\"\n    ]\n  },\n  \"skills\": [\n    \"BigQuery\",\n    \"Python\",\n    \"Excel\",\n    \"A/B Testi\",\n    \"NumPy\",\n    \"İstatistiksel Modelleme\",\n    \"PyTorch\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [9, 13]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2024-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [17, 21]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 45.75,
+    "education": 8.49,
+    "work": 4.81,
+    "total": 59.05
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1000,
+        "generated": 202,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1079,
+        "generated": 94,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1025,
+        "generated": 167,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}

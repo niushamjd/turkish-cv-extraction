@@ -7,8 +7,8 @@ temperature 0. Output goes to results/<method>/<cv_id>.json via write_result(), 
     export GEMINI_API_KEY=...
     python -m baselines.gemini_text --limit 3          # quick check
     python -m baselines.gemini_text                    # all 100 test CVs, resumes where it stopped
-    python -m evaluate results/gemini-3.5-flash
-    python -m postprocess results/gemini-3.5-flash && python -m evaluate results/gemini-3.5-flash+norm
+    python -m evaluate results/gemini-2.5-flash
+    python -m postprocess results/gemini-2.5-flash && python -m evaluate results/gemini-2.5-flash+norm
 
 Uses Gemini's OpenAI-compatible endpoint, so no extra package is needed (`openai` is in requirements.txt).
 Only synthetic CVs go through this script: never send real CVs (data/real/) to an API.
@@ -26,7 +26,7 @@ from baselines.common import TASKS, done_ids, load_benchmark, write_result
 from prompts import build_prompt, parse_json_output
 
 BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
-MODEL = "models/gemini-3.5-flash"
+MODEL = "gemini-2.5-flash"
 MAX_RETRIES = 8
 
 
@@ -66,7 +66,7 @@ def main() -> None:
     ap.add_argument("--limit", type=int, help="only the first N CVs")
     args = ap.parse_args()
 
-    method = args.method or args.model.removeprefix("models/")
+    method = args.method or args.model
     client = OpenAI(api_key=os.environ["GEMINI_API_KEY"], base_url=BASE_URL)
 
     cvs = load_benchmark()[: args.limit]
@@ -93,5 +93,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    
     main()

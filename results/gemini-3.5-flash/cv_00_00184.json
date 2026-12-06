@@ -1,0 +1,109 @@
+{
+  "id": "cv_00_00184",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Erdoğan",
+        "email": "pinar.erdogan39@hotmail.com",
+        "phone": "0 (533) 880 95 61",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/pinarerdogan",
+          "https://github.com/pinarerdogan"
+        ]
+      },
+      "skills": [
+        "Git",
+        "RabbitMQ",
+        "Linux",
+        "Python",
+        "JavaScript",
+        "Microservices",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        },
+        {
+          "language": "İspanyolca",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "91",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Insider",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2025-12",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            12,
+            12
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Pınar Erdoğan\",\n    \"email\": \"pinar.erdogan39@hotmail.com\",\n    \"phone\": \"0 (533) 880 95 61\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/pinarerdogan\",\n      \"https://github.com/pinarerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Git\",\n    \"RabbitMQ\",\n    \"Linux\",\n    \"Python\",\n    \"JavaScript\",\n    \"Microservices\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"91\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2025-12\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [12, 12]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 3.63,
+    "education": 1.05,
+    "work": 0.92,
+    "total": 5.6
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 758,
+        "generated": 251,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 837,
+        "generated": 99,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 783,
+        "generated": 88,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}

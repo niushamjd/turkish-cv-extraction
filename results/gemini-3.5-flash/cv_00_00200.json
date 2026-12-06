@@ -1,0 +1,121 @@
+{
+  "id": "cv_00_00200",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Kemal Yılmaz",
+        "email": "pinar_yilmaz@hotmail.com",
+        "phone": "+90 537 236 1222",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "Git",
+        "Spring Boot",
+        "Node.js",
+        "React"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2015-09",
+          "endDate": "2020-06",
+          "gpa": "68",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Insider",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2026-07",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            14
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2024-07",
+          "endDate": "2026-04",
+          "location": "",
+          "descriptionLines": [
+            18,
+            21
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Backend Developer",
+          "startDate": "2020-09",
+          "endDate": "2024-03",
+          "location": "",
+          "descriptionLines": [
+            25,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Pınar Kemal Yılmaz\",\n    \"email\": \"pinar_yilmaz@hotmail.com\",\n    \"phone\": \"+90 537 236 1222\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Git\",\n    \"Spring Boot\",\n    \"Node.js\",\n    \"React\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"68\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2026-07\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        14\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2026-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        21\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        29\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 1.42,
+    "education": 0.99,
+    "work": 2.18,
+    "total": 4.59
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1079,
+        "generated": 184,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1158,
+        "generated": 100,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1104,
+        "generated": 258,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}

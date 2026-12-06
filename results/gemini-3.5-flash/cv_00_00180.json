@@ -1,0 +1,137 @@
+{
+  "id": "cv_00_00180",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İsmail Çakır",
+        "email": "ismailcakir97@outlook.com",
+        "phone": "+90 543 461 77 83",
+        "currentLocation": "Kocaeli, Türkiye",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "JavaScript",
+        ".NET Core",
+        "Python",
+        "AWS",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Senior Backend Developer",
+          "startDate": "2025-12",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Backend Developer",
+          "startDate": "2023-10",
+          "endDate": "2025-09",
+          "location": "Antalya",
+          "descriptionLines": [
+            21,
+            27
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2022-10",
+          "endDate": "2023-10",
+          "location": "İstanbul",
+          "descriptionLines": [
+            31,
+            38
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Stajyer",
+          "startDate": "2020-07",
+          "endDate": "2020-09",
+          "location": "Antalya",
+          "descriptionLines": [
+            42,
+            47
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2021-06",
+          "endDate": "2021-07",
+          "location": "İstanbul",
+          "descriptionLines": [
+            51,
+            57
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"İsmail Çakır\",\n    \"email\": \"ismailcakir97@outlook.com\",\n    \"phone\": \"+90 543 461 77 83\",\n    \"currentLocation\": \"Kocaeli, Türkiye\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"JavaScript\",\n    \".NET Core\",\n    \"Python\",\n    \"AWS\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2025-12\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2023-10\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        21,\n        27\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2022-10\",\n      \"endDate\": \"2023-10\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        31,\n        38\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2020-07\",\n      \"endDate\": \"2020-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        42,\n        47\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2021-06\",\n      \"endDate\": \"2021-07\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        51,\n        57\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 611.87,
+    "education": 144.68,
+    "work": 13.44,
+    "total": 769.99
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1292,
+        "generated": 165,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1371,
+        "generated": 95,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1317,
+        "generated": 419,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
