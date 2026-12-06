@@ -1,0 +1,115 @@
+{
+  "id": "cv_00_00229",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Koç",
+        "email": "tugbakoc@hotmail.com",
+        "phone": "0 (532) 173 43 16",
+        "currentLocation": "Üsküdar / İstanbul",
+        "headline": "Marka Yöneticisi",
+        "links": [
+          "linkedin.com/in/tugbakoc"
+        ]
+      },
+      "skills": [
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "HubSpot",
+        "Google Analytics",
+        "Meta Ads",
+        "Excel",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Japonca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2022",
+          "endDate": "2026",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2024",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": [
+            27,
+            31
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Stajyer",
+          "startDate": "2025",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": [
+            35,
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Koç\",\n    \"email\": \"tugbakoc@hotmail.com\",\n    \"phone\": \"0 (532) 173 43 16\",\n    \"currentLocation\": \"Üsküdar / İstanbul\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": [\n      \"linkedin.com/in/tugbakoc\"\n    ]\n  },\n  \"skills\": [\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"HubSpot\",\n    \"Google Analytics\",\n    \"Meta Ads\",\n    \"Excel\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        27,\n        31\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        40\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 17.01,
+    "education": 104.35,
+    "work": 52.61,
+    "total": 173.97
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1014,
+        "generated": 234,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1093,
+        "generated": 87,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1039,
+        "generated": 166,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
