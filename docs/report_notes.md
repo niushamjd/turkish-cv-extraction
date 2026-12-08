@@ -233,5 +233,5 @@ Same model and prompts; lines from `extract.py`; outputs kept out of git (real d
   - **Misspelled copies of Turkish words** ("TEKNOLOGYSİ", "haedenleme", "yazey"). The grounding check would catch these as not in the CV.
   - **Europass reading order:** the language block is scrambled across columns, so languages and skills come out wrong. This one is an extraction problem, not a model problem.
 - **Conclusion:**
-  - fine-tuning fixed the format on data like the training data, but the model overfits to our 6 templates;
+  - fine-tuning fixed the format on data like the training data, but the model overfits to our 4 templates (classic, timeline, banner, sidebar);
   - next: add these layouts and date styles to the generator (sidebar contact, Europass, DD/MM/YYYY ranges, "Yaz 2025", durations, projects next to jobs), escape quotes, and score the real CVs once they're labeled.
