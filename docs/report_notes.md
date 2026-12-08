@@ -208,3 +208,30 @@ This is the baseline the LoRA fine-tuning has to beat; most of these errors (for
 - Hallucination 28.8% → 0.0%; description pointers exact 3.8% → 99.7%; 0 parse failures; 11 s per CV.
 - Only remaining errors: basic.email 0.98, education.location 0.99. Post-normalization changes nothing (output already in the schema format).
 - **Caveat:** the test CVs come from the same generator and templates as the training CVs, so this mostly shows the model learned our synthetic distribution and format. The real test is the real CVs (labels pending), plus unseen layouts.
+
+### 10b. Fine-tuned model on the 4 real CVs (by eye, no labels yet)
+
+Same model and prompts; lines from `extract.py`; outputs kept out of git (real data). About 15 s per CV. Checked by eye against the CV text:
+
+- **Real CVs are much harder than the synthetic test set.** The 0.999 does not carry over.
+- Works well on clear one-column parts:
+  - names, emails and phones in a header line;
+  - school, degree ("Lisans"/"Yüksek Lisans" → Bachelor/Master), start/end years, GPA;
+  - most company and position pairs in the Europass CV, with the right start months.
+- Errors seen:
+  - **Broken JSON (CV 2, basic task):** a thesis title with “quotes” was copied without escaping, so the whole basic task was lost. The skills list there was mostly conference and thesis text.
+  - **Sidebar layout (CV 1):** the email split over two lines and was missed ("HAKKIMDA" given as the email); phone, city and link were missed.
+  - **Unseen layouts:**
+    - the month abbreviation "EKİ 2024-" was read as a company;
+    - projects were listed as jobs, plus one invented entry;
+    - one job was split into two (CV 3), and another job ("4 yıl", no date) was missed.
+  - **Dates:**
+    - DD/MM/YYYY ranges came out wrong ("01/02/2022 – 01/07/2022" → end 2022-01);
+    - an internship with only "2021" got end "present";
+    - an end year was invented.
+  - **Wrong majors:** "Takı üretimi uzmanlık eğitimi" (a training course) given as the major; a minor certificate labeled HighSchool.
+  - **Misspelled copies of Turkish words** ("TEKNOLOGYSİ", "haedenleme", "yazey"). The grounding check would catch these as not in the CV.
+  - **Europass reading order:** the language block is scrambled across columns, so languages and skills come out wrong. This one is an extraction problem, not a model problem.
+- **Conclusion:**
+  - fine-tuning fixed the format on data like the training data, but the model overfits to our 6 templates;
+  - next: add these layouts and date styles to the generator (sidebar contact, Europass, DD/MM/YYYY ranges, "Yaz 2025", durations, projects next to jobs), escape quotes, and score the real CVs once they're labeled.
