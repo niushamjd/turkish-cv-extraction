@@ -1,0 +1,40 @@
+{% import "_macros.html" as m %}
+{# v2: narrow left column with summary, education, skills, languages and the contact block at the
+   bottom; long e-mails and links break over two lines (like real CV 1). Jobs on the right. #}
+<body style="font-family:{{ cv.font }};font-size:{{ cv.size }}pt">
+<table style="width:100%">
+<tr>
+<td style="width:36%;background-color:#f1f1ee;padding:8px;vertical-align:top">
+{% for part in cv.name_parts %}<p style="font-size:{{ cv.size + 8 }}pt;margin:0;color:{{ cv.accent }}"><b>{{ part }}</b></p>{% endfor %}
+{% if cv.headline %}<p style="margin:0 0 6px 0">{{ cv.headline }}</p>{% endif %}
+{% if cv.summary %}{{ m.heading(cv, cv.h.summary, False) }}<p style="margin:0">{{ cv.summary }}</p>{% endif %}
+{% if cv.edu %}{{ m.heading(cv, cv.h.education, False) }}
+{% for e in cv.edu %}
+<p style="margin:4px 0 0 0"><b>{{ e.degree_line }}</b> {{ e.dates }}</p>
+<p style="margin:0">{{ e.school }}{% if e.city %}, {{ e.city }}{% endif %}</p>
+{% if e.gpa %}<p style="margin:0">{{ e.gpa }}</p>{% endif %}
+{% endfor %}
+{% endif %}
+{% if cv.skills %}{{ m.heading(cv, cv.h.skills, False) }}{{ m.list_lines(cv.skills) }}{% endif %}
+{% if cv.langs %}{{ m.heading(cv, cv.h.languages, False) }}{{ m.list_lines(cv.langs) }}{% endif %}
+<p style="margin:10px 0 0 0"></p>
+{% if cv.phone %}<p style="margin:0">{{ cv.phone }}</p>{% endif %}
+{% for l in cv.link_parts %}{% for part in l %}<p style="margin:0">{{ part }}</p>{% endfor %}{% endfor %}
+{% for part in cv.email_parts %}<p style="margin:0">{{ part }}</p>{% endfor %}
+{% if cv.location %}<p style="margin:0">{{ cv.location }}</p>{% endif %}
+</td>
+<td style="padding:8px 8px 8px 14px;vertical-align:top">
+{% if cv.work %}{{ m.heading(cv, cv.h.work) }}
+{% for w in cv.work %}
+<p style="margin:6px 0 0 0"><b>{{ w.position }}</b></p>
+<p style="margin:0;color:#666666">{{ w.dates }}</p>
+<p style="margin:0">{{ w.company }}{% if w.city %} ({{ m.city(cv, w.city) }}){% endif %}</p>
+{{ m.bullets(cv, w.bullets) }}
+{% endfor %}
+{% endif %}
+{{ m.v2_sections(cv) }}
+{% if cv.certs %}{{ m.heading(cv, cv.h.certificates) }}{{ m.list_lines(cv.certs) }}{% endif %}
+</td>
+</tr>
+</table>
+</body>

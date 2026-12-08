@@ -1,0 +1,49 @@
+{% import "_macros.html" as m %}
+{# v2: Europass-style CV (like real CV 4): labelled contact lines, "Şehir: X | Ülke: Y", CEFR grids #}
+<body style="font-family:{{ cv.font }};font-size:{{ cv.size }}pt">
+{% if cv.europass_logo %}<p style="margin:0;color:#004494"><b>Europass</b></p>{% endif %}
+<h1 style="font-size:{{ cv.size + 9 }}pt;margin:2px 0 4px 0">{{ cv.name }}</h1>
+{% if cv.location %}<p style="margin:0">Adres: {{ cv.location }}</p>{% endif %}
+<p style="margin:0">E-posta: {{ cv.email }}{% if cv.phone %} | Telefon: {{ cv.phone }}{% endif %}</p>
+{% for l in cv.links %}<p style="margin:0">{{ "LinkedIn" if "linkedin" in l else "Web sitesi" }}: {{ l }}</p>{% endfor %}
+{% if cv.birth %}<p style="margin:0">Doğum tarihi: {{ cv.birth }} | Uyruk: T.C.</p>{% endif %}
+{% if cv.headline %}<p style="margin:4px 0 0 0"><b>{{ cv.headline }}</b></p>{% endif %}
+{% if cv.summary %}{{ m.heading(cv, "HAKKIMDA") }}<p style="margin:0">{{ cv.summary }}</p>{% endif %}
+{% for sec in cv.order %}
+{% if sec == "work" and cv.work %}{{ m.heading(cv, "İŞ DENEYİMİ") }}
+{% for w in cv.work %}
+<p style="margin:6px 0 0 0;color:#555555">{{ w.dates }}</p>
+<p style="margin:0"><b>{{ w.position }}</b></p>
+<p style="margin:0">{{ w.company }}</p>
+{% if w.city %}<p style="margin:0">Şehir: {{ w.city }} | Ülke: Türkiye</p>{% endif %}
+{{ m.bullets(cv, w.bullets) }}
+{% endfor %}
+{% if cv.extras_after_work %}{{ m.v2_sections(cv) }}{% endif %}
+{% endif %}
+{% if sec == "edu" and cv.edu %}{{ m.heading(cv, "EĞİTİM VE ÖĞRENİM") }}
+{% for e in cv.edu %}
+<p style="margin:6px 0 0 0;color:#555555">{{ e.dates }}</p>
+{% if e.degree_line %}<p style="margin:0"><b>{{ e.degree_line }}</b></p>{% endif %}
+<p style="margin:0">{{ e.school }}</p>
+{% set bits = (["Şehir: " + e.city, "Ülke: Türkiye"] if e.city else []) + ([e.gpa] if e.gpa else []) %}
+{% if bits %}<p style="margin:0">{{ bits | join(" | ") }}</p>{% endif %}
+{% endfor %}
+{% endif %}
+{% endfor %}
+{% if cv.lang_items %}{{ m.heading(cv, "DİL BECERİLERİ") }}
+{% for x in cv.lang_items if x.level == "Ana dil" %}<p style="margin:0">Ana dil: {{ x.language }}</p>{% endfor %}
+{% set others = cv.lang_items | rejectattr("level", "equalto", "Ana dil") | list %}
+{% if others %}<p style="margin:4px 0 0 0">Diğer diller:</p>{% endif %}
+{% for x in others %}
+<p style="margin:2px 0 0 0"><b>{{ x.language }}</b></p>
+{% if x.level %}
+<p style="margin:0">DİNLEME {{ x.level }} | OKUMA {{ x.level }} | YAZMA {{ x.level }}</p>
+<p style="margin:0">SÖZLÜ ANLATIM {{ x.level }} | SÖZLÜ ETKİLEŞİM {{ x.level }}</p>
+{% endif %}
+{% endfor %}
+{% if cv.cefr_note %}<p style="margin:2px 0 0 0;color:#777777">A1 ve A2: Temel kullanıcı; B1 ve B2: Bağımsız kullanıcı; C1 ve C2: Yetkin kullanıcı</p>{% endif %}
+{% endif %}
+{% if cv.skills %}{{ m.heading(cv, "DİJİTAL BECERİLER") }}<p style="margin:0">{{ cv.skills | join(" | ") }}</p>{% endif %}
+{% if not cv.extras_after_work or not cv.work %}{{ m.v2_sections(cv) }}{% endif %}
+{% if cv.hobbies %}{{ m.heading(cv, "HOBİLER VE İLGİ ALANLARI") }}<p style="margin:0">{{ cv.hobbies | join(", ") }}</p>{% endif %}
+</body>

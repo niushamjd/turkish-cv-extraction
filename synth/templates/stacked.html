@@ -1,0 +1,32 @@
+{% import "_macros.html" as m %}
+{# v2: every part of an entry on its own line (like real CV 2): name / dates / role / city #}
+<body style="font-family:{{ cv.font }};font-size:{{ cv.size }}pt">
+<h1 style="font-size:{{ cv.size + 10 }}pt;margin:0">{{ cv.name }}</h1>
+{% if cv.headline %}<p style="margin:0">{{ cv.headline }}</p>{% endif %}
+{{ m.contact_lines(cv) }}
+{% if cv.summary %}{{ m.heading(cv, cv.h.summary) }}<p style="margin:0">{{ cv.summary }}</p>{% endif %}
+{% for sec in cv.order %}
+{% if sec == "edu" and cv.edu %}{{ m.heading(cv, cv.h.education) }}
+{% for e in cv.edu %}
+<p style="margin:6px 0 0 0"><b>{{ e.school }}</b></p>
+{% if e.dates %}<p style="margin:0">{{ e.dates }}</p>{% endif %}
+{% if e.degree_line or e.gpa %}<p style="margin:0">{{ ([e.degree_line] if e.degree_line else []) | join("") }}{% if e.degree_line and e.gpa %} | {% endif %}{{ e.gpa }}</p>{% endif %}
+{% if e.city %}<p style="margin:0">{{ e.city }}</p>{% endif %}
+{% endfor %}
+{% endif %}
+{% if sec == "work" and cv.work %}{{ m.heading(cv, cv.h.work) }}
+{% for w in cv.work %}
+<p style="margin:6px 0 0 0"><b>{{ w.company }}</b></p>
+{% if w.dates %}<p style="margin:0">{{ w.dates }}</p>{% endif %}
+<p style="margin:0">{{ w.position }}</p>
+{% if w.city %}<p style="margin:0">{{ m.city(cv, w.city) }}</p>{% endif %}
+{{ m.bullets(cv, w.bullets) }}
+{% endfor %}
+{% if cv.extras_after_work %}{{ m.v2_sections(cv) }}{% endif %}
+{% endif %}
+{% endfor %}
+{% if cv.skills %}{{ m.heading(cv, cv.h.skills) }}{{ m.skills(cv) }}{% endif %}
+{% if cv.langs %}{{ m.heading(cv, cv.h.languages) }}{{ m.list_lines(cv.langs) }}{% endif %}
+{% if not cv.extras_after_work or not cv.work %}{{ m.v2_sections(cv) }}{% endif %}
+{% if cv.certs %}{{ m.heading(cv, cv.h.certificates) }}{{ m.list_lines(cv.certs) }}{% endif %}
+</body>

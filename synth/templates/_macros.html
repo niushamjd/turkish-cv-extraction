@@ -48,7 +48,34 @@
 {% endmacro %}
 
 {% macro extras(cv) %}
+{% if cv.v2 and not cv.extras_after_work %}{{ v2_sections(cv) }}{% endif %}
 {% if cv.certs %}{{ heading(cv, cv.h.certificates) }}{{ list_lines(cv.certs) }}{% endif %}
 {% if cv.hobbies %}{{ heading(cv, cv.h.hobbies) }}<p style="margin:0">{{ cv.hobbies | join(", ") }}</p>{% endif %}
 {% if cv.references %}{{ heading(cv, cv.h.references) }}<p style="margin:0">İstenildiğinde verilecektir.</p>{% endif %}
 {% endmacro %}
+
+{# ---- version 2 (synth/v2.py): unlabeled sections that look like jobs, and print helpers ---- #}
+{% macro v2_sections(cv) %}
+{% if cv.projects %}{{ heading(cv, cv.h.projects) }}
+{% for p in cv.projects %}
+<p style="margin:5px 0 0 0"><b>{{ p.name }}</b>{% if p.year %} – {{ p.year }}{% endif %}</p>
+{{ bullets(cv, p.bullets) }}
+{% if p.link %}<p style="margin:0">Bağlantı: {{ p.link }}</p>{% endif %}
+{% endfor %}
+{% endif %}
+{% if cv.publications %}{{ heading(cv, cv.h.publications) }}
+{% for p in cv.publications %}
+<p style="margin:5px 0 0 0"><b>{{ p.head }}</b></p>
+<p style="margin:0">{{ p.year }}</p>
+<p style="margin:0">{{ p.text }}</p>
+{% endfor %}
+{% endif %}
+{% if cv.awards %}{{ heading(cv, cv.h.awards) }}
+{% for a in cv.awards %}
+<p style="margin:3px 0 0 0"><b>{{ a.name }}</b> – {{ a.year }}</p>
+{% if a.by %}<p style="margin:0">Veren kurum: {{ a.by }}</p>{% endif %}
+{% endfor %}
+{% endif %}
+{% endmacro %}
+
+{% macro city(cv, c) %}{{ cv.city_fmt.replace("{c}", c) }}{% endmacro %}

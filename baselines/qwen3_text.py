@@ -8,6 +8,8 @@ untrained ("before") and fine-tuned ("after") runs use exactly the same code.
     python -m baselines.qwen3_text                                    # zero-shot, all 100 test CVs
     python -m baselines.qwen3_text --adapter adapters/x --method qwen3-0.6b-lora
     python -m evaluate results/qwen3-0.6b
+    python -m baselines.qwen3_text --adapter adapters/x --method x@v2 --benchmark benchmark/synth_test_v2
+    python -m evaluate results/x@v2 --gold benchmark/synth_test_v2/gold.jsonl
 """
 
 from __future__ import annotations
@@ -15,7 +17,9 @@ from __future__ import annotations
 import argparse
 import time
 
-from baselines.common import TASKS, done_ids, load_benchmark, write_result
+from pathlib import Path
+
+from baselines.common import BENCHMARK, TASKS, done_ids, load_benchmark, write_result
 from prompts import build_prompt, parse_json_output
 
 MODEL = "Qwen/Qwen3-0.6B"
@@ -34,6 +38,7 @@ def main() -> None:
     ap.add_argument("--method", default=METHOD, help="results/<method>/ folder name")
     ap.add_argument("--max-tokens", type=int, default=2048)
     ap.add_argument("--limit", type=int, help="only the first N CVs")
+    ap.add_argument("--benchmark", type=Path, default=BENCHMARK, help="e.g. benchmark/synth_test_v2")
     args = ap.parse_args()
 
     from mlx_lm import load, stream_generate
@@ -44,7 +49,7 @@ def main() -> None:
     print(f"loaded {args.model}{' + ' + args.adapter if args.adapter else ''} in {time.time() - t_load:.0f} s")
     sampler = make_sampler(temp=0.0)
 
-    cvs = load_benchmark()[: args.limit]
+    cvs = load_benchmark(args.benchmark)[: args.limit]
     todo = [cv for cv in cvs if cv["id"] not in done_ids(args.method)]
     print(f"{len(cvs) - len(todo)} already done, {len(todo)} to go -> results/{args.method}/")
 

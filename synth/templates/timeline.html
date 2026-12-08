@@ -36,6 +36,7 @@
 </table>
 {% endif %}
 {% endfor %}
+{% if cv.v2 and cv.extras_after_work %}{{ m.v2_sections(cv) }}{% endif %}
 {% if cv.skills %}{{ m.heading(cv, cv.h.skills) }}{{ m.skills(cv) }}{% endif %}
 {% if cv.langs %}{{ m.heading(cv, cv.h.languages) }}<p style="margin:0">{{ cv.langs | join(", ") }}</p>{% endif %}
 {{ m.extras(cv) }}

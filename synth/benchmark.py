@@ -1,6 +1,7 @@
 """Fix the train/val/test split and freeze the synthetic test benchmark.
 
     python -m synth.benchmark data/synth
+    python -m synth.benchmark data/synth_v2 --splits splits/v2 --out benchmark/synth_test_v2 --per-template 15
 
 Writes (all committed, so every method uses exactly the same data):
 - splits/{train,val,test}.txt   CV ids, one per line; val and test are stratified by template
@@ -21,7 +22,7 @@ from pathlib import Path
 
 from prompts import resolve_pointers
 
-PER_TEMPLATE = 25  # 4 templates -> 100 CVs per split
+PER_TEMPLATE = 25  # 4 templates -> 100 CVs per split (v1)
 SPLIT_SEED = 2026
 
 
@@ -30,6 +31,7 @@ def main() -> None:
     ap.add_argument("data_dir", type=Path)
     ap.add_argument("--out", type=Path, default=Path("benchmark/synth_test"))
     ap.add_argument("--splits", type=Path, default=Path("splits"))
+    ap.add_argument("--per-template", type=int, default=PER_TEMPLATE, help="CVs per template in val and test")
     args = ap.parse_args()
 
     manifest = {r["id"]: r for r in map(json.loads, open(args.data_dir / "manifest.jsonl", encoding="utf-8"))}
@@ -43,9 +45,10 @@ def main() -> None:
     for template in sorted(by_template):
         ids = by_template[template]
         rng.shuffle(ids)
-        split["test"] += ids[:PER_TEMPLATE]
-        split["val"] += ids[PER_TEMPLATE:2 * PER_TEMPLATE]
-        split["train"] += ids[2 * PER_TEMPLATE:]
+        k = args.per_template
+        split["test"] += ids[:k]
+        split["val"] += ids[k:2 * k]
+        split["train"] += ids[2 * k:]
 
     args.splits.mkdir(parents=True, exist_ok=True)
     for name, ids in split.items():

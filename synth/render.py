@@ -13,10 +13,13 @@ from typing import Callable
 import pymupdf as fitz
 from jinja2 import Environment, FileSystemLoader
 
+from synth import v2 as V2
+from synth.v2 import V2_TEMPLATES
 from turkish import MONTHS, MONTHS_SHORT, tr_upper
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
-TEMPLATES = sorted(p.stem for p in TEMPLATE_DIR.glob("*.html") if not p.stem.startswith("_"))
+TEMPLATES = ["banner", "classic", "sidebar", "timeline"]  # version 1: fixed, so seed-0 data stays reproducible
+ALL_TEMPLATES = TEMPLATES + V2_TEMPLATES
 _env = Environment(loader=FileSystemLoader(TEMPLATE_DIR), autoescape=True, trim_blocks=True, lstrip_blocks=True)
 
 HEADINGS = {
@@ -157,27 +160,32 @@ class LayoutError(RuntimeError):
 
 
 # Templates built as one big table row: MuPDF cannot split a row across pages, so they must fit on one.
-ONE_PAGE = {"sidebar", "banner"}
+ONE_PAGE = {"sidebar", "banner", "sidebar_bottom"}
 
 
 def render_pdf(profile: dict, path: Path, rng: random.Random, template: str | None = None,
-               accept: Callable[[Path], bool] | None = None) -> dict:
+               accept: Callable[[Path], bool] | None = None, v2_rng: random.Random | None = None) -> dict:
     """Render to `path`. A layout that fails is retried with smaller fonts (which moves the page
     breaks), then with the other multi-page templates; the returned dict says what was used.
+    With `v2_rng` (profile already passed through synth.v2.augment) the version-2 print choices
+    and templates are used.
     `accept(path)` can reject a finished PDF: MuPDF's Story occasionally drops a block at a page
     break without any error, which only a check of the text against the label reveals."""
     template = template or rng.choice(TEMPLATES)
     cv = view_model(profile, rng)
+    if v2_rng:
+        cv = V2.apply(cv, profile, v2_rng)
     size = cv["size"]
     attempts = [(template, s) for s in (size, size - 0.5, size - 1, size - 1.5)]
-    attempts += [(t, size) for t in TEMPLATES if t not in ONE_PAGE and t != template]
+    pool = ALL_TEMPLATES if v2_rng else TEMPLATES
+    attempts += [(t, size) for t in pool if t not in ONE_PAGE and t != template]
     for tpl, size in attempts:
         html = _env.get_template(f"{tpl}.html").render(cv={**cv, "size": size})
         try:
             pages = html_to_pdf(html, path, max_pages=6)
         except LayoutError:
             continue
-        if tpl == "sidebar" and pages > 1:
+        if tpl in ("sidebar", "sidebar_bottom") and pages > 1:
             continue
         if accept and not accept(path):
             continue
