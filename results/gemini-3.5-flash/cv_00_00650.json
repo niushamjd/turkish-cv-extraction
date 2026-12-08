@@ -1,0 +1,170 @@
+{
+  "id": "cv_00_00650",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Okan Işık",
+        "email": "okanisik@gmail.com",
+        "phone": "+90 546 881 14 14",
+        "currentLocation": "Üsküdar / İstanbul",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "https://linkedin.com/in/okanisik"
+        ]
+      },
+      "skills": [
+        "Flutter",
+        "TypeScript",
+        "REST API",
+        "MongoDB",
+        "C#",
+        "Node.js",
+        "RabbitMQ",
+        "Redis",
+        "Python",
+        "Kotlin",
+        "AWS",
+        "Linux"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2007-09",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Logo Yazılım",
+          "position": "Yazılım Mimarı",
+          "startDate": "2026-07",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            38,
+            42
+          ]
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2022-11",
+          "endDate": "2026-06",
+          "location": "",
+          "descriptionLines": [
+            46,
+            51
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Takım Lideri",
+          "startDate": "2020-03",
+          "endDate": "2022-06",
+          "location": "",
+          "descriptionLines": [
+            55,
+            56
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016-03",
+          "endDate": "2020-02",
+          "location": "",
+          "descriptionLines": [
+            60,
+            62
+          ]
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2012-10",
+          "endDate": "2016-02",
+          "location": "",
+          "descriptionLines": [
+            66,
+            70
+          ]
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Stajyer",
+          "startDate": "2011-07",
+          "endDate": "2011-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Okan Işık\",\n    \"email\": \"okanisik@gmail.com\",\n    \"phone\": \"+90 546 881 14 14\",\n    \"currentLocation\": \"Üsküdar / İstanbul\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"https://linkedin.com/in/okanisik\"\n    ]\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"TypeScript\",\n    \"REST API\",\n    \"MongoDB\",\n    \"C#\",\n    \"Node.js\",\n    \"RabbitMQ\",\n    \"Redis\",\n    \"Python\",\n    \"Kotlin\",\n    \"AWS\",\n    \"Linux\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2026-07\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        38,\n        42\n      ]\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2022-11\",\n      \"endDate\": \"2026-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        46,\n        51\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2020-03\",\n      \"endDate\": \"2022-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        55,\n        56\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016-03\",\n      \"endDate\": \"2020-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        60,\n        62\n      ]\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2012-10\",\n      \"endDate\": \"2016-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        66,\n        70\n      ]\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2011-07\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 15.09,
+    "education": 35.39,
+    "work": 47.82,
+    "total": 98.3
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1412,
+        "generated": 251,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1491,
+        "generated": 181,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1437,
+        "generated": 489,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 2.0,
+      "work": 0.0
+    }
+  }
+}
