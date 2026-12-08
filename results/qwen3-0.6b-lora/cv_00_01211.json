@@ -1,0 +1,168 @@
+{
+  "id": "cv_00_01211",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "YİĞİT POLAT",
+        "email": "yigit.polat@outlook.com",
+        "phone": "0531 365 40 83",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://github.com/yigitpolat",
+          "https://www.yigitpolat.dev"
+        ]
+      },
+      "skills": [
+        ".NET Core",
+        "Python",
+        "MongoDB",
+        "Spring Boot",
+        "Docker",
+        "TypeScript",
+        "AWS",
+        "SQL",
+        "Swift",
+        "Problem Çözme",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Aydın Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Mimarı",
+          "startDate": "2015-12",
+          "endDate": "2017-11",
+          "location": "",
+          "descriptionLines": [
+            10,
+            12
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2015-01",
+          "endDate": "2015-12",
+          "location": "",
+          "descriptionLines": [
+            16,
+            20
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Senior Backend Developer",
+          "startDate": "2012-12",
+          "endDate": "2014-10",
+          "location": "",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2011-05",
+          "endDate": "2012-11",
+          "location": "",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Frontend Geliştirici",
+          "startDate": "2010-01",
+          "endDate": "2011-04",
+          "location": "",
+          "descriptionLines": [
+            35,
+            39
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2008-06",
+          "endDate": "2008-08",
+          "location": "",
+          "descriptionLines": [
+            43,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"YİĞİT POLAT\",\n    \"email\": \"yigit.polat@outlook.com\",\n    \"phone\": \"0531 365 40 83\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://github.com/yigitpolat\",\n      \"https://www.yigitpolat.dev\"\n    ]\n  },\n  \"skills\": [\n    \".NET Core\",\n    \"Python\",\n    \"MongoDB\",\n    \"Spring Boot\",\n    \"Docker\",\n    \"TypeScript\",\n    \"AWS\",\n    \"SQL\",\n    \"Swift\",\n    \"Problem Çözme\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Aydın Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2015-12\",\n      \"endDate\": \"2017-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        12\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2015-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        20\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2012-12\",\n      \"endDate\": \"2014-10\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2011-05\",\n      \"endDate\": \"2012-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        31\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2010-01\",\n      \"endDate\": \"2011-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        39\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        43,\n        45\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.33,
+    "education": 2.69,
+    "work": 7.23,
+    "total": 13.25
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1478,
+        "generated": 190,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1576,
+        "generated": 142,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1523,
+        "generated": 461,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

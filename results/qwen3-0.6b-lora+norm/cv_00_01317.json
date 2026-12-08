@@ -1,0 +1,164 @@
+{
+  "id": "cv_00_01317",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Büşra Işık",
+        "email": "busraisik@gmail.com",
+        "phone": "+905363816045",
+        "currentLocation": "Bursa",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/busraisik"
+        ]
+      },
+      "skills": [
+        "Power BI",
+        "Maliyet Muhasebesi",
+        "Netsis",
+        "Logo Tiger",
+        "Bütçeleme",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A1"
+        },
+        {
+          "language": "Rusça",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2004",
+          "endDate": "2008",
+          "gpa": "",
+          "location": "Denizli"
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2000",
+          "endDate": "2004",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vakıfbank",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2019",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            12,
+            13
+          ]
+        },
+        {
+          "company": "Koç Holding",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2017",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2015",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": [
+            21,
+            23
+          ]
+        },
+        {
+          "company": "PwC Türkiye",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2011",
+          "endDate": "2015",
+          "location": "",
+          "descriptionLines": [
+            26,
+            27
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2009",
+          "endDate": "2010",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Stajyer",
+          "startDate": "2007",
+          "endDate": "2007",
+          "location": "",
+          "descriptionLines": [
+            32,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Büşra Işık\",\n    \"email\": \"busraisik@gmail.com\",\n    \"phone\": \"+905363816045\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/busraisik\"\n    ]\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"Maliyet Muhasebesi\",\n    \"Netsis\",\n    \"Logo Tiger\",\n    \"Bütçeleme\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A1\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2004\",\n      \"endDate\": \"2008\",\n      \"gpa\": \"\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2000\",\n      \"endDate\": \"2004\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Vakıfbank\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        13\n      ]\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        18\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        23\n      ]\n    },\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        27\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2009\",\n      \"endDate\": \"2010\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2007\",\n      \"endDate\": \"2007\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.03,
+    "education": 2.55,
+    "work": 6.51,
+    "total": 12.09
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1241,
+        "generated": 179,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1339,
+        "generated": 142,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1286,
+        "generated": 423,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

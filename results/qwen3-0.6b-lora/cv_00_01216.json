@@ -1,0 +1,125 @@
+{
+  "id": "cv_00_01216",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Yıldırım",
+        "email": "zeynep.yildirim31@icloud.com",
+        "phone": "0535 129 43 35",
+        "currentLocation": "Kocaeli",
+        "headline": "Dijital Pazarlama Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/zeynepyildirim"
+        ]
+      },
+      "skills": [
+        "SEM",
+        "CRM",
+        "E-posta Pazarlaması",
+        "Adobe Photoshop",
+        "HubSpot",
+        "Etkili İletişim",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Rusça",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2003",
+          "endDate": "2007",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2014",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            9,
+            13
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2011",
+          "endDate": "2013",
+          "location": "Ankara",
+          "descriptionLines": [
+            17,
+            20
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2008",
+          "endDate": "2011",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Yıldırım\",\n    \"email\": \"zeynep.yildirim31@icloud.com\",\n    \"phone\": \"0535 129 43 35\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"Dijital Pazarlama Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/zeynepyildirim\"\n    ]\n  },\n  \"skills\": [\n    \"SEM\",\n    \"CRM\",\n    \"E-posta Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"HubSpot\",\n    \"Etkili İletişim\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2003\",\n      \"endDate\": \"2007\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        9,\n        13\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2013\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        17,\n        20\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2008\",\n      \"endDate\": \"2011\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.4,
+    "education": 1.51,
+    "work": 3.7,
+    "total": 8.61
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1102,
+        "generated": 212,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1200,
+        "generated": 73,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1147,
+        "generated": 232,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "cv_00_01777",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Kaya",
+        "email": "ekaya@hotmail.com",
+        "phone": "+90 505 346 4350",
+        "currentLocation": "İstanbul",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "www.linkedin.com/in/erenkaya"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "İçerik Pazarlaması",
+        "Google Analytics",
+        "CRM",
+        "Marka Yönetimi",
+        "Meta Ads",
+        "HubSpot",
+        "SEM",
+        "E-posta Pazarlaması",
+        "SEO",
+        "Adobe Photoshop"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Master",
+          "major": "Pazarlama",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "3,43/4,00",
+          "location": "Trabzon"
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2004-09",
+          "endDate": "2009-06",
+          "gpa": "2.52 / 4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Holding",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2020-01",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2015-11",
+          "endDate": "2019-10",
+          "location": "İzmir",
+          "descriptionLines": [
+            11,
+            12
+          ]
+        },
+        {
+          "company": "Boyner",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2012-10",
+          "endDate": "2015-11",
+          "location": "Antalya",
+          "descriptionLines": [
+            14,
+            16
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "İçerik Editörü",
+          "startDate": "2010-02",
+          "endDate": "2012-04",
+          "location": "İzmir",
+          "descriptionLines": [
+            18,
+            19
+          ]
+        },
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2007-06",
+          "endDate": "2007-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            21,
+            25
+          ]
+        },
+        {
+          "company": "Unilever Türkiye",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2008-06",
+          "endDate": "2008-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            27,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Eren Kaya\",\n    \"email\": \"ekaya@hotmail.com\",\n    \"phone\": \"+90 505 346 4350\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"www.linkedin.com/in/erenkaya\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"İçerik Pazarlaması\",\n    \"Google Analytics\",\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Meta Ads\",\n    \"HubSpot\",\n    \"SEM\",\n    \"E-posta Pazarlaması\",\n    \"SEO\",\n    \"Adobe Photoshop\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"3,43/4,00\",\n      \"location\": \"Trabzon\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"2.52 / 4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2001-09\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2015-11\",\n      \"endDate\": \"2019-10\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        11,\n        12\n      ]\n    },\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2012-10\",\n      \"endDate\": \"2015-11\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        14,\n        16\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2010-02\",\n      \"endDate\": \"2012-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        18,\n        19\n      ]\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2007-06\",\n      \"endDate\": \"2007-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        21,\n        25\n      ]\n    },\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        27,\n        29\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.98,
+    "education": 4.53,
+    "work": 8.48,
+    "total": 16.990000000000002
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1396,
+        "generated": 214,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1494,
+        "generated": 245,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1441,
+        "generated": 489,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "cv_00_01896",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ECE ÜNAL",
+        "email": "eunal@gmail.com",
+        "phone": "+90 545 461 58 77",
+        "currentLocation": "Ankara",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/eceunal"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "SQL",
+        "Netsis",
+        "Maliyet Muhasebesi",
+        "Etkili İletişim",
+        "Takım Çalışması",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Almanca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Maliye",
+          "startDate": "2010-09",
+          "endDate": "2014-06",
+          "gpa": "2.61",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ford Otosan",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2022-10",
+          "endDate": "2024-04",
+          "location": "İstanbul",
+          "descriptionLines": [
+            9,
+            11
+          ]
+        },
+        {
+          "company": "KPMG Türkiye",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2020-07",
+          "endDate": "2022-04",
+          "location": "İzmir",
+          "descriptionLines": [
+            15,
+            19
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Finans Müdürü",
+          "startDate": "2017-09",
+          "endDate": "2020-07",
+          "location": "İzmir",
+          "descriptionLines": [
+            23,
+            24
+          ]
+        },
+        {
+          "company": "KPMG Türkiye",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2016-08",
+          "endDate": "2017-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            28,
+            30
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2014-10",
+          "endDate": "2016-02",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            34,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ECE ÜNAL\",\n    \"email\": \"eunal@gmail.com\",\n    \"phone\": \"+90 545 461 58 77\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/eceunal\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"SQL\",\n    \"Netsis\",\n    \"Maliyet Muhasebesi\",\n    \"Etkili İletişim\",\n    \"Takım Çalışması\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Maliye\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"2.61\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2022-10\",\n      \"endDate\": \"2024-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        9,\n        11\n      ]\n    },\n    {\n      \"company\": \"KPMG Türkiye\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2020-07\",\n      \"endDate\": \"2022-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        15,\n        19\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2020-07\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        23,\n        24\n      ]\n    },\n    {\n      \"company\": \"KPMG Türkiye\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2017-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        28,\n        30\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2014-10\",\n      \"endDate\": \"2016-02\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        34,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.71,
+    "education": 1.94,
+    "work": 7.02,
+    "total": 12.67
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1283,
+        "generated": 196,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1381,
+        "generated": 83,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1328,
+        "generated": 410,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

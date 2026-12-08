@@ -1,0 +1,118 @@
+{
+  "id": "cv_00_00417",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Naz Özkan",
+        "email": "berk.ozkan52@gmail.com",
+        "phone": "0 (552) 147 19 63",
+        "currentLocation": "Antalya",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "İşe Alım",
+        "Eğitim ve Gelişim",
+        "Yetkinlik Bazlı Mülakat",
+        "Performans Yönetimi",
+        "İş Hukuku",
+        "Excel",
+        "Bordro",
+        "SAP HR",
+        "LinkedIn Recruiter",
+        "Liderlik",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2023",
+          "endDate": "present",
+          "gpa": "75/100",
+          "location": "Bursa"
+        },
+        {
+          "school": "Adana Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2022",
+          "gpa": "",
+          "location": "Adana"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BİM",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2025",
+          "endDate": "2025",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "Stajyer",
+          "startDate": "2026",
+          "endDate": "2026",
+          "location": "İstanbul",
+          "descriptionLines": [
+            21,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Berk Naz Özkan\",\n    \"email\": \"berk.ozkan52@gmail.com\",\n    \"phone\": \"0 (552) 147 19 63\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"İşe Alım\",\n    \"Eğitim ve Gelişim\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"Performans Yönetimi\",\n    \"İş Hukuku\",\n    \"Excel\",\n    \"Bordro\",\n    \"SAP HR\",\n    \"LinkedIn Recruiter\",\n    \"Liderlik\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"present\",\n      \"gpa\": \"75/100\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Adana Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"\",\n      \"location\": \"Adana\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"BİM\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"2026\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        21,\n        24\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.16,
+    "education": 2.33,
+    "work": 2.41,
+    "total": 7.9
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 932,
+        "generated": 202,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1030,
+        "generated": 138,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 977,
+        "generated": 146,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

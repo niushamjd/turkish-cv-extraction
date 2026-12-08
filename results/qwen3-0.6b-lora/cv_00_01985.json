@@ -1,0 +1,132 @@
+{
+  "id": "cv_00_01985",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "CANSU KEMAL ÜNAL",
+        "email": "cansu.unal42@gmail.com",
+        "phone": "0553-386-97-81",
+        "currentLocation": "Ankara",
+        "headline": "Veri Bilimci",
+        "links": [
+          "github.com/cansuunal"
+        ]
+      },
+      "skills": [
+        "Hadoop",
+        "SQL",
+        "PyTorch",
+        "Power BI",
+        "İstatistiksel Modelleme",
+        "Spark",
+        "Looker"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2015",
+          "endDate": "2020",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2022",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            26,
+            30
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2021",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            34,
+            37
+          ]
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2020",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": [
+            41,
+            44
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2019",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": [
+            48,
+            53
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"CANSU KEMAL ÜNAL\",\n    \"email\": \"cansu.unal42@gmail.com\",\n    \"phone\": \"0553-386-97-81\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Bilimci\",\n    \"links\": [\n      \"github.com/cansuunal\"\n    ]\n  },\n  \"skills\": [\n    \"Hadoop\",\n    \"SQL\",\n    \"PyTorch\",\n    \"Power BI\",\n    \"İstatistiksel Modelleme\",\n    \"Spark\",\n    \"Looker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        30\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        34,\n        37\n      ]\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        41,\n        44\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        48,\n        53\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.15,
+    "education": 1.88,
+    "work": 5.1,
+    "total": 10.129999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1147,
+        "generated": 170,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1245,
+        "generated": 84,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1192,
+        "generated": 293,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

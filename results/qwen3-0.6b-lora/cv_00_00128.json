@@ -1,0 +1,148 @@
+{
+  "id": "cv_00_00128",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Cansu Güler",
+        "email": "cansu_guler@gmail.com",
+        "phone": "+90 555 995 9269",
+        "currentLocation": "",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "Yetkinlik Bazlı Mülakat",
+        "İş Hukuku",
+        "Workday",
+        "Excel",
+        "İşe Alım",
+        "Performans Yönetimi",
+        "LinkedIn Recruiter",
+        "Bordro",
+        "Mülakat Teknikleri",
+        "Jira",
+        "Takım Çalışması",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Upper-Intermediate"
+        },
+        {
+          "language": "Almanca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Erciyes Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme Yönetimi",
+          "startDate": "2004",
+          "endDate": "2006",
+          "gpa": "3.52",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2000",
+          "endDate": "2004",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BİM",
+          "position": "İK Uzman Yardımcısı",
+          "startDate": "2008",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "İK Uzman Yardımcısı",
+          "startDate": "2006",
+          "endDate": "2008",
+          "location": "",
+          "descriptionLines": [
+            35,
+            36
+          ]
+        },
+        {
+          "company": "Adecco Türkiye",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2004",
+          "endDate": "2004",
+          "location": "",
+          "descriptionLines": [
+            40,
+            40
+          ]
+        },
+        {
+          "company": "Koç Holding",
+          "position": "Stajyer",
+          "startDate": "2005",
+          "endDate": "2005",
+          "location": "",
+          "descriptionLines": [
+            44,
+            44
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Cansu Güler\",\n    \"email\": \"cansu_guler@gmail.com\",\n    \"phone\": \"+90 555 995 9269\",\n    \"currentLocation\": \"\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Yetkinlik Bazlı Mülakat\",\n    \"İş Hukuku\",\n    \"Workday\",\n    \"Excel\",\n    \"İşe Alım\",\n    \"Performans Yönetimi\",\n    \"LinkedIn Recruiter\",\n    \"Bordro\",\n    \"Mülakat Teknikleri\",\n    \"Jira\",\n    \"Takım Çalışması\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-Intermediate\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Erciyes Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2004\",\n      \"endDate\": \"2006\",\n      \"gpa\": \"3.52\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2000\",\n      \"endDate\": \"2004\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"BİM\",\n      \"position\": \"İK Uzman Yardımcısı\",\n      \"startDate\": \"2008\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        31\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"İK Uzman Yardımcısı\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2008\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        36\n      ]\n    },\n    {\n      \"company\": \"Adecco Türkiye\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2004\",\n      \"endDate\": \"2004\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        40,\n        40\n      ]\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005\",\n      \"endDate\": \"2005\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        44,\n        44\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.56,
+    "education": 2.64,
+    "work": 4.44,
+    "total": 10.64
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1074,
+        "generated": 225,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1172,
+        "generated": 154,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1119,
+        "generated": 285,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

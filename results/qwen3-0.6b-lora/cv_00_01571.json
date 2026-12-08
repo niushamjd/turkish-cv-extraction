@@ -1,0 +1,147 @@
+{
+  "id": "cv_00_01571",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Çağla Yıldırım",
+        "email": "cagla.yildirim97@outlook.com",
+        "phone": "05316857712",
+        "currentLocation": "İzmir",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://linkedin.com/in/caglayildirim"
+        ]
+      },
+      "skills": [
+        "Kafka",
+        "Swift",
+        "JavaScript",
+        "Microservices",
+        "AWS"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        },
+        {
+          "language": "Fransızca",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "72/100",
+          "location": "İzmir"
+        },
+        {
+          "school": "Atatürk Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2010",
+          "gpa": "",
+          "location": "Tekirdağ"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Senior Backend Developer",
+          "startDate": "2019",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2016",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": [
+            13,
+            13
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2015",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": [
+            17,
+            17
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Çağla Yıldırım\",\n    \"email\": \"cagla.yildirim97@outlook.com\",\n    \"phone\": \"05316857712\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://linkedin.com/in/caglayildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Kafka\",\n    \"Swift\",\n    \"JavaScript\",\n    \"Microservices\",\n    \"AWS\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"72/100\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Atatürk Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"Tekirdağ\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        13\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        17,\n        17\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.35,
+    "education": 2.49,
+    "work": 4.52,
+    "total": 10.36
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 977,
+        "generated": 214,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1075,
+        "generated": 148,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1022,
+        "generated": 297,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

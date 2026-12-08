@@ -1,0 +1,140 @@
+{
+  "id": "cv_00_01228",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Güneş",
+        "email": "gul.gunes10@gmail.com",
+        "phone": "05397311287",
+        "currentLocation": "Eskişehir",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "C#",
+        "Docker",
+        "Kafka",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Halkla İlişkiler",
+          "startDate": "2018-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": "Tekirdağ"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Yazılım Mimarı",
+          "startDate": "2025-02",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            6,
+            10
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2021-01",
+          "endDate": "2024-11",
+          "location": "Bursa",
+          "descriptionLines": [
+            14,
+            16
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2018-07",
+          "endDate": "2018-08",
+          "location": "İstanbul",
+          "descriptionLines": [
+            20,
+            22
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Stajyer",
+          "startDate": "2019-06",
+          "endDate": "2019-07",
+          "location": "İstanbul",
+          "descriptionLines": [
+            26,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gül Güneş\",\n    \"email\": \"gul.gunes10@gmail.com\",\n    \"phone\": \"05397311287\",\n    \"currentLocation\": \"Eskişehir\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"C#\",\n    \"Docker\",\n    \"Kafka\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"A1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Halkla İlişkiler\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"Tekirdağ\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2025-02\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        6,\n        10\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2024-11\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        14,\n        16\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        20,\n        22\n      ]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2019-06\",\n      \"endDate\": \"2019-07\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        26,\n        30\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.61,
+    "education": 2.85,
+    "work": 4.96,
+    "total": 10.42
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1180,
+        "generated": 152,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1278,
+        "generated": 165,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1225,
+        "generated": 316,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "cv_00_01734",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Koç",
+        "email": "duygu.koc@gmail.com",
+        "phone": "+90 532 746 39 25",
+        "currentLocation": "",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://www.linkedin.com/in/duygukoc",
+          "https://github.com/duygukoc"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Node.js",
+        "Java",
+        "Kubernetes",
+        "Kotlin",
+        "Linux",
+        "Docker",
+        "Microservices",
+        "TypeScript",
+        "Go",
+        "Etkili İletişim",
+        "Microsoft Office",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2006-09",
+          "endDate": "2010-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Takım Lideri",
+          "startDate": "2021-10",
+          "endDate": "2023-11",
+          "location": "İzmir",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mimarı",
+          "startDate": "2020-02",
+          "endDate": "2021-06",
+          "location": "İstanbul",
+          "descriptionLines": [
+            13,
+            14
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016-09",
+          "endDate": "2019-12",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            18,
+            20
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2013-09",
+          "endDate": "2016-04",
+          "location": "Ankara",
+          "descriptionLines": [
+            24,
+            27
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2010-08",
+          "endDate": "2013-08",
+          "location": "Bursa",
+          "descriptionLines": [
+            31,
+            32
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2008-06",
+          "endDate": "2008-07",
+          "location": "Ankara",
+          "descriptionLines": [
+            36,
+            39
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2009-06",
+          "endDate": "2009-07",
+          "location": "Antalya",
+          "descriptionLines": [
+            43,
+            44
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Koç\",\n    \"email\": \"duygu.koc@gmail.com\",\n    \"phone\": \"+90 532 746 39 25\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://www.linkedin.com/in/duygukoc\",\n      \"https://github.com/duygukoc\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Node.js\",\n    \"Java\",\n    \"Kubernetes\",\n    \"Kotlin\",\n    \"Linux\",\n    \"Docker\",\n    \"Microservices\",\n    \"TypeScript\",\n    \"Go\",\n    \"Etkili İletişim\",\n    \"Microsoft Office\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2021-10\",\n      \"endDate\": \"2023-11\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2020-02\",\n      \"endDate\": \"2021-06\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        13,\n        14\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2019-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        18,\n        20\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2016-04\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        24,\n        27\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2010-08\",\n      \"endDate\": \"2013-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        31,\n        32\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-07\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        36,\n        39\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2009-06\",\n      \"endDate\": \"2009-07\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        43,\n        44\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 4.37,
+    "education": 2.03,
+    "work": 9.71,
+    "total": 16.11
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1530,
+        "generated": 233,
+        "peak_memory_gb": 2.73,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1628,
+        "generated": 81,
+        "peak_memory_gb": 2.73,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1575,
+        "generated": 568,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

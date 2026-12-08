@@ -1,0 +1,173 @@
+{
+  "id": "cv_00_00953",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gizem Kara",
+        "email": "gizem.kara14@hotmail.com",
+        "phone": "0506-195-41-43",
+        "currentLocation": "Ankara",
+        "headline": "Backend Geliştirici",
+        "links": [
+          "https://github.com/gizemkara"
+        ]
+      },
+      "skills": [
+        "Docker",
+        "Linux",
+        "Redis",
+        "C#",
+        "SQL",
+        "TypeScript",
+        "PostgreSQL",
+        "Java",
+        "Node.js",
+        "AWS",
+        "Go",
+        "Microservices"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        },
+        {
+          "language": "Almanca",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2003-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Çakır Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2000-09",
+          "endDate": "2004-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2016-11",
+          "endDate": "2019-11",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            11,
+            12
+          ]
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2013-06",
+          "endDate": "2016-10",
+          "location": "İstanbul",
+          "descriptionLines": [
+            17,
+            21
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Mimarı",
+          "startDate": "2012-09",
+          "endDate": "2013-05",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            26,
+            28
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2011-10",
+          "endDate": "2012-06",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            33,
+            35
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Backend Developer",
+          "startDate": "2009-02",
+          "endDate": "2011-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            40,
+            42
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2007-06",
+          "endDate": "2007-07",
+          "location": "Antalya",
+          "descriptionLines": [
+            47,
+            53
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gizem Kara\",\n    \"email\": \"gizem.kara14@hotmail.com\",\n    \"phone\": \"0506-195-41-43\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": [\n      \"https://github.com/gizemkara\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"Linux\",\n    \"Redis\",\n    \"C#\",\n    \"SQL\",\n    \"TypeScript\",\n    \"PostgreSQL\",\n    \"Java\",\n    \"Node.js\",\n    \"AWS\",\n    \"Go\",\n    \"Microservices\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2003-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Çakır Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2000-09\",\n      \"endDate\": \"2004-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2016-11\",\n      \"endDate\": \"2019-11\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        11,\n        12\n      ]\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2013-06\",\n      \"endDate\": \"2016-10\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        17,\n        21\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2013-05\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        26,\n        28\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2011-10\",\n      \"endDate\": \"2012-06\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        33,\n        35\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2009-02\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        40,\n        42\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2007-06\",\n      \"endDate\": \"2007-07\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        47,\n        53\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.59,
+    "education": 2.98,
+    "work": 7.71,
+    "total": 14.28
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1542,
+        "generated": 206,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1640,
+        "generated": 157,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1587,
+        "generated": 491,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

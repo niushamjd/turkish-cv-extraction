@@ -1,0 +1,145 @@
+{
+  "id": "cv_00_01233",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Emre Kaya",
+        "email": "emre.kaya56@hotmail.com",
+        "phone": "0507-770-60-84",
+        "currentLocation": "İstanbul",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://linkedin.com/in/emrekaya",
+          "https://github.com/emrekaya"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Flutter",
+        "AWS",
+        "Docker",
+        "Git",
+        "Microservices",
+        ".NET Core",
+        "CI/CD"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "2.88 / 4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Papara",
+          "position": "Takım Lideri",
+          "startDate": "2025-09",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            8,
+            11
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2023-05",
+          "endDate": "2025-03",
+          "location": "İzmir",
+          "descriptionLines": [
+            16,
+            22
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2022-06",
+          "endDate": "2023-04",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            27,
+            28
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2020-01",
+          "endDate": "2021-12",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            33,
+            38
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Stajyer",
+          "startDate": "2018-06",
+          "endDate": "2018-07",
+          "location": "İzmir",
+          "descriptionLines": [
+            43,
+            47
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Emre Kaya\",\n    \"email\": \"emre.kaya56@hotmail.com\",\n    \"phone\": \"0507-770-60-84\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/emrekaya\",\n      \"https://github.com/emrekaya\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Flutter\",\n    \"AWS\",\n    \"Docker\",\n    \"Git\",\n    \"Microservices\",\n    \".NET Core\",\n    \"CI/CD\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"2.88 / 4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        8,\n        11\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2025-03\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        16,\n        22\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2022-06\",\n      \"endDate\": \"2023-04\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        27,\n        28\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        33,\n        38\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-07\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        43,\n        47\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.17,
+    "education": 2.07,
+    "work": 6.44,
+    "total": 11.68
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1417,
+        "generated": 181,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1515,
+        "generated": 100,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1462,
+        "generated": 409,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

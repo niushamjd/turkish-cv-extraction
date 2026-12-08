@@ -1,0 +1,166 @@
+{
+  "id": "cv_00_00883",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "SILA YILDIZ",
+        "email": "silayildiz85@gmail.com",
+        "phone": "0505 303 69 88",
+        "currentLocation": "Mersin",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "Google Analytics",
+        "E-posta Pazarlaması",
+        "CRM",
+        "Marka Yönetimi",
+        "Excel",
+        "Google Ads",
+        "SEO",
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "Meta Ads",
+        "Canva",
+        "Hootsuite"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        },
+        {
+          "language": "Almanca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Halkla İlişkiler ve Tanıtım",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "90/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2025-11",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            10
+          ]
+        },
+        {
+          "company": "Koton",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2024-04",
+          "endDate": "2025-11",
+          "location": "",
+          "descriptionLines": [
+            12,
+            12
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-10",
+          "endDate": "2024-03",
+          "location": "",
+          "descriptionLines": [
+            14,
+            14
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2017-12",
+          "endDate": "2021-05",
+          "location": "",
+          "descriptionLines": [
+            16,
+            17
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Stajyer",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "location": "",
+          "descriptionLines": [
+            19,
+            20
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Stajyer",
+          "startDate": "2016-07",
+          "endDate": "2016-08",
+          "location": "",
+          "descriptionLines": [
+            22,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"SILA YILDIZ\",\n    \"email\": \"silayildiz85@gmail.com\",\n    \"phone\": \"0505 303 69 88\",\n    \"currentLocation\": \"Mersin\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Google Analytics\",\n    \"E-posta Pazarlaması\",\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Excel\",\n    \"Google Ads\",\n    \"SEO\",\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"Meta Ads\",\n    \"Canva\",\n    \"Hootsuite\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Halkla İlişkiler ve Tanıtım\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"90/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2025-11\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        10\n      ]\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2024-04\",\n      \"endDate\": \"2025-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        12\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-10\",\n      \"endDate\": \"2024-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        14\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2017-12\",\n      \"endDate\": \"2021-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        17\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        20\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2016-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        22,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.95,
+    "education": 1.85,
+    "work": 6.74,
+    "total": 12.540000000000001
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1167,
+        "generated": 248,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1265,
+        "generated": 94,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1212,
+        "generated": 443,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

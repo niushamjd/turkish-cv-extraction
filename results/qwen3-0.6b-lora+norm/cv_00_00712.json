@@ -1,0 +1,165 @@
+{
+  "id": "cv_00_00712",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Kılıç",
+        "email": "zeynep.kilic3@gmail.com",
+        "phone": "0546-218-47-78",
+        "currentLocation": "Ankara",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "https://linkedin.com/in/zeynepkilic"
+        ]
+      },
+      "skills": [
+        "Go",
+        "Spring Boot",
+        "Redis",
+        "React",
+        "Linux",
+        "Python",
+        "JavaScript",
+        "MongoDB",
+        "Git",
+        "CI/CD",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        },
+        {
+          "language": "Rusça",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2002-09",
+          "endDate": "2007-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "1999-09",
+          "endDate": "2003-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2015-04",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            33,
+            34
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Takım Lideri",
+          "startDate": "2013-11",
+          "endDate": "2015-02",
+          "location": "",
+          "descriptionLines": [
+            38,
+            38
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2012-02",
+          "endDate": "2013-11",
+          "location": "",
+          "descriptionLines": [
+            42,
+            44
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2007-11",
+          "endDate": "2011-11",
+          "location": "",
+          "descriptionLines": [
+            48,
+            49
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2006-06",
+          "endDate": "2006-07",
+          "location": "",
+          "descriptionLines": [
+            53,
+            55
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Kılıç\",\n    \"email\": \"zeynep.kilic3@gmail.com\",\n    \"phone\": \"0546-218-47-78\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"https://linkedin.com/in/zeynepkilic\"\n    ]\n  },\n  \"skills\": [\n    \"Go\",\n    \"Spring Boot\",\n    \"Redis\",\n    \"React\",\n    \"Linux\",\n    \"Python\",\n    \"JavaScript\",\n    \"MongoDB\",\n    \"Git\",\n    \"CI/CD\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2007-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"1999-09\",\n      \"endDate\": \"2003-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2015-04\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        33,\n        34\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2013-11\",\n      \"endDate\": \"2015-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        38,\n        38\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2012-02\",\n      \"endDate\": \"2013-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        42,\n        44\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2007-11\",\n      \"endDate\": \"2011-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        48,\n        49\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2006-06\",\n      \"endDate\": \"2006-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        53,\n        55\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.79,
+    "education": 2.73,
+    "work": 6.05,
+    "total": 12.57
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1212,
+        "generated": 235,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1310,
+        "generated": 155,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1257,
+        "generated": 392,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

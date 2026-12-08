@@ -1,0 +1,116 @@
+{
+  "id": "cv_00_00408",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Ekinci",
+        "email": "tugbaekinci94@gmail.com",
+        "phone": "+90 (507) 773 9722",
+        "currentLocation": "Bursa",
+        "headline": "Üretim Mühendisi",
+        "links": [
+          "www.linkedin.com/in/tugbaekinci"
+        ]
+      },
+      "skills": [
+        "SolidWorks",
+        "ISO 9001",
+        "5S",
+        "FMEA",
+        "GD&T",
+        "PLC",
+        "Minitab",
+        "MATLAB",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Halkla İlişkiler",
+          "startDate": "2007-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Beko",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2013-04",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            34,
+            39
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Kalite Mühendisi",
+          "startDate": "2009-09",
+          "endDate": "2013-04",
+          "location": "",
+          "descriptionLines": [
+            43,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Ekinci\",\n    \"email\": \"tugbaekinci94@gmail.com\",\n    \"phone\": \"+90 (507) 773 9722\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/tugbaekinci\"\n    ]\n  },\n  \"skills\": [\n    \"SolidWorks\",\n    \"ISO 9001\",\n    \"5S\",\n    \"FMEA\",\n    \"GD&T\",\n    \"PLC\",\n    \"Minitab\",\n    \"MATLAB\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Halkla İlişkiler\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Beko\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2013-04\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        34,\n        39\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        43,\n        45\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.41,
+    "education": 1.85,
+    "work": 2.62,
+    "total": 7.880000000000001
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1092,
+        "generated": 213,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1190,
+        "generated": 97,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1137,
+        "generated": 155,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

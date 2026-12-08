@@ -1,0 +1,160 @@
+{
+  "id": "cv_00_01767",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Özkan",
+        "email": "tolga.ozkan85@gmail.com",
+        "phone": "+90 537 982 64 98",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Power BI",
+        "Bütçeleme",
+        "VUK",
+        "SAP FI",
+        "Nakit Akış Yönetimi",
+        "Finansal Modelleme",
+        "UFRS",
+        "Excel",
+        "Logo Tiger",
+        "Netsis",
+        "SQL",
+        "Maliyet Muhasebesi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finans Müdürü",
+          "startDate": "2023-11",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            24,
+            27
+          ]
+        },
+        {
+          "company": "Halkbank",
+          "position": "Finans Müdürü",
+          "startDate": "2022-01",
+          "endDate": "2023-11",
+          "location": "Bursa",
+          "descriptionLines": [
+            31,
+            34
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2019-07",
+          "endDate": "2021-08",
+          "location": "Antalya",
+          "descriptionLines": [
+            38,
+            42
+          ]
+        },
+        {
+          "company": "Halkbank",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2016-07",
+          "endDate": "2019-06",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            46,
+            49
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetim Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "Antalya",
+          "descriptionLines": [
+            53,
+            55
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Özkan\",\n    \"email\": \"tolga.ozkan85@gmail.com\",\n    \"phone\": \"+90 537 982 64 98\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"Bütçeleme\",\n    \"VUK\",\n    \"SAP FI\",\n    \"Nakit Akış Yönetimi\",\n    \"Finansal Modelleme\",\n    \"UFRS\",\n    \"Excel\",\n    \"Logo Tiger\",\n    \"Netsis\",\n    \"SQL\",\n    \"Maliyet Muhasebesi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2023-11\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        24,\n        27\n      ]\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2023-11\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        31,\n        34\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2019-07\",\n      \"endDate\": \"2021-08\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        38,\n        42\n      ]\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2019-06\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        46,\n        49\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        53,\n        55\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.89,
+    "education": 2.9,
+    "work": 6.8,
+    "total": 13.59
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1294,
+        "generated": 212,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1392,
+        "generated": 143,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1339,
+        "generated": 398,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

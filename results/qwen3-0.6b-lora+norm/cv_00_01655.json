@@ -1,0 +1,162 @@
+{
+  "id": "cv_00_01655",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İrem Arslan",
+        "email": "irem_arslan@gmail.com",
+        "phone": "0 (541) 687 80 32",
+        "currentLocation": "İstanbul",
+        "headline": "Dijital Pazarlama Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/iremarslan"
+        ]
+      },
+      "skills": [
+        "SEO",
+        "Canva",
+        "Meta Ads",
+        "Google Ads",
+        "Hootsuite",
+        "SEM",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2005-09",
+          "endDate": "2010-06",
+          "gpa": "3.70/4.00",
+          "location": "Denizli"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": "Antalya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-12",
+          "endDate": "2025-03",
+          "location": "",
+          "descriptionLines": [
+            26,
+            31
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2018-07",
+          "endDate": "2021-06",
+          "location": "",
+          "descriptionLines": [
+            35,
+            38
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2016-04",
+          "endDate": "2018-01",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Medianova",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2014-11",
+          "endDate": "2015-10",
+          "location": "",
+          "descriptionLines": [
+            45,
+            48
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2010-11",
+          "endDate": "2014-09",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2009-06",
+          "endDate": "2009-08",
+          "location": "",
+          "descriptionLines": [
+            55,
+            58
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İrem Arslan\",\n    \"email\": \"irem_arslan@gmail.com\",\n    \"phone\": \"0 (541) 687 80 32\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Dijital Pazarlama Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/iremarslan\"\n    ]\n  },\n  \"skills\": [\n    \"SEO\",\n    \"Canva\",\n    \"Meta Ads\",\n    \"Google Ads\",\n    \"Hootsuite\",\n    \"SEM\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"3.70/4.00\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-12\",\n      \"endDate\": \"2025-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        31\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2021-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        38\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2016-04\",\n      \"endDate\": \"2018-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2014-11\",\n      \"endDate\": \"2015-10\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        45,\n        48\n      ]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2010-11\",\n      \"endDate\": \"2014-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2009-06\",\n      \"endDate\": \"2009-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        55,\n        58\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.43,
+    "education": 2.98,
+    "work": 6.99,
+    "total": 13.4
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1437,
+        "generated": 199,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1535,
+        "generated": 164,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1482,
+        "generated": 445,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

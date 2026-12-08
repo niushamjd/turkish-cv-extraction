@@ -1,0 +1,156 @@
+{
+  "id": "cv_00_01910",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "BERK ÇETİN",
+        "email": "berkcetin@hotmail.com",
+        "phone": "+90 539 597 93 64",
+        "currentLocation": "Ankara",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "www.linkedin.com/in/berkcetin",
+          "www.berkcetin.dev"
+        ]
+      },
+      "skills": [
+        "Node.js",
+        "Redis",
+        "CI/CD",
+        "RabbitMQ"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2008",
+          "endDate": "2012",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2008",
+          "gpa": "73/100",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2020",
+          "endDate": "2023",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Mimarı",
+          "startDate": "2018",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": [
+            11,
+            15
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": [
+            19,
+            23
+          ]
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2015",
+          "endDate": "2015",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Mobven",
+          "position": "Frontend Geliştirici",
+          "startDate": "2013",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        },
+        {
+          "company": "Peak Games",
+          "position": "Stajyer",
+          "startDate": "2011",
+          "endDate": "2011",
+          "location": "",
+          "descriptionLines": [
+            35,
+            37
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"BERK ÇETİN\",\n    \"email\": \"berkcetin@hotmail.com\",\n    \"phone\": \"+90 539 597 93 64\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/berkcetin\",\n      \"www.berkcetin.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"Redis\",\n    \"CI/CD\",\n    \"RabbitMQ\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2008\",\n      \"endDate\": \"2012\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2008\",\n      \"gpa\": \"73/100\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        15\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        23\n      ]\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        31\n      ]\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        37\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.17,
+    "education": 2.91,
+    "work": 6.85,
+    "total": 12.93
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1244,
+        "generated": 168,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1342,
+        "generated": 148,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1289,
+        "generated": 401,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

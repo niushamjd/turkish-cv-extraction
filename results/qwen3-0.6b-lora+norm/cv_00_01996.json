@@ -1,0 +1,151 @@
+{
+  "id": "cv_00_01996",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Şimşek",
+        "email": "eren.simsek@yandex.com",
+        "phone": "0546-589-54-70",
+        "currentLocation": "İstanbul",
+        "headline": "Marka Yöneticisi",
+        "links": [
+          "https://www.linkedin.com/in/erensimsek"
+        ]
+      },
+      "skills": [
+        "Google Ads",
+        "CRM",
+        "Google Analytics",
+        "HubSpot",
+        "Hootsuite",
+        "Canva",
+        "Excel",
+        "Adobe Photoshop",
+        "Marka Yönetimi",
+        "SEO"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme Yönetimi",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "84/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hürriyet",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2025-02",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "Koton",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2022-12",
+          "endDate": "2024-12",
+          "location": "",
+          "descriptionLines": [
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2018-08",
+          "endDate": "2022-07",
+          "location": "",
+          "descriptionLines": [
+            15,
+            18
+          ]
+        },
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2014-02",
+          "endDate": "2018-02",
+          "location": "",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2012-06",
+          "endDate": "2012-08",
+          "location": "",
+          "descriptionLines": [
+            23,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Eren Şimşek\",\n    \"email\": \"eren.simsek@yandex.com\",\n    \"phone\": \"0546-589-54-70\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/erensimsek\"\n    ]\n  },\n  \"skills\": [\n    \"Google Ads\",\n    \"CRM\",\n    \"Google Analytics\",\n    \"HubSpot\",\n    \"Hootsuite\",\n    \"Canva\",\n    \"Excel\",\n    \"Adobe Photoshop\",\n    \"Marka Yönetimi\",\n    \"SEO\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"84/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2025-02\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2022-12\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        13\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2018-08\",\n      \"endDate\": \"2022-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        15,\n        18\n      ]\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2018-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2012-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        25\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.99,
+    "education": 2.17,
+    "work": 6.63,
+    "total": 12.79
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1246,
+        "generated": 220,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1344,
+        "generated": 100,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1291,
+        "generated": 386,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

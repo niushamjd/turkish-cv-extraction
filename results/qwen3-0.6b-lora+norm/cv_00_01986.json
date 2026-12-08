@@ -1,0 +1,166 @@
+{
+  "id": "cv_00_01986",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Güler",
+        "email": "ali_guler@gmail.com",
+        "phone": "+90 538 410 35 64",
+        "currentLocation": "Ankara",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/aliguler"
+        ]
+      },
+      "skills": [
+        "GD&T",
+        "SolidWorks",
+        "Minitab",
+        "Kaizen",
+        "CATIA",
+        "Lean Manufacturing",
+        "ISO 9001",
+        "AutoCAD",
+        "MATLAB"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Otomotiv Mühendisliği",
+          "startDate": "2003-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kayseri Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "1999-09",
+          "endDate": "2003-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "TUSAŞ",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2021-01",
+          "endDate": "2025-01",
+          "location": "İstanbul",
+          "descriptionLines": [
+            9,
+            11
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2017-03",
+          "endDate": "2020-12",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            15,
+            17
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Üretim Müdürü",
+          "startDate": "2014-04",
+          "endDate": "2016-11",
+          "location": "Bursa",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Proses Mühendisi",
+          "startDate": "2010-07",
+          "endDate": "2014-04",
+          "location": "İzmir",
+          "descriptionLines": [
+            26,
+            29
+          ]
+        },
+        {
+          "company": "Roketsan",
+          "position": "Proses Mühendisi",
+          "startDate": "2008-11",
+          "endDate": "2010-06",
+          "location": "İzmir",
+          "descriptionLines": [
+            33,
+            36
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Stajyeri",
+          "startDate": "2007-06",
+          "endDate": "2007-08",
+          "location": "Bursa",
+          "descriptionLines": [
+            40,
+            42
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ali Güler\",\n    \"email\": \"ali_guler@gmail.com\",\n    \"phone\": \"+90 538 410 35 64\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/aliguler\"\n    ]\n  },\n  \"skills\": [\n    \"GD&T\",\n    \"SolidWorks\",\n    \"Minitab\",\n    \"Kaizen\",\n    \"CATIA\",\n    \"Lean Manufacturing\",\n    \"ISO 9001\",\n    \"AutoCAD\",\n    \"MATLAB\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Otomotiv Mühendisliği\",\n      \"startDate\": \"2003-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kayseri Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"1999-09\",\n      \"endDate\": \"2003-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2025-01\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        9,\n        11\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2017-03\",\n      \"endDate\": \"2020-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        15,\n        17\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2014-04\",\n      \"endDate\": \"2016-11\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2010-07\",\n      \"endDate\": \"2014-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        26,\n        29\n      ]\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2008-11\",\n      \"endDate\": \"2010-06\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        33,\n        36\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2007-06\",\n      \"endDate\": \"2007-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        40,\n        42\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.44,
+    "education": 3.11,
+    "work": 8.26,
+    "total": 14.809999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1489,
+        "generated": 173,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1587,
+        "generated": 150,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1534,
+        "generated": 478,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

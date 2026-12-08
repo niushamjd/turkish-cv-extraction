@@ -1,0 +1,144 @@
+{
+  "id": "cv_00_00142",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Özkan",
+        "email": "tolgaozkan95@outlook.com",
+        "phone": "+90 538 822 6396",
+        "currentLocation": "Samsun",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/tolgaozkan"
+        ]
+      },
+      "skills": [
+        "Google Ads",
+        "Meta Ads",
+        "Google Analytics",
+        "SEO",
+        "E-posta Pazarlaması",
+        "İçerik Pazarlaması",
+        "SEM",
+        "Canva"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "3.69/4",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2026-02",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            14
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2024-10",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": [
+            16,
+            17
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2023-04",
+          "endDate": "2024-04",
+          "location": "",
+          "descriptionLines": [
+            19,
+            21
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2021-06",
+          "endDate": "2023-03",
+          "location": "",
+          "descriptionLines": [
+            23,
+            24
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2017-10",
+          "endDate": "2021-02",
+          "location": "",
+          "descriptionLines": [
+            26,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Özkan\",\n    \"email\": \"tolgaozkan95@outlook.com\",\n    \"phone\": \"+90 538 822 6396\",\n    \"currentLocation\": \"Samsun\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/tolgaozkan\"\n    ]\n  },\n  \"skills\": [\n    \"Google Ads\",\n    \"Meta Ads\",\n    \"Google Analytics\",\n    \"SEO\",\n    \"E-posta Pazarlaması\",\n    \"İçerik Pazarlaması\",\n    \"SEM\",\n    \"Canva\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"3.69/4\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2026-02\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        14\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2024-10\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        17\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2023-04\",\n      \"endDate\": \"2024-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        21\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2021-06\",\n      \"endDate\": \"2023-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        24\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2017-10\",\n      \"endDate\": \"2021-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        27\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.0,
+    "education": 1.8,
+    "work": 5.79,
+    "total": 10.59
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1127,
+        "generated": 182,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1225,
+        "generated": 92,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1172,
+        "generated": 378,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

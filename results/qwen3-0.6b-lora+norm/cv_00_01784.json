@@ -1,0 +1,126 @@
+{
+  "id": "cv_00_01784",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şükrü Kaya",
+        "email": "sukru_kaya@gmail.com",
+        "phone": "+90 (532) 773 4544",
+        "currentLocation": "Ankara",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "www.linkedin.com/in/sukrukaya",
+          "github.com/sukrukaya"
+        ]
+      },
+      "skills": [
+        "Kotlin",
+        "Kafka",
+        "Redis",
+        "SQL",
+        "Java",
+        "Node.js",
+        "Python",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Master",
+          "major": "Bilişim Sistemleri",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Getir",
+          "position": "Frontend Geliştirici",
+          "startDate": "2025-11",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            31,
+            37
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2024-06",
+          "endDate": "2024-08",
+          "location": "Bursa",
+          "descriptionLines": [
+            41,
+            43
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Şükrü Kaya\",\n    \"email\": \"sukru_kaya@gmail.com\",\n    \"phone\": \"+90 (532) 773 4544\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/sukrukaya\",\n      \"github.com/sukrukaya\"\n    ]\n  },\n  \"skills\": [\n    \"Kotlin\",\n    \"Kafka\",\n    \"Redis\",\n    \"SQL\",\n    \"Java\",\n    \"Node.js\",\n    \"Python\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilişim Sistemleri\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2025-11\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        31,\n        37\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2024-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        41,\n        43\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.6,
+    "education": 2.81,
+    "work": 2.96,
+    "total": 9.370000000000001
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1064,
+        "generated": 204,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1162,
+        "generated": 149,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1109,
+        "generated": 161,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

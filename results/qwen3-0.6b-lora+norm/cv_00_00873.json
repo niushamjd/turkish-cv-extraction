@@ -1,0 +1,168 @@
+{
+  "id": "cv_00_00873",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Acar",
+        "email": "kaan_acar@hotmail.com",
+        "phone": "05384912580",
+        "currentLocation": "Antalya",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/kaanacar",
+          "github.com/kaanacar",
+          "kaanacar.dev"
+        ]
+      },
+      "skills": [
+        "CI/CD",
+        "Microservices",
+        "Kubernetes",
+        "Python",
+        "Spring Boot",
+        "React",
+        "SQL",
+        "Linux",
+        "Git",
+        "Etkili İletişim",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Mimarı",
+          "startDate": "2024-12",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Mimarı",
+          "startDate": "2023-12",
+          "endDate": "2024-12",
+          "location": "",
+          "descriptionLines": [
+            12,
+            12
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Backend Developer",
+          "startDate": "2020-09",
+          "endDate": "2023-11",
+          "location": "",
+          "descriptionLines": [
+            14,
+            14
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2017-11",
+          "endDate": "2020-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2016-07",
+          "endDate": "2016-09",
+          "location": "",
+          "descriptionLines": [
+            18,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Kaan Acar\",\n    \"email\": \"kaan_acar@hotmail.com\",\n    \"phone\": \"05384912580\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/kaanacar\",\n      \"github.com/kaanacar\",\n      \"kaanacar.dev\"\n    ]\n  },\n  \"skills\": [\n    \"CI/CD\",\n    \"Microservices\",\n    \"Kubernetes\",\n    \"Python\",\n    \"Spring Boot\",\n    \"React\",\n    \"SQL\",\n    \"Linux\",\n    \"Git\",\n    \"Etkili İletişim\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2024-12\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2023-12\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        12\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2023-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        14\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2017-11\",\n      \"endDate\": \"2020-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2016-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        18\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.39,
+    "education": 2.56,
+    "work": 6.5,
+    "total": 12.45
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1001,
+        "generated": 216,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1099,
+        "generated": 152,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1046,
+        "generated": 436,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "cv_00_01974",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "HALİL ÖZDEMİR",
+        "email": "halil_ozdemir@yandex.com",
+        "phone": "05389919460",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Excel",
+        "Bordro",
+        "SAP HR",
+        "Yetkinlik Bazlı Mülakat",
+        "LinkedIn Recruiter",
+        "Workday",
+        "Mülakat Teknikleri"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "2.67 / 4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Doğuş Grubu",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2017-10",
+          "endDate": "2020-05",
+          "location": "",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "Kıdemli İK İş Ortağı",
+          "startDate": "2014-11",
+          "endDate": "2017-09",
+          "location": "",
+          "descriptionLines": [
+            14,
+            14
+          ]
+        },
+        {
+          "company": "Kariyer.net",
+          "position": "Kıdemli İK İş Ortağı",
+          "startDate": "2013-09",
+          "endDate": "2014-07",
+          "location": "",
+          "descriptionLines": [
+            18,
+            19
+          ]
+        },
+        {
+          "company": "Doğuş Grubu",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "2012-11",
+          "endDate": "2013-09",
+          "location": "",
+          "descriptionLines": [
+            23,
+            23
+          ]
+        },
+        {
+          "company": "Koç Holding",
+          "position": "İK Uzman Yardımcısı",
+          "startDate": "2009-11",
+          "endDate": "2012-09",
+          "location": "",
+          "descriptionLines": [
+            27,
+            28
+          ]
+        },
+        {
+          "company": "Randstad",
+          "position": "Stajyer",
+          "startDate": "2008-06",
+          "endDate": "2008-07",
+          "location": "",
+          "descriptionLines": [
+            32,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"HALİL ÖZDEMİR\",\n    \"email\": \"halil_ozdemir@yandex.com\",\n    \"phone\": \"05389919460\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Bordro\",\n    \"SAP HR\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"LinkedIn Recruiter\",\n    \"Workday\",\n    \"Mülakat Teknikleri\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"2.67 / 4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Doğuş Grubu\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2017-10\",\n      \"endDate\": \"2020-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"Kıdemli İK İş Ortağı\",\n      \"startDate\": \"2014-11\",\n      \"endDate\": \"2017-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        14\n      ]\n    },\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"Kıdemli İK İş Ortağı\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2014-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        19\n      ]\n    },\n    {\n      \"company\": \"Doğuş Grubu\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"2012-11\",\n      \"endDate\": \"2013-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        23\n      ]\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"İK Uzman Yardımcısı\",\n      \"startDate\": \"2009-11\",\n      \"endDate\": \"2012-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        27,\n        28\n      ]\n    },\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        33\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.26,
+    "education": 2.16,
+    "work": 7.96,
+    "total": 13.379999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1175,
+        "generated": 176,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1273,
+        "generated": 101,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1220,
+        "generated": 474,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

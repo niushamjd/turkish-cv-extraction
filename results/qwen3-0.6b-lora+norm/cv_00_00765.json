@@ -1,0 +1,128 @@
+{
+  "id": "cv_00_00765",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "GİZEM DOĞAN",
+        "email": "gizemdogan@outlook.com",
+        "phone": "+905054674865",
+        "currentLocation": "İstanbul",
+        "headline": "Yazılım Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "Kafka",
+        "Docker",
+        "Java",
+        "Spring Boot",
+        "Problem Çözme",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2010-09",
+          "endDate": "2012-06",
+          "gpa": "2,74/4,00",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "2.43 / 4.00",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2000-09",
+          "endDate": "2004-06",
+          "gpa": "",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Obss",
+          "position": "Frontend Geliştirici",
+          "startDate": "2012-08",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Param",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2009-08",
+          "endDate": "2012-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2008-06",
+          "endDate": "2008-07",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"GİZEM DOĞAN\",\n    \"email\": \"gizemdogan@outlook.com\",\n    \"phone\": \"+905054674865\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Kafka\",\n    \"Docker\",\n    \"Java\",\n    \"Spring Boot\",\n    \"Problem Çözme\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"2,74/4,00\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"2.43 / 4.00\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2000-09\",\n      \"endDate\": \"2004-06\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2012-08\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2009-08\",\n      \"endDate\": \"2012-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.73,
+    "education": 4.11,
+    "work": 3.06,
+    "total": 9.9
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 967,
+        "generated": 169,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1065,
+        "generated": 264,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1012,
+        "generated": 192,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

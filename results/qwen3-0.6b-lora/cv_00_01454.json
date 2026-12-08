@@ -1,0 +1,142 @@
+{
+  "id": "cv_00_01454",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Uğur Ateş",
+        "email": "uates@gmail.com",
+        "phone": "0 (544) 817 60 30",
+        "currentLocation": "Ankara",
+        "headline": "Finansal Analist",
+        "links": [
+          "linkedin.com/in/ugurates"
+        ]
+      },
+      "skills": [
+        "Nakit Akış Yönetimi",
+        "Excel",
+        "SQL",
+        "Power BI",
+        "Bütçeleme",
+        "Bloomberg"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Master",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2024-09",
+          "endDate": "2026-06",
+          "gpa": "3.45/4",
+          "location": "Ankara"
+        },
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Uluslararası Ticaret ve Finansman",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": "Trabzon"
+        },
+        {
+          "school": "Erkan Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2014-09",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": "Konya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2025-05",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            22,
+            23
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Finansal Analist",
+          "startDate": "2022-07",
+          "endDate": "2025-03",
+          "location": "Bursa",
+          "descriptionLines": [
+            25,
+            29
+          ]
+        },
+        {
+          "company": "Vakıfbank",
+          "position": "Denetim Stajyeri",
+          "startDate": "2021-06",
+          "endDate": "2021-07",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            31,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Uğur Ateş\",\n    \"email\": \"uates@gmail.com\",\n    \"phone\": \"0 (544) 817 60 30\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": [\n      \"linkedin.com/in/ugurates\"\n    ]\n  },\n  \"skills\": [\n    \"Nakit Akış Yönetimi\",\n    \"Excel\",\n    \"SQL\",\n    \"Power BI\",\n    \"Bütçeleme\",\n    \"Bloomberg\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"3.45/4\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Uluslararası Ticaret ve Finansman\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"Trabzon\"\n    },\n    {\n      \"school\": \"Erkan Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2025-05\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        22,\n        23\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2022-07\",\n      \"endDate\": \"2025-03\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        25,\n        29\n      ]\n    },\n    {\n      \"company\": \"Vakıfbank\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2021-06\",\n      \"endDate\": \"2021-07\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        31,\n        32\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.28,
+    "education": 4.01,
+    "work": 3.92,
+    "total": 11.209999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1148,
+        "generated": 202,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1246,
+        "generated": 249,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1193,
+        "generated": 245,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

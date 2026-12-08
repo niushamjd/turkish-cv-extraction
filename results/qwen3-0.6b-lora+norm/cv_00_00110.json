@@ -1,0 +1,139 @@
+{
+  "id": "cv_00_00110",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Karaca",
+        "email": "begumkaraca86@gmail.com",
+        "phone": "+905356652520",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/begumkaraca",
+          "begumkaraca.com"
+        ]
+      },
+      "skills": [
+        "İş Hukuku",
+        "Performans Yönetimi",
+        "Yetkinlik Bazlı Mülakat",
+        "LinkedIn Recruiter",
+        "Eğitim ve Gelişim",
+        "Takım Çalışması",
+        "Jira",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Master",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2021-09",
+          "endDate": "2023-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Çukurova Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Kamu Yönetimi",
+          "startDate": "2017-09",
+          "endDate": "2021-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Şimşek Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Randstad",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2026-07",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Randstad",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "2023-04",
+          "endDate": "2026-07",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "2021-11",
+          "endDate": "2023-04",
+          "location": "",
+          "descriptionLines": [
+            18,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Begüm Karaca\",\n    \"email\": \"begumkaraca86@gmail.com\",\n    \"phone\": \"+905356652520\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/begumkaraca\",\n      \"begumkaraca.com\"\n    ]\n  },\n  \"skills\": [\n    \"İş Hukuku\",\n    \"Performans Yönetimi\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"LinkedIn Recruiter\",\n    \"Eğitim ve Gelişim\",\n    \"Takım Çalışması\",\n    \"Jira\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Çukurova Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Kamu Yönetimi\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Şimşek Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2026-07\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2023-04\",\n      \"endDate\": \"2026-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"2021-11\",\n      \"endDate\": \"2023-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.15,
+    "education": 3.46,
+    "work": 3.57,
+    "total": 10.18
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1097,
+        "generated": 193,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1195,
+        "generated": 212,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1142,
+        "generated": 222,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

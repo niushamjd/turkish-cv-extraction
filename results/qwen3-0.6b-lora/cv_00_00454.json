@@ -1,0 +1,155 @@
+{
+  "id": "cv_00_00454",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Koç",
+        "email": "omerkoc96@hotmail.com",
+        "phone": "+90 541 987 34 92",
+        "currentLocation": "İstanbul",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://www.linkedin.com/in/omerkoc"
+        ]
+      },
+      "skills": [
+        "Spring Boot",
+        "Flutter",
+        "JavaScript",
+        "PostgreSQL",
+        "Linux",
+        "Java",
+        "Kotlin",
+        "AWS",
+        "C#"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Japonca",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2020-09",
+          "endDate": "2022-06",
+          "gpa": "2.66",
+          "location": "Sakarya"
+        },
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2023-07",
+          "endDate": "2026-04",
+          "location": "",
+          "descriptionLines": [
+            32,
+            35
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2020-02",
+          "endDate": "2023-05",
+          "location": "",
+          "descriptionLines": [
+            39,
+            40
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2017-07",
+          "endDate": "2017-09",
+          "location": "",
+          "descriptionLines": [
+            44,
+            50
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2018-06",
+          "endDate": "2018-08",
+          "location": "",
+          "descriptionLines": [
+            54,
+            58
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ömer Koç\",\n    \"email\": \"omerkoc96@hotmail.com\",\n    \"phone\": \"+90 541 987 34 92\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://www.linkedin.com/in/omerkoc\"\n    ]\n  },\n  \"skills\": [\n    \"Spring Boot\",\n    \"Flutter\",\n    \"JavaScript\",\n    \"PostgreSQL\",\n    \"Linux\",\n    \"Java\",\n    \"Kotlin\",\n    \"AWS\",\n    \"C#\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"2.66\",\n      \"location\": \"Sakarya\"\n    },\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2023-07\",\n      \"endDate\": \"2026-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        35\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2020-02\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        39,\n        40\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2017-07\",\n      \"endDate\": \"2017-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        44,\n        50\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        54,\n        58\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.33,
+    "education": 2.98,
+    "work": 6.01,
+    "total": 12.32
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1351,
+        "generated": 194,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1449,
+        "generated": 167,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1396,
+        "generated": 382,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

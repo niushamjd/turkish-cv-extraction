@@ -1,0 +1,126 @@
+{
+  "id": "cv_00_01464",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Barış Şimşek",
+        "email": "barissimsek@hotmail.com",
+        "phone": "+90 535 805 7192",
+        "currentLocation": "",
+        "headline": "Veri Bilimci",
+        "links": [
+          "https://www.linkedin.com/in/barissimsek",
+          "https://github.com/barissimsek"
+        ]
+      },
+      "skills": [
+        "Hadoop",
+        "R",
+        "Tableau",
+        "NLP",
+        "Spark",
+        "scikit-learn",
+        "Power BI",
+        "A/B Testi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2005-09",
+          "endDate": "2010-06",
+          "gpa": "2,85/4,00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "85/100",
+          "location": "Kayseri"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2014-11",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            11,
+            12
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Veri Analisti",
+          "startDate": "2010-12",
+          "endDate": "2014-06",
+          "location": "",
+          "descriptionLines": [
+            16,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Barış Şimşek\",\n    \"email\": \"barissimsek@hotmail.com\",\n    \"phone\": \"+90 535 805 7192\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Bilimci\",\n    \"links\": [\n      \"https://www.linkedin.com/in/barissimsek\",\n      \"https://github.com/barissimsek\"\n    ]\n  },\n  \"skills\": [\n    \"Hadoop\",\n    \"R\",\n    \"Tableau\",\n    \"NLP\",\n    \"Spark\",\n    \"scikit-learn\",\n    \"Power BI\",\n    \"A/B Testi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"2,85/4,00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"85/100\",\n      \"location\": \"Kayseri\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2014-11\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        12\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2010-12\",\n      \"endDate\": \"2014-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        19\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.25,
+    "education": 2.83,
+    "work": 2.64,
+    "total": 8.72
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1042,
+        "generated": 204,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1140,
+        "generated": 170,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1087,
+        "generated": 159,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "cv_00_01453",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Burak Erdoğan",
+        "email": "burak_erdogan@outlook.com",
+        "phone": "+90 (555) 118 4132",
+        "currentLocation": "Ankara",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/burakerdogan"
+        ]
+      },
+      "skills": [
+        "JavaScript",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Flutter",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2010",
+          "endDate": "2015",
+          "gpa": "3.32",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2006",
+          "endDate": "2010",
+          "gpa": "72/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Getir",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2021",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Insider",
+          "position": "Frontend Geliştirici",
+          "startDate": "2017",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2015",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2014",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Burak Erdoğan\",\n    \"email\": \"burak_erdogan@outlook.com\",\n    \"phone\": \"+90 (555) 118 4132\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/burakerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"JavaScript\",\n    \"PostgreSQL\",\n    \"RabbitMQ\",\n    \"Flutter\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"3.32\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"72/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.66,
+    "education": 2.46,
+    "work": 4.58,
+    "total": 9.7
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 889,
+        "generated": 168,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 987,
+        "generated": 149,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 934,
+        "generated": 305,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "cv_00_01473",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şükrü Güneş",
+        "email": "sukru.gunes32@gmail.com",
+        "phone": "0555-258-85-24",
+        "currentLocation": "Gaziantep",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "www.linkedin.com/in/sukrugunes"
+        ]
+      },
+      "skills": [
+        "Docker",
+        "JavaScript",
+        "Kotlin",
+        "Python",
+        "RabbitMQ",
+        "Node.js",
+        "SQL",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Master",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2014-09",
+          "endDate": "2016-06",
+          "gpa": "2,57/4,00",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "3.05/4.00",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Adana Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "70/100",
+          "location": "Adana"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Senior Backend Developer",
+          "startDate": "2022-10",
+          "endDate": "2024-10",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Yazılım Mimarı",
+          "startDate": "2020-12",
+          "endDate": "2022-04",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Senior Backend Developer",
+          "startDate": "2017-12",
+          "endDate": "2020-08",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Peak Games",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2014-08",
+          "endDate": "2017-08",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Getir",
+          "position": "Frontend Geliştirici",
+          "startDate": "2013-09",
+          "endDate": "2014-07",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            15,
+            15
+          ]
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2012-06",
+          "endDate": "2012-07",
+          "location": "Bursa",
+          "descriptionLines": [
+            17,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Şükrü Güneş\",\n    \"email\": \"sukru.gunes32@gmail.com\",\n    \"phone\": \"0555-258-85-24\",\n    \"currentLocation\": \"Gaziantep\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/sukrugunes\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"JavaScript\",\n    \"Kotlin\",\n    \"Python\",\n    \"RabbitMQ\",\n    \"Node.js\",\n    \"SQL\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"2,57/4,00\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"3.05/4.00\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Adana Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"70/100\",\n      \"location\": \"Adana\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2022-10\",\n      \"endDate\": \"2024-10\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2020-12\",\n      \"endDate\": \"2022-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2017-12\",\n      \"endDate\": \"2020-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2014-08\",\n      \"endDate\": \"2017-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2014-07\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        15,\n        15\n      ]\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2012-07\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        17,\n        17\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.14,
+    "education": 4.25,
+    "work": 6.51,
+    "total": 13.9
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1109,
+        "generated": 193,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1207,
+        "generated": 268,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1154,
+        "generated": 430,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

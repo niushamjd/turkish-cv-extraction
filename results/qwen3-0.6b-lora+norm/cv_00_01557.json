@@ -1,0 +1,142 @@
+{
+  "id": "cv_00_01557",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Güler",
+        "email": "pinarguler@yandex.com",
+        "phone": "+90 546 575 12 83",
+        "currentLocation": "",
+        "headline": "Backend Geliştirici",
+        "links": [
+          "linkedin.com/in/pinarguler",
+          "github.com/pinarguler"
+        ]
+      },
+      "skills": [
+        "Node.js",
+        "CI/CD",
+        "Redis",
+        "React"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme Yönetimi",
+          "startDate": "2005",
+          "endDate": "2007",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2020",
+          "endDate": "2021",
+          "location": "İstanbul",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2016",
+          "endDate": "2019",
+          "location": "İstanbul",
+          "descriptionLines": [
+            16,
+            20
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Mimarı",
+          "startDate": "2014",
+          "endDate": "2016",
+          "location": "İzmir",
+          "descriptionLines": [
+            22,
+            23
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Backend Developer",
+          "startDate": "2010",
+          "endDate": "2013",
+          "location": "Bursa",
+          "descriptionLines": [
+            25,
+            29
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2007",
+          "endDate": "2009",
+          "location": "İstanbul",
+          "descriptionLines": [
+            31,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Pınar Güler\",\n    \"email\": \"pinarguler@yandex.com\",\n    \"phone\": \"+90 546 575 12 83\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/pinarguler\",\n      \"github.com/pinarguler\"\n    ]\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"CI/CD\",\n    \"Redis\",\n    \"React\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2005\",\n      \"endDate\": \"2007\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2021\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        12,\n        14\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2019\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        16,\n        20\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2016\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        22,\n        23\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2013\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        25,\n        29\n      ]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2007\",\n      \"endDate\": \"2009\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        31,\n        32\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.7,
+    "education": 1.71,
+    "work": 5.84,
+    "total": 10.25
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1257,
+        "generated": 155,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1355,
+        "generated": 80,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1302,
+        "generated": 375,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "cv_00_00501",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Polat",
+        "email": "oguz_polat@hotmail.com",
+        "phone": "+90 551 568 3020",
+        "currentLocation": "Ankara",
+        "headline": "Finansal Analist",
+        "links": [
+          "https://www.linkedin.com/in/oguzpolat"
+        ]
+      },
+      "skills": [
+        "Nakit Akış Yönetimi",
+        "Bütçeleme",
+        "SQL",
+        "VUK",
+        "Bloomberg",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Rusça",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2018-09",
+          "endDate": "2020-06",
+          "gpa": "3,84/4,00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Borusan Holding",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2023-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            7,
+            11
+          ]
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2021-03",
+          "endDate": "2022-07",
+          "location": "",
+          "descriptionLines": [
+            15,
+            17
+          ]
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Finansal Analist",
+          "startDate": "2018-04",
+          "endDate": "2021-03",
+          "location": "",
+          "descriptionLines": [
+            21,
+            23
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Finansal Analist",
+          "startDate": "2017-01",
+          "endDate": "2018-02",
+          "location": "",
+          "descriptionLines": [
+            27,
+            28
+          ]
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetim Stajyeri",
+          "startDate": "2014-07",
+          "endDate": "2014-09",
+          "location": "",
+          "descriptionLines": [
+            32,
+            33
+          ]
+        },
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finans Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "",
+          "descriptionLines": [
+            37,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Polat\",\n    \"email\": \"oguz_polat@hotmail.com\",\n    \"phone\": \"+90 551 568 3020\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": [\n      \"https://www.linkedin.com/in/oguzpolat\"\n    ]\n  },\n  \"skills\": [\n    \"Nakit Akış Yönetimi\",\n    \"Bütçeleme\",\n    \"SQL\",\n    \"VUK\",\n    \"Bloomberg\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"3,84/4,00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        7,\n        11\n      ]\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2022-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        15,\n        17\n      ]\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2018-04\",\n      \"endDate\": \"2021-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        23\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2018-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        27,\n        28\n      ]\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2014-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        33\n      ]\n    },\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finans Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        37,\n        39\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.19,
+    "education": 2.97,
+    "work": 7.11,
+    "total": 13.27
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1342,
+        "generated": 187,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1440,
+        "generated": 167,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1387,
+        "generated": 459,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

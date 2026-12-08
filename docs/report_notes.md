@@ -190,3 +190,21 @@ Setup: `Qwen/Qwen3-0.6B` (bf16) via mlx-lm 0.32.2 on the M1 Pro, `baselines/qwen
 - 1% parse failures.
 
 This is the baseline the LoRA fine-tuning has to beat; most of these errors (format, entry structure, pointers) are exactly what supervised examples teach.
+
+## 10. Qwen3-0.6B + LoRA fine-tuned (the "after" score)
+
+- Training: `training/lora_qwen3.yaml`, 5,400 examples (1,800 train CVs × 3 tasks), 1 epoch = 2,700 steps (batch 2, grad. accumulation 2), LoRA rank 16 on all layers, lr 1e-4 cosine, max length 2,560 tokens. Test CVs never in training.
+- Took about 4 h on M1 Pro (≈5 s/step), 6.4 GB peak memory; adapter 40 MB.
+- Validation loss: 0.32 (start) → 0.035 (step 300) → 0.005 (600) → ≈0.001 from step 1,200 on: the model learned the output format early.
+- Same script and prompts as the zero-shot run, only `--adapter` added.
+
+| task | zero-shot | fine-tuned |
+|---|---|---|
+| basic | 0.709 | 0.999 |
+| education | 0.311 | 0.999 |
+| work | 0.338 | 1.000 |
+| **overall** | **0.455** | **0.999** (P 1.000, R 0.999) |
+
+- Hallucination 28.8% → 0.0%; description pointers exact 3.8% → 99.7%; 0 parse failures; 11 s per CV.
+- Only remaining errors: basic.email 0.98, education.location 0.99. Post-normalization changes nothing (output already in the schema format).
+- **Caveat:** the test CVs come from the same generator and templates as the training CVs, so this mostly shows the model learned our synthetic distribution and format. The real test is the real CVs (labels pending), plus unseen layouts.

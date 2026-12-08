@@ -1,0 +1,169 @@
+{
+  "id": "cv_00_00304",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Melis Şahin",
+        "email": "msahin@hotmail.com",
+        "phone": "0533 203 86 71",
+        "currentLocation": "",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": []
+      },
+      "skills": [
+        "Node.js",
+        "RabbitMQ",
+        "Kotlin",
+        "CI/CD",
+        "Java",
+        "Go",
+        "SQL",
+        "Spring Boot"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Master",
+          "major": "Bilişim Sistemleri",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "gpa": "68",
+          "location": ""
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Samsun Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sahibinden.com",
+          "position": "Yazılım Mimarı",
+          "startDate": "2022-02",
+          "endDate": "2025-05",
+          "location": "Antalya",
+          "descriptionLines": [
+            25,
+            31
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2020-08",
+          "endDate": "2021-11",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            35,
+            37
+          ]
+        },
+        {
+          "company": "Insider",
+          "position": "Senior Backend Developer",
+          "startDate": "2019-02",
+          "endDate": "2020-05",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Takım Lideri",
+          "startDate": "2017-04",
+          "endDate": "2018-08",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Frontend Geliştirici",
+          "startDate": "2014-02",
+          "endDate": "2016-11",
+          "location": "İzmir",
+          "descriptionLines": [
+            47,
+            51
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2012-06",
+          "endDate": "2012-07",
+          "location": "İzmir",
+          "descriptionLines": [
+            55,
+            60
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Melis Şahin\",\n    \"email\": \"msahin@hotmail.com\",\n    \"phone\": \"0533 203 86 71\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"RabbitMQ\",\n    \"Kotlin\",\n    \"CI/CD\",\n    \"Java\",\n    \"Go\",\n    \"SQL\",\n    \"Spring Boot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilişim Sistemleri\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"68\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Samsun Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2022-02\",\n      \"endDate\": \"2025-05\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        25,\n        31\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2020-08\",\n      \"endDate\": \"2021-11\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        35,\n        37\n      ]\n    },\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2019-02\",\n      \"endDate\": \"2020-05\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2017-04\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2016-11\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        47,\n        51\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2012-07\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        55,\n        60\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.16,
+    "education": 3.86,
+    "work": 7.31,
+    "total": 14.33
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1502,
+        "generated": 177,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1600,
+        "generated": 223,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1547,
+        "generated": 464,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

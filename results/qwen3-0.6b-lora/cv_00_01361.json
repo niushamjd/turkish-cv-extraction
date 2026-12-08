@@ -1,0 +1,181 @@
+{
+  "id": "cv_00_01361",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gizem Uçar",
+        "email": "gizem.ucar@gmail.com",
+        "phone": "+905459677340",
+        "currentLocation": "Kayseri",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/gizemucar",
+          "github.com/gizemucar",
+          "gizemucar.dev"
+        ]
+      },
+      "skills": [
+        "RabbitMQ",
+        "MongoDB",
+        "Spring Boot",
+        "TypeScript",
+        "SQL",
+        "Redis",
+        "JavaScript",
+        "Docker",
+        "REST API",
+        "CI/CD",
+        "PostgreSQL"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme Yönetimi",
+          "startDate": "2007-09",
+          "endDate": "2009-06",
+          "gpa": "3,46/4,00",
+          "location": ""
+        },
+        {
+          "school": "Ankara Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2006-06",
+          "gpa": "77/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2019-12",
+          "endDate": "2023-05",
+          "location": "",
+          "descriptionLines": [
+            10,
+            14
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016-08",
+          "endDate": "2019-06",
+          "location": "",
+          "descriptionLines": [
+            18,
+            21
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Senior Backend Developer",
+          "startDate": "2012-11",
+          "endDate": "2016-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2011-03",
+          "endDate": "2012-10",
+          "location": "",
+          "descriptionLines": [
+            28,
+            29
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2010-02",
+          "endDate": "2011-02",
+          "location": "",
+          "descriptionLines": [
+            33,
+            34
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2007-06",
+          "endDate": "2007-07",
+          "location": "",
+          "descriptionLines": [
+            38,
+            42
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2008-07",
+          "endDate": "2008-09",
+          "location": "",
+          "descriptionLines": [
+            46,
+            48
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gizem Uçar\",\n    \"email\": \"gizem.ucar@gmail.com\",\n    \"phone\": \"+905459677340\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/gizemucar\",\n      \"github.com/gizemucar\",\n      \"gizemucar.dev\"\n    ]\n  },\n  \"skills\": [\n    \"RabbitMQ\",\n    \"MongoDB\",\n    \"Spring Boot\",\n    \"TypeScript\",\n    \"SQL\",\n    \"Redis\",\n    \"JavaScript\",\n    \"Docker\",\n    \"REST API\",\n    \"CI/CD\",\n    \"PostgreSQL\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"3,46/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Ankara Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"77/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2019-12\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        14\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2019-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        21\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2012-11\",\n      \"endDate\": \"2016-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2011-03\",\n      \"endDate\": \"2012-10\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        28,\n        29\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2010-02\",\n      \"endDate\": \"2011-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        33,\n        34\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2007-06\",\n      \"endDate\": \"2007-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        38,\n        42\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2008-07\",\n      \"endDate\": \"2008-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        46,\n        48\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.78,
+    "education": 3.02,
+    "work": 8.5,
+    "total": 15.3
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1616,
+        "generated": 216,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1714,
+        "generated": 160,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1661,
+        "generated": 540,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

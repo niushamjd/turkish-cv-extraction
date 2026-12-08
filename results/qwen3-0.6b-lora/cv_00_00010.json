@@ -1,0 +1,124 @@
+{
+  "id": "cv_00_00010",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Sıla Ece Işık",
+        "email": "sila_isik@gmail.com",
+        "phone": "+90 (543) 543 6367",
+        "currentLocation": "Kayseri",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/silaisik"
+        ]
+      },
+      "skills": [
+        "Google Ads",
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "Hootsuite",
+        "Meta Ads",
+        "SEM"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2009-09",
+          "endDate": "2014-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Acar Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2010-06",
+          "gpa": "",
+          "location": "Gaziantep"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2018-04",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2014-07",
+          "endDate": "2017-10",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koton",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2013-06",
+          "endDate": "2013-07",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Sıla Ece Işık\",\n    \"email\": \"sila_isik@gmail.com\",\n    \"phone\": \"+90 (543) 543 6367\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/silaisik\"\n    ]\n  },\n  \"skills\": [\n    \"Google Ads\",\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"Hootsuite\",\n    \"Meta Ads\",\n    \"SEM\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Acar Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"\",\n      \"location\": \"Gaziantep\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2018-04\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2017-10\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2013-06\",\n      \"endDate\": \"2013-07\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.87,
+    "education": 2.38,
+    "work": 3.21,
+    "total": 8.46
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 836,
+        "generated": 185,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 934,
+        "generated": 145,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 881,
+        "generated": 208,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

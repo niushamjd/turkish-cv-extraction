@@ -1,0 +1,157 @@
+{
+  "id": "cv_00_00214",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ece Tekin",
+        "email": "etekin@gmail.com",
+        "phone": "+905436531824",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/ecetekin"
+        ]
+      },
+      "skills": [
+        "SEM",
+        "Marka Yönetimi",
+        "Excel",
+        "Meta Ads",
+        "SEO",
+        "Google Analytics",
+        "Google Ads",
+        "Canva"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "85",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2023-08",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            9,
+            11
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2020-07",
+          "endDate": "2023-03",
+          "location": "Ankara",
+          "descriptionLines": [
+            15,
+            16
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2017-08",
+          "endDate": "2020-05",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Unilever Türkiye",
+          "position": "İçerik Editörü",
+          "startDate": "2016-01",
+          "endDate": "2017-02",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2014-02",
+          "endDate": "2015-09",
+          "location": "Ankara",
+          "descriptionLines": [
+            26,
+            28
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2011-07",
+          "endDate": "2011-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            32,
+            34
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2012-07",
+          "endDate": "2012-08",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ece Tekin\",\n    \"email\": \"etekin@gmail.com\",\n    \"phone\": \"+905436531824\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/ecetekin\"\n    ]\n  },\n  \"skills\": [\n    \"SEM\",\n    \"Marka Yönetimi\",\n    \"Excel\",\n    \"Meta Ads\",\n    \"SEO\",\n    \"Google Analytics\",\n    \"Google Ads\",\n    \"Canva\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"85\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2023-08\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        9,\n        11\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2020-07\",\n      \"endDate\": \"2023-03\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        15,\n        16\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2017-08\",\n      \"endDate\": \"2020-05\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2017-02\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        26,\n        28\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2011-07\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        32,\n        34\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012-07\",\n      \"endDate\": \"2012-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.65,
+    "education": 1.79,
+    "work": 7.94,
+    "total": 12.38
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1240,
+        "generated": 152,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1338,
+        "generated": 88,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1285,
+        "generated": 522,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

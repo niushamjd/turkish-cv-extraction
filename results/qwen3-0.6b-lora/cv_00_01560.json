@@ -1,0 +1,171 @@
+{
+  "id": "cv_00_01560",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hülya Kılıç",
+        "email": "hulya.kilic7@gmail.com",
+        "phone": "+905535307185",
+        "currentLocation": "",
+        "headline": "İK İş Ortağı",
+        "links": []
+      },
+      "skills": [
+        "LinkedIn Recruiter",
+        "Yetkinlik Bazlı Mülakat",
+        "İş Hukuku",
+        "SAP HR",
+        "Performans Yönetimi",
+        "Bordro",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Master",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2007-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Atatürk Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2002-06",
+          "gpa": "",
+          "location": "Mersin"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2015-12",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2013-07",
+          "endDate": "2015-07",
+          "location": "Bursa",
+          "descriptionLines": [
+            7,
+            8
+          ]
+        },
+        {
+          "company": "Migros",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2012-06",
+          "endDate": "2013-04",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2010-06",
+          "endDate": "2012-02",
+          "location": "Bursa",
+          "descriptionLines": [
+            13,
+            14
+          ]
+        },
+        {
+          "company": "Koç Holding",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "2006-11",
+          "endDate": "2010-03",
+          "location": "İzmir",
+          "descriptionLines": [
+            16,
+            20
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2005-06",
+          "endDate": "2005-08",
+          "location": "Bursa",
+          "descriptionLines": [
+            22,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Hülya Kılıç\",\n    \"email\": \"hulya.kilic7@gmail.com\",\n    \"phone\": \"+905535307185\",\n    \"currentLocation\": \"\",\n    \"headline\": \"İK İş Ortağı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"LinkedIn Recruiter\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"İş Hukuku\",\n    \"SAP HR\",\n    \"Performans Yönetimi\",\n    \"Bordro\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Atatürk Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2002-06\",\n      \"gpa\": \"\",\n      \"location\": \"Mersin\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2015-12\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2013-07\",\n      \"endDate\": \"2015-07\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        7,\n        8\n      ]\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2012-06\",\n      \"endDate\": \"2013-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2010-06\",\n      \"endDate\": \"2012-02\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        13,\n        14\n      ]\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2006-11\",\n      \"endDate\": \"2010-03\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        16,\n        20\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        22,\n        25\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.34,
+    "education": 3.68,
+    "work": 7.28,
+    "total": 14.3
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1253,
+        "generated": 201,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1351,
+        "generated": 220,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1298,
+        "generated": 476,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

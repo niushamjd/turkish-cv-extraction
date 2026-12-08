@@ -1,0 +1,139 @@
+{
+  "id": "cv_00_01927",
+  "method": "qwen3-0.6b-lora",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "UĞUR TEKİN",
+        "email": "ugurtekin@yahoo.com",
+        "phone": "0541-422-99-19",
+        "currentLocation": "Denizli",
+        "headline": "Finansal Analist",
+        "links": []
+      },
+      "skills": [
+        "Maliyet Muhasebesi",
+        "Power BI",
+        "Logo Tiger",
+        "Nakit Akış Yönetimi",
+        "Bütçeleme"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "PhD",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "2,35/4,00",
+          "location": ""
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2021-09",
+          "endDate": "2023-06",
+          "gpa": "2.70/4",
+          "location": ""
+        },
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "EY Türkiye",
+          "position": "Kıdemli Denetçi",
+          "startDate": "2024-09",
+          "endDate": "2026-06",
+          "location": "",
+          "descriptionLines": [
+            23,
+            29
+          ]
+        },
+        {
+          "company": "EY Türkiye",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2021-06",
+          "endDate": "2024-09",
+          "location": "",
+          "descriptionLines": [
+            33,
+            38
+          ]
+        },
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finansal Analist",
+          "startDate": "2020-01",
+          "endDate": "2021-05",
+          "location": "",
+          "descriptionLines": [
+            42,
+            47
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"UĞUR TEKİN\",\n    \"email\": \"ugurtekin@yahoo.com\",\n    \"phone\": \"0541-422-99-19\",\n    \"currentLocation\": \"Denizli\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Maliyet Muhasebesi\",\n    \"Power BI\",\n    \"Logo Tiger\",\n    \"Nakit Akış Yönetimi\",\n    \"Bütçeleme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"PhD\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"2,35/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"2.70/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"EY Türkiye\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        29\n      ]\n    },\n    {\n      \"company\": \"EY Türkiye\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2021-06\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        33,\n        38\n      ]\n    },\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"2021-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        42,\n        47\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.67,
+    "education": 4.24,
+    "work": 4.33,
+    "total": 12.24
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1356,
+        "generated": 193,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1454,
+        "generated": 228,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1401,
+        "generated": 235,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

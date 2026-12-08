@@ -1,0 +1,126 @@
+{
+  "id": "cv_00_01006",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ayşe Ekinci",
+        "email": "ayse.ekinci97@gmail.com",
+        "phone": "+90 531 501 2015",
+        "currentLocation": "",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "linkedin.com/in/ayseekinci",
+          "github.com/ayseekinci"
+        ]
+      },
+      "skills": [
+        "Makine Öğrenmesi",
+        "Power BI",
+        "NumPy",
+        "SQL",
+        "Airflow",
+        "BigQuery",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2022-06",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Türk Telekom",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2020-08",
+          "endDate": "2021-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2016-10",
+          "endDate": "2020-07",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ayşe Ekinci\",\n    \"email\": \"ayse.ekinci97@gmail.com\",\n    \"phone\": \"+90 531 501 2015\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/ayseekinci\",\n      \"github.com/ayseekinci\"\n    ]\n  },\n  \"skills\": [\n    \"Makine Öğrenmesi\",\n    \"Power BI\",\n    \"NumPy\",\n    \"SQL\",\n    \"Airflow\",\n    \"BigQuery\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2022-06\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Türk Telekom\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2020-08\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2016-10\",\n      \"endDate\": \"2020-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.02,
+    "education": 1.6,
+    "work": 3.99,
+    "total": 8.61
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 815,
+        "generated": 197,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 913,
+        "generated": 89,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 860,
+        "generated": 266,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}

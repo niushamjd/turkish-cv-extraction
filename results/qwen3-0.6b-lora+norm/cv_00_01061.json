@@ -1,0 +1,148 @@
+{
+  "id": "cv_00_01061",
+  "method": "qwen3-0.6b-lora+norm",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Yıldırım",
+        "email": "duygu.yildirim@yandex.com",
+        "phone": "",
+        "currentLocation": "Sakarya",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "www.linkedin.com/in/duyguyildirim"
+        ]
+      },
+      "skills": [
+        "Hootsuite",
+        "Excel",
+        "Canva",
+        "Adobe Photoshop",
+        "Google Analytics",
+        "İçerik Pazarlaması"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "2.35/4",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2017-02",
+          "endDate": "2017-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ülker",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2014-05",
+          "endDate": "2016-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2010-11",
+          "endDate": "2014-04",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2009-07",
+          "endDate": "2010-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "İçerik Editörü",
+          "startDate": "2007-02",
+          "endDate": "2009-03",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koton",
+          "position": "Stajyer",
+          "startDate": "2004-07",
+          "endDate": "2004-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2005-06",
+          "endDate": "2005-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Yıldırım\",\n    \"email\": \"duygu.yildirim@yandex.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Sakarya\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"www.linkedin.com/in/duyguyildirim\"\n    ]\n  },\n  \"skills\": [\n    \"Hootsuite\",\n    \"Excel\",\n    \"Canva\",\n    \"Adobe Photoshop\",\n    \"Google Analytics\",\n    \"İçerik Pazarlaması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"2.35/4\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2017-02\",\n      \"endDate\": \"2017-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2014-05\",\n      \"endDate\": \"2016-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2010-11\",\n      \"endDate\": \"2014-04\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2009-07\",\n      \"endDate\": \"2010-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2007-02\",\n      \"endDate\": \"2009-03\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2004-07\",\n      \"endDate\": \"2004-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.86,
+    "education": 1.65,
+    "work": 6.64,
+    "total": 11.149999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 875,
+        "generated": 183,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 973,
+        "generated": 90,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 920,
+        "generated": 453,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    },
+    "postprocess": "postprocess.py (dates, degrees)"
+  }
+}
