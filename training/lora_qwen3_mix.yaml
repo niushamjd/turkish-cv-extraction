@@ -1,0 +1,27 @@
+# Run 2: same settings, trained on half of the v1 and half of the v2 (real-CV layouts) training CVs.
+#   python -m training.make_sft_data --out data/sft_mix --source data/synth splits 0.5 --source data/synth_v2 splits/v2 0.5
+#   python -m mlx_lm lora --config training/lora_qwen3_mix.yaml
+model: Qwen/Qwen3-0.6B
+train: true
+data: data/sft_mix             # train.jsonl (5340 = (900 v1 + 880 v2 CVs) x 3 tasks), valid.jsonl (330)
+fine_tune_type: lora
+mask_prompt: true              # loss only on the JSON answer, not on the CV text
+num_layers: -1                 # LoRA on all 28 layers
+lora_parameters: {rank: 16, dropout: 0.0, scale: 20.0}
+optimizer: adamw
+learning_rate: 1.0e-4
+lr_schedule:                   # counted in optimizer updates (one per 2 batches)
+  name: cosine_decay
+  warmup: 50
+  arguments: [1.0e-4, 1335, 1.0e-6]
+batch_size: 2                  # batch 4 peaked at 11.8 GB of 16 GB; 2 x 2 accumulation: 6.4 GB, same speed
+grad_accumulation_steps: 2     # effective batch 4
+iters: 2670                    # 1 epoch: 5340 examples / 2 per batch (~4 h)
+max_seq_length: 2600           # longest v2 example: 2561 tokens
+grad_checkpoint: true          # less memory, a bit slower
+steps_per_report: 20
+steps_per_eval: 300
+val_batches: 25                # 100 of the 300 validation examples per evaluation
+save_every: 300
+adapter_path: adapters/qwen3-0.6b-cv-mix
+seed: 0

@@ -248,4 +248,5 @@ __pycache__/
 data/synth/
 data/synth_v2/
 data/sft/
+data/sft_mix/
 adapters/
