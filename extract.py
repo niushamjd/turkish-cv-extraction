@@ -91,6 +91,23 @@ def _is_table_row_split(left: list[Line], right: list[Line], row_gaps: list[tupl
     return both >= 2
 
 
+def _is_label_column(left: list[Line], right: list[Line]) -> bool:
+    """True for a Europass-style label column: section names and dates set right-aligned against the
+    gutter, each either on the same baseline as a content line or on a row of its own (a section
+    heading above its content). Such a page is read row by row, not column by column. Sidebars are
+    left-aligned and run beside the content, so they do not match."""
+    if len(left) < 2 or len(right) < len(left):
+        return False
+    x1s, x0s = [l.x1 for l in left], [l.x0 for l in left]
+    if max(x1s) - min(x1s) > 2.0 or max(x0s) - min(x0s) < 5.0:
+        return False
+    for a in left:
+        beside = [b for b in right if b.y0 < a.y1 - 1 and a.y0 + 1 < b.y1]
+        if beside and not any(abs(a.baseline - b.baseline) < 2.0 for b in beside):
+            return False
+    return True
+
+
 def _merge_heading_bands(bands: list[list[Line]], lines: list[Line]) -> list[list[Line]]:
     """Join a band of side-by-side headings with the band below it when both have a gutter at
     the same x, so "Skills | Languages" headings stay on top of their own column."""
@@ -122,7 +139,7 @@ def _has_column_split(lines: list[Line], min_lines: int = 10, min_span: float = 
     top, bottom = min(l.y0 for l in lines), max(l.y1 for l in lines)
     span = lambda side: (max(l.y1 for l in side) - min(l.y0 for l in side)) / (bottom - top)  # noqa: E731
     return (min(len(left), len(right)) >= min_lines and min(span(left), span(right)) >= min_span
-            and not (row_gaps and _is_table_row_split(left, right, row_gaps)))
+            and not (row_gaps and (_is_table_row_split(left, right, row_gaps) or _is_label_column(left, right))))
 
 
 def xy_cut(lines: list[Line]) -> list[Line]:
@@ -136,7 +153,7 @@ def xy_cut(lines: list[Line]) -> list[Line]:
         cut = (a + b) / 2
         left = [l for l in lines if l.x1 <= cut]
         right = [l for l in lines if l.x0 >= cut]
-        if not (row_gaps and _is_table_row_split(left, right, row_gaps)):
+        if not (row_gaps and (_is_table_row_split(left, right, row_gaps) or _is_label_column(left, right))):
             # Known limitation: a column that runs longer is read as one column, which is right
             # for sidebars but wrong when full-width sections follow a short side-by-side pair.
             return xy_cut(left) + xy_cut(right)

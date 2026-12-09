@@ -56,3 +56,20 @@ def test_two_columns_under_full_width_header():
     lines += [Line(240, 185 + 10.5 * i, 580, 194 + 10.5 * i, f"sağ {i}", 9) for i in range(32)]
     order = [l.text for l in xy_cut(lines)]
     assert order == ["AD SOYAD"] + [f"sol {i}" for i in range(30)] + [f"sağ {i}" for i in range(32)]
+
+
+def test_europass_label_column_read_row_by_row():
+    # Europass continuation page: section names and dates right-aligned at x=160, content at x=168.
+    # Headings sit on their own row, dates share a baseline with the entry title.
+    def left(y, text):
+        return Line(160 - 6 * len(text), y, 160, y + 9, text, 9)
+
+    def right(y, text):
+        return Line(168, y, 540, y + 9, text, 9)
+
+    lines = [left(40, "DİL BECERİLERİ"), right(56, "İngilizce"), right(69, "DİNLEME C2 | OKUMA C2"),
+             left(90, "PROJELER"), left(107, "01/10/2022"), right(107, "Kelime Oyunu"), right(120, "geliştirdim."),
+             right(133, "Bağlantı: example.com"), left(152, "01/09/2022"), right(152, "Bitirme Projesi"),
+             right(165, "uygulama geliştirdik."), left(185, "ÖDÜLLER"), left(202, "01/06/2020"),
+             right(202, "Onur Öğrencisi")]
+    assert [l.text for l in xy_cut(lines)] == [l.text for l in sorted(lines, key=lambda l: (l.y0, l.x0))]

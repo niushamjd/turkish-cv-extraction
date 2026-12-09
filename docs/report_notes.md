@@ -316,3 +316,18 @@ Using half of the v1 data did not hurt the v1 test score.
 - the Europass reading order.
 
 A labeled real-CV score is still needed to put a number on this.
+
+### 11c. Reading-order fix: Europass label column
+
+- **Problem (real CV 4):** Europass puts section names and dates in a narrow column, right-aligned against the content. On pages 2–3 there is no full-width header, so XY-cut saw two columns. It read all labels first ("DİL BECERİLERİ, DİJİTAL BECERİLER, PROJELER, 01/10/2022 – …, ONUR VE ÖDÜLLER, …"), then all content. Languages and project dates were scrambled. The table-row check did not catch it: the section names sit on rows of their own, so fewer than 60% of the left lines share a baseline with the content.
+- **Fix (`extract._is_label_column`):**
+  - a left side whose lines are right-aligned (x1 within 2 pt, x0 varying);
+  - and where every left line either shares a baseline with a content line or has nothing beside it;
+  - is read row by row like a table, not column by column.
+  - Sidebars are left-aligned and run beside the content, so they do not match.
+- **Check:**
+  - real CVs 1–3 unchanged;
+  - 0 of 2,000 v1 and 0 of 2,000 v2 synthetic CVs changed (so both test sets and all scores stay valid);
+  - new unit test (fails without the fix); 58 tests pass.
+- **Effect on real CV 4 (run 2 model):** languages go from wrong ("Almanca C2", "A1 ve A2 → B1") to correct (Türkçe Ana dil, İngilizce C2, Almanca B1). The skills list is cleaner. Education and jobs are unchanged.
+- Our synthetic Europass template is one column, so the generator never produced this label-column layout. A label-column variant would be a useful addition.
