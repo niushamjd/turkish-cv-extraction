@@ -1,0 +1,134 @@
+{
+  "id": "cv_01_00255",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Burak Aktaş",
+        "email": "baktas@outlook.com",
+        "phone": "+90 (530) 867 7080",
+        "currentLocation": "Bursa",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Kaizen",
+        "SAP PP",
+        "ISO 9001",
+        "GD&T",
+        "CATIA"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A1"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2016-09",
+          "endDate": "2018-06",
+          "gpa": "2.31/4",
+          "location": "Denizli"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "Samsun"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Arçelik",
+          "position": "Fabrika Müdürü",
+          "startDate": "2025-11",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            20,
+            22
+          ]
+        },
+        {
+          "company": "Tofaş",
+          "position": "Fabrika Müdürü",
+          "startDate": "2022-01",
+          "endDate": "2025-09",
+          "location": "",
+          "descriptionLines": [
+            26,
+            28
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Kalite Mühendisi",
+          "startDate": "2018-08",
+          "endDate": "2021-12",
+          "location": "",
+          "descriptionLines": [
+            32,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Burak Aktaş\",\n    \"email\": \"baktas@outlook.com\",\n    \"phone\": \"+90 (530) 867 7080\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Kaizen\",\n    \"SAP PP\",\n    \"ISO 9001\",\n    \"GD&T\",\n    \"CATIA\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A1\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"2.31/4\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"Samsun\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2025-11\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        22\n      ]\n    },\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        28\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2018-08\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.03,
+    "education": 2.82,
+    "work": 3.53,
+    "total": 9.379999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1028,
+        "generated": 188,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1126,
+        "generated": 170,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1073,
+        "generated": 223,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

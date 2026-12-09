@@ -1,0 +1,150 @@
+{
+  "id": "cv_01_00830",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Can Karaca",
+        "email": "cankaraca85@gmail.com",
+        "phone": "+905535609370",
+        "currentLocation": "Bursa",
+        "headline": "Makine Öğrenmesi Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/cankaraca",
+          "https://github.com/cankaraca"
+        ]
+      },
+      "skills": [
+        "TensorFlow",
+        "BigQuery",
+        "PyTorch",
+        "scikit-learn",
+        "A/B Testi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "Almanca",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2007-09",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2023-06",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            12,
+            16
+          ]
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2019-03",
+          "endDate": "2022-12",
+          "location": "İstanbul",
+          "descriptionLines": [
+            21,
+            23
+          ]
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2015-08",
+          "endDate": "2018-11",
+          "location": "İstanbul",
+          "descriptionLines": [
+            28,
+            31
+          ]
+        },
+        {
+          "company": "Akbank",
+          "position": "Veri Analisti",
+          "startDate": "2011-11",
+          "endDate": "2015-06",
+          "location": "İzmir",
+          "descriptionLines": [
+            36,
+            37
+          ]
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2009-07",
+          "endDate": "2009-09",
+          "location": "Antalya",
+          "descriptionLines": [
+            42,
+            46
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Can Karaca\",\n    \"email\": \"cankaraca85@gmail.com\",\n    \"phone\": \"+905535609370\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"Makine Öğrenmesi Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/cankaraca\",\n      \"https://github.com/cankaraca\"\n    ]\n  },\n  \"skills\": [\n    \"TensorFlow\",\n    \"BigQuery\",\n    \"PyTorch\",\n    \"scikit-learn\",\n    \"A/B Testi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2023-06\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        12,\n        16\n      ]\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2019-03\",\n      \"endDate\": \"2022-12\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        21,\n        23\n      ]\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2015-08\",\n      \"endDate\": \"2018-11\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        28,\n        31\n      ]\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2011-11\",\n      \"endDate\": \"2015-06\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        36,\n        37\n      ]\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2009-07\",\n      \"endDate\": \"2009-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        42,\n        46\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.92,
+    "education": 2.0,
+    "work": 6.58,
+    "total": 12.5
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1746,
+        "generated": 221,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1844,
+        "generated": 84,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1791,
+        "generated": 403,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

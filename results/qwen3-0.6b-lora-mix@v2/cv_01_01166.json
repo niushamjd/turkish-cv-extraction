@@ -1,0 +1,171 @@
+{
+  "id": "cv_01_01166",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Okan Uzun",
+        "email": "okan.uzun@outlook.com",
+        "phone": "0 (545) 186 85 84",
+        "currentLocation": "İstanbul",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "www.linkedin.com/in/okanuzun"
+        ]
+      },
+      "skills": [
+        "Adobe Photoshop",
+        "Hootsuite",
+        "Meta Ads",
+        "HubSpot",
+        "CRM",
+        "E-posta Pazarlaması",
+        "SEM",
+        "Marka Yönetimi",
+        "İçerik Pazarlaması",
+        "SEO",
+        "Google Ads"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Intermediate"
+        },
+        {
+          "language": "Almanca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2010-09",
+          "endDate": "2014-06",
+          "gpa": "3,43/4,00",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": "Antalya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2025-01",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2021-03",
+          "endDate": "2024-12",
+          "location": "Bursa",
+          "descriptionLines": [
+            15,
+            17
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2018-03",
+          "endDate": "2021-01",
+          "location": "Ankara",
+          "descriptionLines": [
+            19,
+            22
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2014-09",
+          "endDate": "2017-09",
+          "location": "İzmir",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Stajyer",
+          "startDate": "2012-07",
+          "endDate": "2012-09",
+          "location": "İzmir",
+          "descriptionLines": [
+            28,
+            30
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Stajyer",
+          "startDate": "2013-06",
+          "endDate": "2013-07",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            32,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Okan Uzun\",\n    \"email\": \"okan.uzun@outlook.com\",\n    \"phone\": \"0 (545) 186 85 84\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"www.linkedin.com/in/okanuzun\"\n    ]\n  },\n  \"skills\": [\n    \"Adobe Photoshop\",\n    \"Hootsuite\",\n    \"Meta Ads\",\n    \"HubSpot\",\n    \"CRM\",\n    \"E-posta Pazarlaması\",\n    \"SEM\",\n    \"Marka Yönetimi\",\n    \"İçerik Pazarlaması\",\n    \"SEO\",\n    \"Google Ads\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Intermediate\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"3,43/4,00\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2025-01\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        11,\n        13\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2021-03\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        15,\n        17\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2018-03\",\n      \"endDate\": \"2021-01\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        19,\n        22\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2017-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012-07\",\n      \"endDate\": \"2012-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        28,\n        30\n      ]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013-06\",\n      \"endDate\": \"2013-07\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        32,\n        34\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.75,
+    "education": 3.01,
+    "work": 7.61,
+    "total": 14.370000000000001
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1507,
+        "generated": 219,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1605,
+        "generated": 163,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1552,
+        "generated": 486,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

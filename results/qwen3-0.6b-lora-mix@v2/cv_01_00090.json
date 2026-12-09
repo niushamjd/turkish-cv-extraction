@@ -1,0 +1,122 @@
+{
+  "id": "cv_01_00090",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ilgın Tekin",
+        "email": "ilgin.tekin@gmail.com",
+        "phone": "0 (535) 288 99 58",
+        "currentLocation": "Bursa",
+        "headline": "Dijital Pazarlama Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "E-posta Pazarlaması",
+        "Canva",
+        "SEO",
+        "SEM",
+        "Marka Yönetimi",
+        "Hootsuite"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Master",
+          "major": "İşletme (MBA)",
+          "startDate": "2020-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2024-08",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "İçerik Editörü",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2019",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ilgın Tekin\",\n    \"email\": \"ilgin.tekin@gmail.com\",\n    \"phone\": \"0 (535) 288 99 58\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"Dijital Pazarlama Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"E-posta Pazarlaması\",\n    \"Canva\",\n    \"SEO\",\n    \"SEM\",\n    \"Marka Yönetimi\",\n    \"Hootsuite\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İşletme (MBA)\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2024-08\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.93,
+    "education": 2.53,
+    "work": 2.89,
+    "total": 8.35
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1036,
+        "generated": 181,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1134,
+        "generated": 149,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1081,
+        "generated": 177,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "cv_00_00289",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hülya Tekin",
+        "email": "hulya.tekin68@gmail.com",
+        "phone": "0530 503 64 26",
+        "currentLocation": "İzmir",
+        "headline": "Üretim Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/hulyatekin"
+        ]
+      },
+      "skills": [
+        "PLC",
+        "Six Sigma",
+        "AutoCAD",
+        "GD&T",
+        "FMEA",
+        "SolidWorks",
+        "Minitab",
+        "5S",
+        "MATLAB",
+        "Lean Manufacturing"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Japonca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "TUSAŞ",
+          "position": "Fabrika Müdürü",
+          "startDate": "2016-07",
+          "endDate": "2018-03",
+          "location": "Antalya",
+          "descriptionLines": [
+            13,
+            16
+          ]
+        },
+        {
+          "company": "Roketsan",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2013-01",
+          "endDate": "2016-01",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            18,
+            20
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Müdürü",
+          "startDate": "2009-09",
+          "endDate": "2012-10",
+          "location": "İzmir",
+          "descriptionLines": [
+            22,
+            25
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Makine Mühendisi",
+          "startDate": "2008-08",
+          "endDate": "2009-09",
+          "location": "İstanbul",
+          "descriptionLines": [
+            27,
+            31
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Üretim Mühendisi",
+          "startDate": "2006-09",
+          "endDate": "2008-03",
+          "location": "Antalya",
+          "descriptionLines": [
+            33,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Hülya Tekin\",\n    \"email\": \"hulya.tekin68@gmail.com\",\n    \"phone\": \"0530 503 64 26\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/hulyatekin\"\n    ]\n  },\n  \"skills\": [\n    \"PLC\",\n    \"Six Sigma\",\n    \"AutoCAD\",\n    \"GD&T\",\n    \"FMEA\",\n    \"SolidWorks\",\n    \"Minitab\",\n    \"5S\",\n    \"MATLAB\",\n    \"Lean Manufacturing\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"A1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2018-03\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        13,\n        16\n      ]\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2016-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        18,\n        20\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2012-10\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        22,\n        25\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2008-08\",\n      \"endDate\": \"2009-09\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        27,\n        31\n      ]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2008-03\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        33,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.54,
+    "education": 1.77,
+    "work": 6.31,
+    "total": 11.62
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1350,
+        "generated": 209,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1448,
+        "generated": 82,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1395,
+        "generated": 403,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

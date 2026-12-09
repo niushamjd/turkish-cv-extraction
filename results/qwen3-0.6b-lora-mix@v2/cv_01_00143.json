@@ -1,0 +1,161 @@
+{
+  "id": "cv_01_00143",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ALİ SU ÜNAL",
+        "email": "ali.unal22@hotmail.com",
+        "phone": "0 (532) 904 14 45",
+        "currentLocation": "Konya",
+        "headline": "",
+        "links": [
+          "github.com/aliunal"
+        ]
+      },
+      "skills": [
+        "PyTorch",
+        "Spark",
+        "SQL",
+        "Hadoop",
+        "NumPy",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "PhD",
+          "major": "Veri Bilimi",
+          "startDate": "2017",
+          "endDate": "2022",
+          "gpa": "67/100",
+          "location": "İzmir"
+        },
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Master",
+          "major": "İstatistik",
+          "startDate": "2015",
+          "endDate": "2017",
+          "gpa": "91/100",
+          "location": "İzmir"
+        },
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2010",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkish Airlines",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2024",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            6,
+            8
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2023",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": [
+            12,
+            16
+          ]
+        },
+        {
+          "company": "Yapı Kredi",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2021",
+          "endDate": "2023",
+          "location": "",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Mühendisi",
+          "startDate": "2016",
+          "endDate": "2020",
+          "location": "",
+          "descriptionLines": [
+            25,
+            28
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Veri Mühendisi",
+          "startDate": "2015",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ALİ SU ÜNAL\",\n    \"email\": \"ali.unal22@hotmail.com\",\n    \"phone\": \"0 (532) 904 14 45\",\n    \"currentLocation\": \"Konya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/aliunal\"\n    ]\n  },\n  \"skills\": [\n    \"PyTorch\",\n    \"Spark\",\n    \"SQL\",\n    \"Hadoop\",\n    \"NumPy\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"PhD\",\n      \"major\": \"Veri Bilimi\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"67/100\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2017\",\n      \"gpa\": \"91/100\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        6,\n        8\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        16\n      ]\n    },\n    {\n      \"company\": \"Yapı Kredi\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2020\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        28\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.05,
+    "education": 3.83,
+    "work": 5.56,
+    "total": 12.44
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1394,
+        "generated": 174,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1492,
+        "generated": 225,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1439,
+        "generated": 349,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

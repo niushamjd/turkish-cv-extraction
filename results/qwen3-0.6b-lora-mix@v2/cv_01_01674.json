@@ -1,0 +1,119 @@
+{
+  "id": "cv_01_01674",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Elif Çakır",
+        "email": "ecakir@outlook.com",
+        "phone": "+90 541 495 99 42",
+        "currentLocation": "",
+        "headline": "Denetçi",
+        "links": [
+          "linkedin.com/in/elifcakir",
+          "elifcakir.com"
+        ]
+      },
+      "skills": [
+        "Logo Tiger",
+        "SQL",
+        "Bütçeleme",
+        "Excel"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2019",
+          "endDate": "2024",
+          "gpa": "70",
+          "location": "Antalya"
+        },
+        {
+          "school": "Atatürk Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2016",
+          "endDate": "2020",
+          "gpa": "",
+          "location": "Konya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2024",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetim Stajyeri",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetim Stajyeri",
+          "startDate": "2023",
+          "endDate": "2023",
+          "location": "Ankara",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Elif Çakır\",\n    \"email\": \"ecakir@outlook.com\",\n    \"phone\": \"+90 541 495 99 42\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Denetçi\",\n    \"links\": [\n      \"linkedin.com/in/elifcakir\",\n      \"elifcakir.com\"\n    ]\n  },\n  \"skills\": [\n    \"Logo Tiger\",\n    \"SQL\",\n    \"Bütçeleme\",\n    \"Excel\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2024\",\n      \"gpa\": \"70\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Atatürk Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2023\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.49,
+    "education": 2.43,
+    "work": 3.06,
+    "total": 7.98
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 898,
+        "generated": 154,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 996,
+        "generated": 147,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 943,
+        "generated": 195,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

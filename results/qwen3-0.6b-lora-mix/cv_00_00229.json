@@ -1,0 +1,114 @@
+{
+  "id": "cv_00_00229",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tuğba Koç",
+        "email": "tugbakoc@hotmail.com",
+        "phone": "0 (532) 173 43 16",
+        "currentLocation": "İstanbul",
+        "headline": "Marka Yöneticisi",
+        "links": [
+          "linkedin.com/in/tugbakoc"
+        ]
+      },
+      "skills": [
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "HubSpot",
+        "Google Analytics",
+        "Meta Ads",
+        "Excel",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        },
+        {
+          "language": "Japonca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2022",
+          "endDate": "2026",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2024",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": [
+            27,
+            31
+          ]
+        },
+        {
+          "company": "Mavi",
+          "position": "Stajyer",
+          "startDate": "2025",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": [
+            35,
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tuğba Koç\",\n    \"email\": \"tugbakoc@hotmail.com\",\n    \"phone\": \"0 (532) 173 43 16\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": [\n      \"linkedin.com/in/tugbakoc\"\n    ]\n  },\n  \"skills\": [\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"HubSpot\",\n    \"Google Analytics\",\n    \"Meta Ads\",\n    \"Excel\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    },\n    {\n      \"language\": \"Japonca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        27,\n        31\n      ]\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        40\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.11,
+    "education": 1.47,
+    "work": 2.43,
+    "total": 7.01
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1033,
+        "generated": 194,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1131,
+        "generated": 72,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1078,
+        "generated": 144,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

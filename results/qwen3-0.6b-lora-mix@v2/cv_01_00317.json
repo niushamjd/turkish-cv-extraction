@@ -1,0 +1,125 @@
+{
+  "id": "cv_01_00317",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Melis Nur Kurt",
+        "email": "meliskurt83@hotmail.com",
+        "phone": "05437869112",
+        "currentLocation": "",
+        "headline": "Yazılım Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "Flutter",
+        "Go",
+        "Kafka",
+        "C#",
+        "Spring Boot",
+        "SQL",
+        "Node.js",
+        "Python",
+        "Git",
+        "PostgreSQL",
+        "CI/CD"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Master",
+          "major": "Bilişim Sistemleri",
+          "startDate": "2022-09",
+          "endDate": "2024-06",
+          "gpa": "",
+          "location": "İzmir"
+        },
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Param",
+          "position": "Senior Backend Developer",
+          "startDate": "2026-07",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            14,
+            18
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Frontend Geliştirici",
+          "startDate": "2022-12",
+          "endDate": "2026-06",
+          "location": "",
+          "descriptionLines": [
+            22,
+            26
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Melis Nur Kurt\",\n    \"email\": \"meliskurt83@hotmail.com\",\n    \"phone\": \"05437869112\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"Go\",\n    \"Kafka\",\n    \"C#\",\n    \"Spring Boot\",\n    \"SQL\",\n    \"Node.js\",\n    \"Python\",\n    \"Git\",\n    \"PostgreSQL\",\n    \"CI/CD\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilişim Sistemleri\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Param\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2026-07\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        18\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2022-12\",\n      \"endDate\": \"2026-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        22,\n        26\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.17,
+    "education": 2.88,
+    "work": 2.63,
+    "total": 8.68
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1314,
+        "generated": 186,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1412,
+        "generated": 161,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1359,
+        "generated": 146,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

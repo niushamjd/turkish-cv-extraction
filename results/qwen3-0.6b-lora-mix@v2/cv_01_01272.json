@@ -1,0 +1,168 @@
+{
+  "id": "cv_01_01272",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ÖZGE ŞİMŞEK",
+        "email": "ozge_simsek@yahoo.com",
+        "phone": "0532 357 43 33",
+        "currentLocation": "İstanbul",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://linkedin.com/in/ozgesimsek"
+        ]
+      },
+      "skills": [
+        "Python",
+        "SQL",
+        "JavaScript",
+        "MongoDB",
+        "Microservices",
+        "PostgreSQL",
+        "Swift",
+        "Java"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "PhD",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2012-09",
+          "endDate": "2017-06",
+          "gpa": "88/100",
+          "location": ""
+        },
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2010-09",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "65/100",
+          "location": ""
+        },
+        {
+          "school": "Gündoğdu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2024-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Mimarı",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": [
+            35,
+            36
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Senior Backend Developer",
+          "startDate": "2017-08",
+          "endDate": "2021-06",
+          "location": "",
+          "descriptionLines": [
+            40,
+            42
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": [
+            46,
+            46
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2010-02",
+          "endDate": "2013-11",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ÖZGE ŞİMŞEK\",\n    \"email\": \"ozge_simsek@yahoo.com\",\n    \"phone\": \"0532 357 43 33\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/ozgesimsek\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"JavaScript\",\n    \"MongoDB\",\n    \"Microservices\",\n    \"PostgreSQL\",\n    \"Swift\",\n    \"Java\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"PhD\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"88/100\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"65/100\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gündoğdu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2001-09\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        31\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        36\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2017-08\",\n      \"endDate\": \"2021-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        40,\n        42\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        46,\n        46\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2010-02\",\n      \"endDate\": \"2013-11\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.94,
+    "education": 5.08,
+    "work": 5.47,
+    "total": 13.49
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1324,
+        "generated": 170,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1422,
+        "generated": 316,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1369,
+        "generated": 346,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "cv_01_00490",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İsmail Aydın",
+        "email": "ismailaydin93@gmail.com",
+        "phone": "0 (533) 208 74 65",
+        "currentLocation": "Ankara",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "https://www.linkedin.com/in/ismailaydin"
+        ]
+      },
+      "skills": [
+        "Google Ads",
+        "CRM",
+        "İçerik Pazarlaması",
+        "Meta Ads",
+        "Adobe Photoshop",
+        "Hootsuite",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Master",
+          "major": "Pazarlama",
+          "startDate": "2019-09",
+          "endDate": "2021-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Procter & Gamble",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2023-08",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2019-10",
+          "endDate": "2023-02",
+          "location": "",
+          "descriptionLines": [
+            19,
+            22
+          ]
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2018-07",
+          "endDate": "2018-08",
+          "location": "",
+          "descriptionLines": [
+            26,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İsmail Aydın\",\n    \"email\": \"ismailaydin93@gmail.com\",\n    \"phone\": \"0 (533) 208 74 65\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"https://www.linkedin.com/in/ismailaydin\"\n    ]\n  },\n  \"skills\": [\n    \"Google Ads\",\n    \"CRM\",\n    \"İçerik Pazarlaması\",\n    \"Meta Ads\",\n    \"Adobe Photoshop\",\n    \"Hootsuite\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2023-08\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        15\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2019-10\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        22\n      ]\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        28\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.2,
+    "education": 2.78,
+    "work": 4.05,
+    "total": 10.03
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1601,
+        "generated": 178,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1699,
+        "generated": 143,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1646,
+        "generated": 234,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

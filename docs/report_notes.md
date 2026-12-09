@@ -267,3 +267,52 @@ Same model and prompts; lines from `extract.py`; outputs kept out of git (real d
 So the 0.999 of run 1 drops to 0.87 on unseen layouts and content, as the real CVs suggested.
 
 **Run 2** (`training/lora_qwen3_mix.yaml`): same settings, data = half of the v1 training CVs (900) + half of the v2 ones (880), shuffled; 5,340 examples, 2,670 steps, max length 2,600 tokens.
+
+### 11b. Run 2 results (half v1 + half v2 training data)
+
+Training: 2,670 steps, about 3 h 50 min; validation loss 0.29 → 0.001, the same as run 1.
+
+| test set | run 1 (v1 data) | run 2 (v1 + v2 data) |
+|---|---|---|
+| v1 test (100 CVs, old layouts) | 0.999 | **1.000** |
+| v2 test (120 CVs, new layouts and content) | 0.869 | **0.997** |
+| hallucination on v2 test | 7.5% | 0.0% |
+| description pointers exact (v2) | 90.9% | 99.4% |
+
+Per template (v2 test), run 1 → run 2:
+- europass 0.80 → 0.99, sidebar_bottom 0.80 → 0.99, stacked 0.79 → 1.00, compact 0.91 → 1.00;
+- old templates 0.91–0.92 → 1.00.
+
+Using half of the v1 data did not hurt the v1 test score.
+
+**4 real CVs, by eye, run 1 → run 2.** Clearly better:
+
+- CV 1 (sidebar with contact at the bottom):
+  - the e-mail split over two lines is now joined correctly; phone and city are found;
+  - the major is right; "EKİ 2024 –" → 2024-10 / present;
+  - exactly the 3 real jobs, with projects no longer counted as jobs.
+  - Still wrong: education months invented (2020-02 / 2024-04 instead of 2020 / 2024).
+- CV 2:
+  - the basic task parses now (run 1 broke on a quoted title); the internship is 2021–2021 instead of "present".
+  - New error: a second, invented job ("Bolu", 2022–2025, built from the education block). "Bolu" also stuck to the school name.
+- CV 3:
+  - city, major and the internship are right; the "4 yıl" job is found with empty dates, as intended.
+  - Still wrong: one invented entry built from a bullet line; the company of the jewelry job is given as the district name; skills taken from the soft-skills list instead of the technical one.
+- CV 4 (Europass):
+  - "Europass" is no longer in the name;
+  - all three jobs have correct start **and** end dates (01/02/2022 – 01/07/2022 → 2022-02 / 2022-07);
+  - education dates are right.
+  - Still wrong:
+    - languages, because our reading order scrambles that block (an extraction problem);
+    - the minor certificate is labeled HighSchool;
+    - one misspelled copy ("Yazı Zamanlı" for "Yarı Zamanlı");
+    - "+90) 555 ..." with half a bracket.
+
+**Conclusion:** adding layouts seen in real CVs to the generator fixed most real-CV errors. What remains:
+- invented extra job entries;
+- small copy errors;
+- invented months;
+- school and city run together;
+- the Europass reading order.
+
+A labeled real-CV score is still needed to put a number on this.

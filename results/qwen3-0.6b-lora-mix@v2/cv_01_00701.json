@@ -1,0 +1,163 @@
+{
+  "id": "cv_01_00701",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Çetin",
+        "email": "duygucetin82@icloud.com",
+        "phone": "0537-267-87-77",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/duygucetin",
+          "https://github.com/duygucetin",
+          "https://duygucetin.dev"
+        ]
+      },
+      "skills": [
+        "Java",
+        ".NET Core",
+        "RabbitMQ",
+        "Flutter",
+        "Linux",
+        "C#",
+        "PostgreSQL",
+        "TypeScript",
+        "React",
+        "Etkili İletişim",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Mersin Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2002-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Peak Games",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2012-04",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            31,
+            33
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Takım Lideri",
+          "startDate": "2008-12",
+          "endDate": "2011-12",
+          "location": "Antalya",
+          "descriptionLines": [
+            37,
+            38
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "",
+          "endDate": "",
+          "location": "Antalya",
+          "descriptionLines": [
+            42,
+            43
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2006-12",
+          "endDate": "2007-11",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Stajyer",
+          "startDate": "2004",
+          "endDate": "2004",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Peak Games",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2005-06",
+          "endDate": "2005-08",
+          "location": "İstanbul",
+          "descriptionLines": [
+            53,
+            53
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Çetin\",\n    \"email\": \"duygucetin82@icloud.com\",\n    \"phone\": \"0537-267-87-77\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/duygucetin\",\n      \"https://github.com/duygucetin\",\n      \"https://duygucetin.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Java\",\n    \".NET Core\",\n    \"RabbitMQ\",\n    \"Flutter\",\n    \"Linux\",\n    \"C#\",\n    \"PostgreSQL\",\n    \"TypeScript\",\n    \"React\",\n    \"Etkili İletişim\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Mersin Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2002-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2012-04\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        31,\n        33\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2008-12\",\n      \"endDate\": \"2011-12\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        37,\n        38\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        42,\n        43\n      ]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2006-12\",\n      \"endDate\": \"2007-11\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2004\",\n      \"endDate\": \"2004\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        53,\n        53\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.78,
+    "education": 2.59,
+    "work": 6.77,
+    "total": 13.139999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1285,
+        "generated": 230,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1383,
+        "generated": 142,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1330,
+        "generated": 440,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

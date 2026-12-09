@@ -1,0 +1,145 @@
+{
+  "id": "cv_00_00473",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İrem Şimşek",
+        "email": "irem.simsek72@hotmail.com",
+        "phone": "0 (535) 484 54 55",
+        "currentLocation": "Adana",
+        "headline": "Veri Analisti",
+        "links": [
+          "linkedin.com/in/iremsimsek"
+        ]
+      },
+      "skills": [
+        "Python",
+        "scikit-learn",
+        "Tableau",
+        "NLP",
+        "Hadoop",
+        "NumPy",
+        "PyTorch",
+        "Power BI",
+        "BigQuery",
+        "İstatistiksel Modelleme",
+        "A/B Testi",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "Fransızca",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2011",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2024",
+          "endDate": "2025",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2023",
+          "endDate": "2024",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Getir",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2021",
+          "endDate": "2023",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2019",
+          "endDate": "2021",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Akbank",
+          "position": "Veri Analisti",
+          "startDate": "2016",
+          "endDate": "2019",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2014",
+          "endDate": "2014",
+          "location": "Ankara",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İrem Şimşek\",\n    \"email\": \"irem.simsek72@hotmail.com\",\n    \"phone\": \"0 (535) 484 54 55\",\n    \"currentLocation\": \"Adana\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": [\n      \"linkedin.com/in/iremsimsek\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"scikit-learn\",\n    \"Tableau\",\n    \"NLP\",\n    \"Hadoop\",\n    \"NumPy\",\n    \"PyTorch\",\n    \"Power BI\",\n    \"BigQuery\",\n    \"İstatistiksel Modelleme\",\n    \"A/B Testi\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2025\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2024\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2023\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2021\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2019\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.46,
+    "education": 1.54,
+    "work": 5.75,
+    "total": 10.75
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 884,
+        "generated": 226,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 982,
+        "generated": 82,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 929,
+        "generated": 389,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

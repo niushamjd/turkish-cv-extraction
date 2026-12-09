@@ -1,0 +1,175 @@
+{
+  "id": "cv_00_01124",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Begüm Aktaş",
+        "email": "begumaktas80@gmail.com",
+        "phone": "0553 510 53 78",
+        "currentLocation": "Sakarya",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/begumaktas"
+        ]
+      },
+      "skills": [
+        "ANSYS",
+        "SolidWorks",
+        "ISO 9001",
+        "FMEA",
+        "CATIA",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2006-09",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": "Antalya"
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2007-06",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tofaş",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2023-05",
+          "endDate": "2025-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            7,
+            8
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2020-12",
+          "endDate": "2022-12",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            10,
+            12
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim Müdürü",
+          "startDate": "2017-03",
+          "endDate": "2020-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            14,
+            18
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Makine Mühendisi",
+          "startDate": "2014-01",
+          "endDate": "2017-02",
+          "location": "İzmir",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Kalite Mühendisi",
+          "startDate": "2011-09",
+          "endDate": "2014-01",
+          "location": "Ankara",
+          "descriptionLines": [
+            23,
+            27
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Stajyer Mühendis",
+          "startDate": "2010-06",
+          "endDate": "2010-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            29,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Begüm Aktaş\",\n    \"email\": \"begumaktas80@gmail.com\",\n    \"phone\": \"0553 510 53 78\",\n    \"currentLocation\": \"Sakarya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/begumaktas\"\n    ]\n  },\n  \"skills\": [\n    \"ANSYS\",\n    \"SolidWorks\",\n    \"ISO 9001\",\n    \"FMEA\",\n    \"CATIA\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2007-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        7,\n        8\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2020-12\",\n      \"endDate\": \"2022-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        10,\n        12\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2017-03\",\n      \"endDate\": \"2020-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        14,\n        18\n      ]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2014-01\",\n      \"endDate\": \"2017-02\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2014-01\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        23,\n        27\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2010-06\",\n      \"endDate\": \"2010-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        29,\n        30\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.21,
+    "education": 3.85,
+    "work": 7.47,
+    "total": 14.53
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1394,
+        "generated": 185,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1492,
+        "generated": 226,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1439,
+        "generated": 481,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

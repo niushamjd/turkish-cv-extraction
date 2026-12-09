@@ -1,0 +1,119 @@
+{
+  "id": "cv_00_00478",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Özkan",
+        "email": "aliozkan86@yandex.com",
+        "phone": "0507 235 70 41",
+        "currentLocation": "Eskişehir",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": [
+          "www.linkedin.com/in/aliozkan",
+          "www.aliozkan.com"
+        ]
+      },
+      "skills": [
+        "Workday",
+        "LinkedIn Recruiter",
+        "İş Hukuku",
+        "İşe Alım",
+        "Bordro",
+        "Performans Yönetimi",
+        "Excel",
+        "SAP HR",
+        "Mülakat Teknikleri"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Halkla İlişkiler",
+          "startDate": "2016-09",
+          "endDate": "2018-06",
+          "gpa": "74",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Kariyer.net",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2023-05",
+          "endDate": "2026-10",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2022-05",
+          "endDate": "2023-02",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "Bordro Uzmanı",
+          "startDate": "2018-07",
+          "endDate": "2022-01",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ali Özkan\",\n    \"email\": \"aliozkan86@yandex.com\",\n    \"phone\": \"0507 235 70 41\",\n    \"currentLocation\": \"Eskişehir\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"www.linkedin.com/in/aliozkan\",\n      \"www.aliozkan.com\"\n    ]\n  },\n  \"skills\": [\n    \"Workday\",\n    \"LinkedIn Recruiter\",\n    \"İş Hukuku\",\n    \"İşe Alım\",\n    \"Bordro\",\n    \"Performans Yönetimi\",\n    \"Excel\",\n    \"SAP HR\",\n    \"Mülakat Teknikleri\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Halkla İlişkiler\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"74\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Kariyer.net\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2023-05\",\n      \"endDate\": \"2026-10\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Bordro Uzmanı\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2022-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.42,
+    "education": 1.65,
+    "work": 3.15,
+    "total": 8.219999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 829,
+        "generated": 226,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 927,
+        "generated": 92,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 874,
+        "generated": 204,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

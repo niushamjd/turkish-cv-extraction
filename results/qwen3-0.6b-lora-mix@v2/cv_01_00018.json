@@ -1,0 +1,129 @@
+{
+  "id": "cv_01_00018",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "HÜLYA ŞAHİN",
+        "email": "hulya_sahin@gmail.com",
+        "phone": "0546 445 86 14",
+        "currentLocation": "",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "https://linkedin.com/in/hulyasahin"
+        ]
+      },
+      "skills": [
+        "HubSpot",
+        "Google Ads",
+        "SEO",
+        "Marka Yönetimi",
+        "Jira",
+        "Proje Yönetimi",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2019",
+          "endDate": "2023",
+          "gpa": "74",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Unilever Türkiye",
+          "position": "İçerik Editörü",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            12
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2023",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": [
+            15,
+            18
+          ]
+        },
+        {
+          "company": "Koton",
+          "position": "Stajyer",
+          "startDate": "2021",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Unilever Türkiye",
+          "position": "Stajyer",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            25,
+            26
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"HÜLYA ŞAHİN\",\n    \"email\": \"hulya_sahin@gmail.com\",\n    \"phone\": \"0546 445 86 14\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"https://linkedin.com/in/hulyasahin\"\n    ]\n  },\n  \"skills\": [\n    \"HubSpot\",\n    \"Google Ads\",\n    \"SEO\",\n    \"Marka Yönetimi\",\n    \"Jira\",\n    \"Proje Yönetimi\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2023\",\n      \"gpa\": \"74\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        12\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        15,\n        18\n      ]\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        26\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.98,
+    "education": 1.7,
+    "work": 4.32,
+    "total": 9.0
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1282,
+        "generated": 171,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1380,
+        "generated": 79,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1327,
+        "generated": 267,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

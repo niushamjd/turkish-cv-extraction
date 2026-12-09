@@ -1,0 +1,121 @@
+{
+  "id": "cv_01_01954",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Su Ekinci",
+        "email": "duygu_ekinci@gmail.com",
+        "phone": "+90 546 895 35 10",
+        "currentLocation": "İzmir",
+        "headline": "Üretim Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "SolidWorks",
+        "Six Sigma",
+        "GD&T",
+        "MATLAB",
+        "CATIA"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "Almanca",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Şişecam",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2026-08",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            14
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Proses Mühendisi",
+          "startDate": "2022-10",
+          "endDate": "2026-03",
+          "location": "",
+          "descriptionLines": [
+            18,
+            20
+          ]
+        },
+        {
+          "company": "BSH Türkiye",
+          "position": "Üretim Stajyeri",
+          "startDate": "2021-07",
+          "endDate": "2021-08",
+          "location": "",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Su Ekinci\",\n    \"email\": \"duygu_ekinci@gmail.com\",\n    \"phone\": \"+90 546 895 35 10\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"SolidWorks\",\n    \"Six Sigma\",\n    \"GD&T\",\n    \"MATLAB\",\n    \"CATIA\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2026-08\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        14\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2022-10\",\n      \"endDate\": \"2026-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        20\n      ]\n    },\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2021-07\",\n      \"endDate\": \"2021-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.99,
+    "education": 1.9,
+    "work": 3.89,
+    "total": 8.780000000000001
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1387,
+        "generated": 170,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1485,
+        "generated": 89,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1432,
+        "generated": 232,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

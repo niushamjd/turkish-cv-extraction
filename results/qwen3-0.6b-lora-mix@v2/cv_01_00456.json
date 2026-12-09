@@ -1,0 +1,153 @@
+{
+  "id": "cv_01_00456",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Can Erkan",
+        "email": "can.erkan40@gmail.com",
+        "phone": "05395822534",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/canerkan",
+          "github.com/canerkan"
+        ]
+      },
+      "skills": [
+        "A/B Testi",
+        "NLP",
+        "Looker",
+        "TensorFlow",
+        "PyTorch",
+        "NumPy",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Hadoop"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        },
+        {
+          "language": "Almanca",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2003-09",
+          "endDate": "2007-06",
+          "gpa": "2.39",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Atatürk Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2002-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Migros",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2017-07",
+          "endDate": "2020-06",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2016-04",
+          "endDate": "2017-03",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2012-10",
+          "endDate": "2016-01",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2011-04",
+          "endDate": "2012-08",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Veri Mühendisi",
+          "startDate": "2007-12",
+          "endDate": "2011-01",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2006",
+          "endDate": "2006",
+          "location": "İstanbul",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Can Erkan\",\n    \"email\": \"can.erkan40@gmail.com\",\n    \"phone\": \"05395822534\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/canerkan\",\n      \"github.com/canerkan\"\n    ]\n  },\n  \"skills\": [\n    \"A/B Testi\",\n    \"NLP\",\n    \"Looker\",\n    \"TensorFlow\",\n    \"PyTorch\",\n    \"NumPy\",\n    \"SQL\",\n    \"Tableau\",\n    \"Power BI\",\n    \"Hadoop\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2003-09\",\n      \"endDate\": \"2007-06\",\n      \"gpa\": \"2.39\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Atatürk Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2002-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2017-07\",\n      \"endDate\": \"2020-06\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2016-04\",\n      \"endDate\": \"2017-03\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2012-10\",\n      \"endDate\": \"2016-01\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2011-04\",\n      \"endDate\": \"2012-08\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2007-12\",\n      \"endDate\": \"2011-01\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2006\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.11,
+    "education": 2.53,
+    "work": 6.3,
+    "total": 11.94
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 954,
+        "generated": 198,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1052,
+        "generated": 152,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 999,
+        "generated": 425,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

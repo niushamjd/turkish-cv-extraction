@@ -1,0 +1,120 @@
+{
+  "id": "cv_00_00155",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Karaca",
+        "email": "kaan_karaca@gmail.com",
+        "phone": "+90 538 416 67 67",
+        "currentLocation": "İstanbul",
+        "headline": "Dijital Pazarlama Uzmanı",
+        "links": [
+          "linkedin.com/in/kaankaraca"
+        ]
+      },
+      "skills": [
+        "Marka Yönetimi",
+        "SEM",
+        "CRM",
+        "Google Ads",
+        "E-posta Pazarlaması",
+        "HubSpot",
+        "Meta Ads",
+        "Adobe Photoshop",
+        "Takım Çalışması",
+        "Proje Yönetimi",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        },
+        {
+          "language": "Almanca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Master",
+          "major": "Pazarlama",
+          "startDate": "2023-09",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2018-09",
+          "endDate": "2023-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2024-02",
+          "endDate": "2026-10",
+          "location": "Antalya",
+          "descriptionLines": [
+            11,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Kaan Karaca\",\n    \"email\": \"kaan_karaca@gmail.com\",\n    \"phone\": \"+90 538 416 67 67\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Dijital Pazarlama Uzmanı\",\n    \"links\": [\n      \"linkedin.com/in/kaankaraca\"\n    ]\n  },\n  \"skills\": [\n    \"Marka Yönetimi\",\n    \"SEM\",\n    \"CRM\",\n    \"Google Ads\",\n    \"E-posta Pazarlaması\",\n    \"HubSpot\",\n    \"Meta Ads\",\n    \"Adobe Photoshop\",\n    \"Takım Çalışması\",\n    \"Proje Yönetimi\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2024-02\",\n      \"endDate\": \"2026-10\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        11,\n        15\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.73,
+    "education": 2.54,
+    "work": 1.67,
+    "total": 7.9399999999999995
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 965,
+        "generated": 242,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1063,
+        "generated": 152,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1010,
+        "generated": 91,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

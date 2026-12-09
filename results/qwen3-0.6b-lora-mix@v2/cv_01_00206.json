@@ -1,0 +1,170 @@
+{
+  "id": "cv_01_00206",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Merve Deniz Çakır",
+        "email": "mervecakir@gmail.com",
+        "phone": "",
+        "currentLocation": "Ankara",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "linkedin.com/in/mervecakir",
+          "github.com/mervecakir"
+        ]
+      },
+      "skills": [
+        "MongoDB",
+        "Flutter",
+        "JavaScript",
+        "Microservices",
+        "Swift",
+        "Git",
+        "RabbitMQ"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "Master",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2018-06",
+          "gpa": "2,75/4,00",
+          "location": ""
+        },
+        {
+          "school": "Erciyes Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "3.28/4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Senior Backend Developer",
+          "startDate": "2025-08",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Senior Backend Developer",
+          "startDate": "2022-08",
+          "endDate": "2025-04",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Param",
+          "position": "Takım Lideri",
+          "startDate": "",
+          "endDate": "",
+          "location": "Bursa",
+          "descriptionLines": [
+            20,
+            24
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Senior Backend Developer",
+          "startDate": "2020-07",
+          "endDate": "2021-04",
+          "location": "İstanbul",
+          "descriptionLines": [
+            29,
+            30
+          ]
+        },
+        {
+          "company": "Peak Games",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2016-12",
+          "endDate": "2020-04",
+          "location": "İzmir",
+          "descriptionLines": [
+            35,
+            36
+          ]
+        },
+        {
+          "company": "Sahibinden.com",
+          "position": "Stajyer",
+          "startDate": "2014-06",
+          "endDate": "2014-07",
+          "location": "Antalya",
+          "descriptionLines": [
+            41,
+            44
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "location": "Antalya",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Merve Deniz Çakır\",\n    \"email\": \"mervecakir@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/mervecakir\",\n      \"github.com/mervecakir\"\n    ]\n  },\n  \"skills\": [\n    \"MongoDB\",\n    \"Flutter\",\n    \"JavaScript\",\n    \"Microservices\",\n    \"Swift\",\n    \"Git\",\n    \"RabbitMQ\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"2,75/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Erciyes Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"3.28/4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2025-08\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2022-08\",\n      \"endDate\": \"2025-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        20,\n        24\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2020-07\",\n      \"endDate\": \"2021-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        29,\n        30\n      ]\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2016-12\",\n      \"endDate\": \"2020-04\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        35,\n        36\n      ]\n    },\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2014-06\",\n      \"endDate\": \"2014-07\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        41,\n        44\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.22,
+    "education": 3.21,
+    "work": 7.81,
+    "total": 14.24
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1558,
+        "generated": 180,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1656,
+        "generated": 176,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1603,
+        "generated": 496,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

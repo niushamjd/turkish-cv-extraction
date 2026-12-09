@@ -1,0 +1,144 @@
+{
+  "id": "cv_01_01621",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Emre Nur Erdoğan",
+        "email": "emre.erdogan74@gmail.com",
+        "phone": "+905459332536",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Logo Tiger",
+        "Netsis",
+        "Bloomberg",
+        "Power BI",
+        "SQL",
+        "VUK",
+        "Bütçeleme",
+        "SAP FI",
+        "Nakit Akış Yönetimi",
+        "Excel",
+        "Liderlik",
+        "Zaman Yönetimi",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2013-09",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Tüpraş",
+          "position": "Finans Müdürü",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "KPMG Türkiye",
+          "position": "Finans Müdürü",
+          "startDate": "2024-06",
+          "endDate": "2026-05",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "EY Türkiye",
+          "position": "Finans Müdürü",
+          "startDate": "2022-08",
+          "endDate": "2024-05",
+          "location": "",
+          "descriptionLines": [
+            14,
+            18
+          ]
+        },
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Finansal Analist",
+          "startDate": "2018-12",
+          "endDate": "2022-07",
+          "location": "",
+          "descriptionLines": [
+            21,
+            23
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Stajyer",
+          "startDate": "2017",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": [
+            26,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Emre Nur Erdoğan\",\n    \"email\": \"emre.erdogan74@gmail.com\",\n    \"phone\": \"+905459332536\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Logo Tiger\",\n    \"Netsis\",\n    \"Bloomberg\",\n    \"Power BI\",\n    \"SQL\",\n    \"VUK\",\n    \"Bütçeleme\",\n    \"SAP FI\",\n    \"Nakit Akış Yönetimi\",\n    \"Excel\",\n    \"Liderlik\",\n    \"Zaman Yönetimi\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"KPMG Türkiye\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2026-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"EY Türkiye\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2022-08\",\n      \"endDate\": \"2024-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        18\n      ]\n    },\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2018-12\",\n      \"endDate\": \"2022-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        23\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        29\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.09,
+    "education": 1.69,
+    "work": 5.43,
+    "total": 10.209999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1226,
+        "generated": 184,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1324,
+        "generated": 81,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1271,
+        "generated": 348,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

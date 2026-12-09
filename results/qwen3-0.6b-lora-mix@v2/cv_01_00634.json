@@ -1,0 +1,142 @@
+{
+  "id": "cv_01_00634",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "GÖKHAN ALİ POLAT",
+        "email": "gpolat@gmail.com",
+        "phone": "+90 (546) 179 5945",
+        "currentLocation": "Ankara",
+        "headline": "Pazarlama Müdürü",
+        "links": [
+          "https://www.linkedin.com/in/gokhanpolat"
+        ]
+      },
+      "skills": [
+        "İçerik Pazarlaması",
+        "Canva",
+        "Marka Yönetimi",
+        "SEM",
+        "Google Ads",
+        "Meta Ads",
+        "Excel",
+        "CRM",
+        "Google Analytics",
+        "SEO",
+        "HubSpot"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        },
+        {
+          "language": "Fransızca",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2016",
+          "endDate": "2020",
+          "gpa": "3.19 / 4.00",
+          "location": "Bursa"
+        },
+        {
+          "school": "Kayseri Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2015",
+          "gpa": "80/100",
+          "location": "Kayseri"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hürriyet",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2024",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            19,
+            20
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2020",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2019",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"GÖKHAN ALİ POLAT\",\n    \"email\": \"gpolat@gmail.com\",\n    \"phone\": \"+90 (546) 179 5945\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": [\n      \"https://www.linkedin.com/in/gokhanpolat\"\n    ]\n  },\n  \"skills\": [\n    \"İçerik Pazarlaması\",\n    \"Canva\",\n    \"Marka Yönetimi\",\n    \"SEM\",\n    \"Google Ads\",\n    \"Meta Ads\",\n    \"Excel\",\n    \"CRM\",\n    \"Google Analytics\",\n    \"SEO\",\n    \"HubSpot\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"3.19 / 4.00\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Kayseri Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"80/100\",\n      \"location\": \"Kayseri\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        20\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        31\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 4.02,
+    "education": 2.89,
+    "work": 3.86,
+    "total": 10.77
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1504,
+        "generated": 238,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1602,
+        "generated": 155,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1549,
+        "generated": 225,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

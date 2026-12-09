@@ -1,0 +1,130 @@
+{
+  "id": "cv_01_01838",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Yiğit Kılıç",
+        "email": "yigitkilic83@yandex.com",
+        "phone": "",
+        "currentLocation": "İzmir",
+        "headline": "Denetçi",
+        "links": []
+      },
+      "skills": [
+        "Bütçeleme",
+        "Logo Tiger",
+        "Bloomberg",
+        "UFRS",
+        "SQL",
+        "Power BI",
+        "SAP FI"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Çukurova Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Maliye",
+          "startDate": "2014-09",
+          "endDate": "2018-06",
+          "gpa": "3.80",
+          "location": "Adana"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ziraat Bankası",
+          "position": "Kıdemli Denetçi",
+          "startDate": "2025-07",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            10,
+            13
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Kıdemli Denetçi",
+          "startDate": "2024-07",
+          "endDate": "2025-07",
+          "location": "Bursa",
+          "descriptionLines": [
+            17,
+            20
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Finans Müdürü",
+          "startDate": "2022-02",
+          "endDate": "2024-01",
+          "location": "İstanbul",
+          "descriptionLines": [
+            24,
+            27
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2018-07",
+          "endDate": "2021-10",
+          "location": "Ankara",
+          "descriptionLines": [
+            31,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Yiğit Kılıç\",\n    \"email\": \"yigitkilic83@yandex.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Denetçi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Bütçeleme\",\n    \"Logo Tiger\",\n    \"Bloomberg\",\n    \"UFRS\",\n    \"SQL\",\n    \"Power BI\",\n    \"SAP FI\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Çukurova Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Maliye\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"3.80\",\n      \"location\": \"Adana\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ziraat Bankası\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        10,\n        13\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2025-07\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        17,\n        20\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2022-02\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        24,\n        27\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2018-07\",\n      \"endDate\": \"2021-10\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        31,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.53,
+    "education": 1.79,
+    "work": 5.08,
+    "total": 9.4
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1289,
+        "generated": 142,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1387,
+        "generated": 86,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1334,
+        "generated": 321,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

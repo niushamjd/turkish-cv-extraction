@@ -1,0 +1,134 @@
+{
+  "id": "cv_00_01408",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şeyma Erdoğan",
+        "email": "seymaerdogan@gmail.com",
+        "phone": "05062333357",
+        "currentLocation": "",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "www.linkedin.com/in/seymaerdogan"
+        ]
+      },
+      "skills": [
+        "Google Analytics",
+        "SEM",
+        "HubSpot",
+        "Marka Yönetimi",
+        "Meta Ads",
+        "Hootsuite",
+        "Google Ads"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Master",
+          "major": "Kurumsal İletişim",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "İçerik Editörü",
+          "startDate": "2026-08",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2024-06",
+          "endDate": "2024-08",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "DeFacto",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2025-07",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Şeyma Erdoğan\",\n    \"email\": \"seymaerdogan@gmail.com\",\n    \"phone\": \"05062333357\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"www.linkedin.com/in/seymaerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Google Analytics\",\n    \"SEM\",\n    \"HubSpot\",\n    \"Marka Yönetimi\",\n    \"Meta Ads\",\n    \"Hootsuite\",\n    \"Google Ads\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Kurumsal İletişim\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2026-08\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2024-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.89,
+    "education": 3.18,
+    "work": 2.99,
+    "total": 9.06
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 873,
+        "generated": 185,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 971,
+        "generated": 202,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 918,
+        "generated": 190,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

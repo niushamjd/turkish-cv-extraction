@@ -1,0 +1,120 @@
+{
+  "id": "cv_01_01373",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "MERVE ÖZDEMİR",
+        "email": "merveozdemir82@hotmail.com",
+        "phone": "+90 (553) 892 8841",
+        "currentLocation": "Ankara",
+        "headline": "Veri Analisti",
+        "links": [
+          "linkedin.com/in/merveozdemir"
+        ]
+      },
+      "skills": [
+        "Looker",
+        "İstatistiksel Modelleme",
+        "TensorFlow",
+        "SQL",
+        "R",
+        "Airflow"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "2.32",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Getir",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2023-01",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            24,
+            29
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Veri Analisti",
+          "startDate": "2020-04",
+          "endDate": "2022-11",
+          "location": "Ankara",
+          "descriptionLines": [
+            33,
+            37
+          ]
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2018-01",
+          "endDate": "2020-02",
+          "location": "İstanbul",
+          "descriptionLines": [
+            41,
+            46
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"MERVE ÖZDEMİR\",\n    \"email\": \"merveozdemir82@hotmail.com\",\n    \"phone\": \"+90 (553) 892 8841\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": [\n      \"linkedin.com/in/merveozdemir\"\n    ]\n  },\n  \"skills\": [\n    \"Looker\",\n    \"İstatistiksel Modelleme\",\n    \"TensorFlow\",\n    \"SQL\",\n    \"R\",\n    \"Airflow\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"2.32\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        24,\n        29\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2020-04\",\n      \"endDate\": \"2022-11\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        33,\n        37\n      ]\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2020-02\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        41,\n        46\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.94,
+    "education": 1.84,
+    "work": 4.02,
+    "total": 8.799999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1338,
+        "generated": 169,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1436,
+        "generated": 87,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1383,
+        "generated": 243,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

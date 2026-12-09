@@ -1,0 +1,136 @@
+{
+  "id": "cv_01_00023",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ece Can Erkan",
+        "email": "eerkan@gmail.com",
+        "phone": "+90 536 666 36 26",
+        "currentLocation": "Kayseri",
+        "headline": "Marka Yöneticisi",
+        "links": [
+          "https://linkedin.com/in/ecekan"
+        ]
+      },
+      "skills": [
+        "CRM",
+        "Marka Yönetimi",
+        "Hootsuite",
+        "Canva",
+        "Meta Ads",
+        "SEM"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "72",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2018-03",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            30,
+            36
+          ]
+        },
+        {
+          "company": "Boyner",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2014-06",
+          "endDate": "2018-02",
+          "location": "",
+          "descriptionLines": [
+            40,
+            47
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2010-06",
+          "endDate": "2014-02",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koton",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2006-10",
+          "endDate": "2010-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2005-06",
+          "endDate": "2005-08",
+          "location": "",
+          "descriptionLines": [
+            57,
+            59
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ece Can Erkan\",\n    \"email\": \"eerkan@gmail.com\",\n    \"phone\": \"+90 536 666 36 26\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": [\n      \"https://linkedin.com/in/ecekan\"\n    ]\n  },\n  \"skills\": [\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Hootsuite\",\n    \"Canva\",\n    \"Meta Ads\",\n    \"SEM\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"72\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2018-03\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        36\n      ]\n    },\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2014-06\",\n      \"endDate\": \"2018-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        40,\n        47\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2010-06\",\n      \"endDate\": \"2014-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2006-10\",\n      \"endDate\": \"2010-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        57,\n        59\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.02,
+    "education": 1.77,
+    "work": 5.57,
+    "total": 10.36
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1288,
+        "generated": 176,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1386,
+        "generated": 84,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1333,
+        "generated": 355,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

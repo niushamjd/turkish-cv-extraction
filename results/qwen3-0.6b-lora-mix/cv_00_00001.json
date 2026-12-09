@@ -1,0 +1,119 @@
+{
+  "id": "cv_00_00001",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Can Işık",
+        "email": "eren.isik14@yandex.com",
+        "phone": "0530-580-15-49",
+        "currentLocation": "Ankara",
+        "headline": "Backend Geliştirici",
+        "links": [
+          "www.linkedin.com/in/erenisik",
+          "github.com/erenisik"
+        ]
+      },
+      "skills": [
+        "Flutter",
+        "React",
+        ".NET Core",
+        "REST API",
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "Kafka",
+        "Go",
+        "Git",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Obss",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2025-03",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            7,
+            8
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2020-09",
+          "endDate": "2024-09",
+          "location": "",
+          "descriptionLines": [
+            12,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Eren Can Işık\",\n    \"email\": \"eren.isik14@yandex.com\",\n    \"phone\": \"0530-580-15-49\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/erenisik\",\n      \"github.com/erenisik\"\n    ]\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"React\",\n    \".NET Core\",\n    \"REST API\",\n    \"Python\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"Kafka\",\n    \"Go\",\n    \"Git\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2025-03\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        7,\n        8\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        13\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.32,
+    "education": 1.72,
+    "work": 2.57,
+    "total": 7.609999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 883,
+        "generated": 213,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 981,
+        "generated": 95,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 928,
+        "generated": 159,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

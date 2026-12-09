@@ -1,0 +1,104 @@
+{
+  "id": "cv_01_00225",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İsmail Şahin",
+        "email": "ismailsahin@icloud.com",
+        "phone": "+90 532 449 20 93",
+        "currentLocation": "Ankara",
+        "headline": "Kalite Mühendisi",
+        "links": [
+          "linkedin.com/in/ismailsahin"
+        ]
+      },
+      "skills": [
+        "FMEA",
+        "Minitab",
+        "SolidWorks",
+        "SAP PP",
+        "ANSYS",
+        "Zaman Yönetimi",
+        "Jira",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2022-09",
+          "endDate": "2026-06",
+          "gpa": "89",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ford Otosan",
+          "position": "Stajyer",
+          "startDate": "2025-07",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": [
+            13,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İsmail Şahin\",\n    \"email\": \"ismailsahin@icloud.com\",\n    \"phone\": \"+90 532 449 20 93\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Kalite Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/ismailsahin\"\n    ]\n  },\n  \"skills\": [\n    \"FMEA\",\n    \"Minitab\",\n    \"SolidWorks\",\n    \"SAP PP\",\n    \"ANSYS\",\n    \"Zaman Yönetimi\",\n    \"Jira\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"89\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        13\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.49,
+    "education": 1.67,
+    "work": 1.59,
+    "total": 6.75
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1019,
+        "generated": 223,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1117,
+        "generated": 87,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1064,
+        "generated": 83,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

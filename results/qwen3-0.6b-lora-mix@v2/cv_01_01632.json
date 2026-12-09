@@ -1,0 +1,125 @@
+{
+  "id": "cv_01_01632",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Karaca",
+        "email": "tolga.karaca59@gmail.com",
+        "phone": "+905369015233",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/tolgakaraca"
+        ]
+      },
+      "skills": [
+        "Netsis",
+        "Power BI",
+        "Bloomberg",
+        "Logo Tiger",
+        "UFRS",
+        "SAP FI",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2021",
+          "endDate": "2025",
+          "gpa": "95/100",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            28,
+            33
+          ]
+        },
+        {
+          "company": "PwC Türkiye",
+          "position": "Denetim Stajyeri",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": [
+            37,
+            39
+          ]
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetim Stajyeri",
+          "startDate": "2024",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": [
+            43,
+            46
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Karaca\",\n    \"email\": \"tolga.karaca59@gmail.com\",\n    \"phone\": \"+905369015233\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/tolgakaraca\"\n    ]\n  },\n  \"skills\": [\n    \"Netsis\",\n    \"Power BI\",\n    \"Bloomberg\",\n    \"Logo Tiger\",\n    \"UFRS\",\n    \"SAP FI\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2025\",\n      \"gpa\": \"95/100\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        28,\n        33\n      ]\n    },\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        37,\n        39\n      ]\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        43,\n        46\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.14,
+    "education": 1.76,
+    "work": 3.48,
+    "total": 8.38
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1231,
+        "generated": 187,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1329,
+        "generated": 86,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1276,
+        "generated": 210,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

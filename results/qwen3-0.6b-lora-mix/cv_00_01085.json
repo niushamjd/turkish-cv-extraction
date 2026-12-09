@@ -1,0 +1,113 @@
+{
+  "id": "cv_00_01085",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ÖMER GÜNDOĞDU",
+        "email": "omergundogdu@hotmail.com",
+        "phone": "+90 538 409 5652",
+        "currentLocation": "İstanbul",
+        "headline": "Finansal Analist",
+        "links": [
+          "linkedin.com/in/omergundogdu"
+        ]
+      },
+      "skills": [
+        "SAP FI",
+        "Bütçeleme",
+        "Logo Tiger",
+        "SQL",
+        "Bloomberg",
+        "Proje Yönetimi",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2019",
+          "endDate": "2023",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Eskişehir Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2019",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İş Bankası",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2025",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "EY Türkiye",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2023",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ÖMER GÜNDOĞDU\",\n    \"email\": \"omergundogdu@hotmail.com\",\n    \"phone\": \"+90 538 409 5652\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Finansal Analist\",\n    \"links\": [\n      \"linkedin.com/in/omergundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"SAP FI\",\n    \"Bütçeleme\",\n    \"Logo Tiger\",\n    \"SQL\",\n    \"Bloomberg\",\n    \"Proje Yönetimi\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2023\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Eskişehir Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"EY Türkiye\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.9,
+    "education": 2.22,
+    "work": 2.03,
+    "total": 7.15
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 769,
+        "generated": 191,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 867,
+        "generated": 136,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 814,
+        "generated": 125,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

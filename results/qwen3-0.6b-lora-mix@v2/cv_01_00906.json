@@ -1,0 +1,136 @@
+{
+  "id": "cv_01_00906",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Halil Tekin",
+        "email": "haliltekin@gmail.com",
+        "phone": "",
+        "currentLocation": "",
+        "headline": "Üretim Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "CATIA",
+        "Six Sigma",
+        "AutoCAD",
+        "Lean Manufacturing",
+        "SAP PP",
+        "SolidWorks",
+        "FMEA"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2011-06",
+          "gpa": "2.37/4.00",
+          "location": ""
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "3.05",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2004-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Baykar",
+          "position": "Fabrika Müdürü",
+          "startDate": "2015-04",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Roketsan",
+          "position": "Makine Mühendisi",
+          "startDate": "2011-03",
+          "endDate": "2015-01",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şişecam",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2009-07",
+          "endDate": "2010-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vestel",
+          "position": "Stajyer",
+          "startDate": "2008-07",
+          "endDate": "2008-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Halil Tekin\",\n    \"email\": \"haliltekin@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"CATIA\",\n    \"Six Sigma\",\n    \"AutoCAD\",\n    \"Lean Manufacturing\",\n    \"SAP PP\",\n    \"SolidWorks\",\n    \"FMEA\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"2.37/4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"3.05\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2004-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2015-04\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2011-03\",\n      \"endDate\": \"2015-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2009-07\",\n      \"endDate\": \"2010-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2008-07\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.26,
+    "education": 3.58,
+    "work": 3.89,
+    "total": 9.73
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 992,
+        "generated": 135,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1090,
+        "generated": 225,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1037,
+        "generated": 250,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

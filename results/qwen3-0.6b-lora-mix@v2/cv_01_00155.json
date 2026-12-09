@@ -1,0 +1,106 @@
+{
+  "id": "cv_01_00155",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Derya Yıldız",
+        "email": "derya.yildiz@gmail.com",
+        "phone": "+90 554 529 30 68",
+        "currentLocation": "Trabzon",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Kaizen",
+        "Six Sigma",
+        "PLC",
+        "Lean Manufacturing",
+        "FMEA",
+        "SolidWorks",
+        "SAP PP",
+        "GD&T",
+        "CATIA",
+        "ANSYS",
+        "MATLAB",
+        "5S"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Otomotiv Mühendisliği",
+          "startDate": "2022-09",
+          "endDate": "2026-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Kordsa",
+          "position": "Üretim Stajyeri",
+          "startDate": "2025-07",
+          "endDate": "2025-09",
+          "location": "Ankara",
+          "descriptionLines": [
+            14,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Derya Yıldız\",\n    \"email\": \"derya.yildiz@gmail.com\",\n    \"phone\": \"+90 554 529 30 68\",\n    \"currentLocation\": \"Trabzon\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Kaizen\",\n    \"Six Sigma\",\n    \"PLC\",\n    \"Lean Manufacturing\",\n    \"FMEA\",\n    \"SolidWorks\",\n    \"SAP PP\",\n    \"GD&T\",\n    \"CATIA\",\n    \"ANSYS\",\n    \"MATLAB\",\n    \"5S\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Otomotiv Mühendisliği\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        14,\n        17\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.1,
+    "education": 1.63,
+    "work": 1.65,
+    "total": 6.38
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 936,
+        "generated": 198,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1034,
+        "generated": 87,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 981,
+        "generated": 90,
+        "peak_memory_gb": 2.7,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

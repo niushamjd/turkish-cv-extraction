@@ -1,0 +1,130 @@
+{
+  "id": "cv_01_00544",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Bozkurt",
+        "email": "duygu.bozkurt10@gmail.com",
+        "phone": "+90 543 236 84 29",
+        "currentLocation": "İstanbul",
+        "headline": "Üretim Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "5S",
+        "SAP PP",
+        "AutoCAD",
+        "CATIA",
+        "SolidWorks",
+        "Kaizen",
+        "Minitab",
+        "ANSYS",
+        "ISO 9001"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2017-09",
+          "endDate": "2021-06",
+          "gpa": "",
+          "location": "Antalya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Karsan",
+          "position": "Kalite Mühendisi",
+          "startDate": "2026-10",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            30,
+            36
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Stajyer Mühendis",
+          "startDate": "2024-07",
+          "endDate": "2024-09",
+          "location": "İzmir",
+          "descriptionLines": [
+            40,
+            45
+          ]
+        },
+        {
+          "company": "Bosch Türkiye",
+          "position": "Stajyer",
+          "startDate": "2025-07",
+          "endDate": "2025-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            49,
+            53
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Bozkurt\",\n    \"email\": \"duygu.bozkurt10@gmail.com\",\n    \"phone\": \"+90 543 236 84 29\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"5S\",\n    \"SAP PP\",\n    \"AutoCAD\",\n    \"CATIA\",\n    \"SolidWorks\",\n    \"Kaizen\",\n    \"Minitab\",\n    \"ANSYS\",\n    \"ISO 9001\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2026-10\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        30,\n        36\n      ]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        40,\n        45\n      ]\n    },\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        49,\n        53\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.19,
+    "education": 2.77,
+    "work": 3.86,
+    "total": 9.82
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1231,
+        "generated": 191,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1329,
+        "generated": 158,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1276,
+        "generated": 237,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "cv_00_01990",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "MERVE DENİZ SARI",
+        "email": "msari@gmail.com",
+        "phone": "",
+        "currentLocation": "",
+        "headline": "Backend Geliştirici",
+        "links": []
+      },
+      "skills": [
+        "Linux",
+        "Kafka",
+        "REST API",
+        "Redis",
+        "C#",
+        "AWS",
+        "Git",
+        "Proje Yönetimi",
+        "Problem Çözme",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        },
+        {
+          "language": "Almanca",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2003-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2003-06",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Logo Yazılım",
+          "position": "Senior Backend Developer",
+          "startDate": "2018-04",
+          "endDate": "2019-07",
+          "location": "Bursa",
+          "descriptionLines": [
+            9,
+            13
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016-07",
+          "endDate": "2017-11",
+          "location": "İstanbul",
+          "descriptionLines": [
+            17,
+            18
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Takım Lideri",
+          "startDate": "2013-02",
+          "endDate": "2016-07",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2011-10",
+          "endDate": "2013-01",
+          "location": "Ankara",
+          "descriptionLines": [
+            25,
+            26
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2008-10",
+          "endDate": "2011-05",
+          "location": "Ankara",
+          "descriptionLines": [
+            30,
+            31
+          ]
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2007-07",
+          "endDate": "2007-09",
+          "location": "İzmir",
+          "descriptionLines": [
+            35,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"MERVE DENİZ SARI\",\n    \"email\": \"msari@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Backend Geliştirici\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Linux\",\n    \"Kafka\",\n    \"REST API\",\n    \"Redis\",\n    \"C#\",\n    \"AWS\",\n    \"Git\",\n    \"Proje Yönetimi\",\n    \"Problem Çözme\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2003-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2003-06\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2018-04\",\n      \"endDate\": \"2019-07\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        9,\n        13\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2017-11\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        17,\n        18\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2013-02\",\n      \"endDate\": \"2016-07\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2011-10\",\n      \"endDate\": \"2013-01\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        25,\n        26\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2008-10\",\n      \"endDate\": \"2011-05\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        30,\n        31\n      ]\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2007-07\",\n      \"endDate\": \"2007-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        35,\n        39\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.94,
+    "education": 2.8,
+    "work": 7.36,
+    "total": 13.1
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1380,
+        "generated": 166,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1478,
+        "generated": 152,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1425,
+        "generated": 475,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

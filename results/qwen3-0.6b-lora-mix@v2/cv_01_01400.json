@@ -1,0 +1,121 @@
+{
+  "id": "cv_01_01400",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "YİĞİT KEMAL ÇELİK",
+        "email": "yigitcelik88@hotmail.com",
+        "phone": "05517829735",
+        "currentLocation": "İstanbul",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "www.linkedin.com/in/yigitcelik",
+          "github.com/yigitcelik"
+        ]
+      },
+      "skills": [
+        "NumPy",
+        "A/B Testi",
+        "Tableau",
+        "SQL",
+        "Power BI",
+        "Hadoop"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2019-09",
+          "endDate": "2024-06",
+          "gpa": "3.57/4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Yapı Kredi",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2026-08",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            9,
+            11
+          ]
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2024-08",
+          "endDate": "2026-02",
+          "location": "Bursa",
+          "descriptionLines": [
+            14,
+            17
+          ]
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "",
+          "endDate": "",
+          "location": "Ankara",
+          "descriptionLines": [
+            20,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"YİĞİT KEMAL ÇELİK\",\n    \"email\": \"yigitcelik88@hotmail.com\",\n    \"phone\": \"05517829735\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/yigitcelik\",\n      \"github.com/yigitcelik\"\n    ]\n  },\n  \"skills\": [\n    \"NumPy\",\n    \"A/B Testi\",\n    \"Tableau\",\n    \"SQL\",\n    \"Power BI\",\n    \"Hadoop\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"3.57/4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Yapı Kredi\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2026-08\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        9,\n        11\n      ]\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2024-08\",\n      \"endDate\": \"2026-02\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        14,\n        17\n      ]\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        20,\n        24\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.85,
+    "education": 1.77,
+    "work": 3.71,
+    "total": 8.33
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1116,
+        "generated": 172,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1214,
+        "generated": 91,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1161,
+        "generated": 231,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

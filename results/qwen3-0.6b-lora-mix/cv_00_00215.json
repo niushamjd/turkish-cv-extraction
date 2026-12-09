@@ -1,0 +1,183 @@
+{
+  "id": "cv_00_00215",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Kara",
+        "email": "akara@yandex.com",
+        "phone": "0535 753 12 55",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "github.com/alikara"
+        ]
+      },
+      "skills": [
+        "Docker",
+        "SQL",
+        "Linux",
+        "Python",
+        ".NET Core",
+        "Kafka",
+        "TypeScript",
+        "Spring Boot",
+        "Go",
+        "Microservices",
+        "Git",
+        "Kubernetes"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        },
+        {
+          "language": "Almanca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2006-09",
+          "endDate": "2008-06",
+          "gpa": "2.58",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Atatürk Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Senior Backend Developer",
+          "startDate": "2020-11",
+          "endDate": "2024-10",
+          "location": "",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Takım Lideri",
+          "startDate": "2017-07",
+          "endDate": "2020-08",
+          "location": "",
+          "descriptionLines": [
+            12,
+            15
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Takım Lideri",
+          "startDate": "2014-12",
+          "endDate": "2017-07",
+          "location": "",
+          "descriptionLines": [
+            17,
+            19
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Backend Developer",
+          "startDate": "2011-09",
+          "endDate": "2014-07",
+          "location": "",
+          "descriptionLines": [
+            21,
+            23
+          ]
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2009-02",
+          "endDate": "2011-03",
+          "location": "",
+          "descriptionLines": [
+            25,
+            27
+          ]
+        },
+        {
+          "company": "Obss",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2006-07",
+          "endDate": "2006-08",
+          "location": "",
+          "descriptionLines": [
+            29,
+            33
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2007-07",
+          "endDate": "2007-09",
+          "location": "",
+          "descriptionLines": [
+            35,
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ali Kara\",\n    \"email\": \"akara@yandex.com\",\n    \"phone\": \"0535 753 12 55\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/alikara\"\n    ]\n  },\n  \"skills\": [\n    \"Docker\",\n    \"SQL\",\n    \"Linux\",\n    \"Python\",\n    \".NET Core\",\n    \"Kafka\",\n    \"TypeScript\",\n    \"Spring Boot\",\n    \"Go\",\n    \"Microservices\",\n    \"Git\",\n    \"Kubernetes\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"2.58\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Atatürk Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2001-09\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2020-11\",\n      \"endDate\": \"2024-10\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2017-07\",\n      \"endDate\": \"2020-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        15\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2014-12\",\n      \"endDate\": \"2017-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        17,\n        19\n      ]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2014-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        23\n      ]\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2009-02\",\n      \"endDate\": \"2011-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        27\n      ]\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2006-07\",\n      \"endDate\": \"2006-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        29,\n        33\n      ]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2007-07\",\n      \"endDate\": \"2007-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        38\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.59,
+    "education": 3.2,
+    "work": 8.32,
+    "total": 15.11
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1585,
+        "generated": 205,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1683,
+        "generated": 173,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1630,
+        "generated": 530,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "cv_01_01453",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Çakır",
+        "email": "zeynepcakir99@hotmail.com",
+        "phone": "",
+        "currentLocation": "Ankara",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/zeynepcakir"
+        ]
+      },
+      "skills": [
+        "Go",
+        "Java",
+        "Redis",
+        "SQL",
+        "Kotlin",
+        "Spring Boot",
+        "PostgreSQL",
+        "Node.js",
+        "RabbitMQ",
+        "REST API"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2018",
+          "endDate": "2022",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kocaeli Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2013",
+          "endDate": "2017",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Frontend Geliştirici",
+          "startDate": "2022",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Stajyer",
+          "startDate": "2021",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Çakır\",\n    \"email\": \"zeynepcakir99@hotmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/zeynepcakir\"\n    ]\n  },\n  \"skills\": [\n    \"Go\",\n    \"Java\",\n    \"Redis\",\n    \"SQL\",\n    \"Kotlin\",\n    \"Spring Boot\",\n    \"PostgreSQL\",\n    \"Node.js\",\n    \"RabbitMQ\",\n    \"REST API\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kocaeli Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2017\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        14\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        18\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.05,
+    "education": 2.42,
+    "work": 3.36,
+    "total": 8.83
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1028,
+        "generated": 190,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1126,
+        "generated": 141,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1073,
+        "generated": 211,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

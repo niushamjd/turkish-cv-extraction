@@ -1,0 +1,147 @@
+{
+  "id": "cv_01_01009",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "HÜLYA DOĞAN",
+        "email": "hdogan@gmail.com",
+        "phone": "0 (538) 301 64 23",
+        "currentLocation": "Denizli",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "ANSYS",
+        "SolidWorks",
+        "5S",
+        "FMEA",
+        "Minitab",
+        "Six Sigma",
+        "ISO 9001",
+        "Lean Manufacturing",
+        "CATIA",
+        "SAP PP",
+        "MATLAB",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2014-09",
+          "endDate": "2019-06",
+          "gpa": "73/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Arçelik",
+          "position": "Üretim Müdürü",
+          "startDate": "2025-08",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2023-06",
+          "endDate": "2025-04",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            12
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Kalite Mühendisi",
+          "startDate": "2020-01",
+          "endDate": "2023-02",
+          "location": "İstanbul",
+          "descriptionLines": [
+            17,
+            20
+          ]
+        },
+        {
+          "company": "Roketsan",
+          "position": "Stajyer",
+          "startDate": "2017-06",
+          "endDate": "2017-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            25,
+            26
+          ]
+        },
+        {
+          "company": "Tofaş",
+          "position": "Stajyer Mühendis",
+          "startDate": "2018-06",
+          "endDate": "2018-08",
+          "location": "Bursa",
+          "descriptionLines": [
+            31,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"HÜLYA DOĞAN\",\n    \"email\": \"hdogan@gmail.com\",\n    \"phone\": \"0 (538) 301 64 23\",\n    \"currentLocation\": \"Denizli\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"ANSYS\",\n    \"SolidWorks\",\n    \"5S\",\n    \"FMEA\",\n    \"Minitab\",\n    \"Six Sigma\",\n    \"ISO 9001\",\n    \"Lean Manufacturing\",\n    \"CATIA\",\n    \"SAP PP\",\n    \"MATLAB\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"73/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Üretim Müdürü\",\n      \"startDate\": \"2025-08\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2023-06\",\n      \"endDate\": \"2025-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        10,\n        12\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        17,\n        20\n      ]\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2017-06\",\n      \"endDate\": \"2017-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        25,\n        26\n      ]\n    },\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        31,\n        33\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.35,
+    "education": 1.8,
+    "work": 5.95,
+    "total": 11.1
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1209,
+        "generated": 204,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1307,
+        "generated": 89,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1254,
+        "generated": 385,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

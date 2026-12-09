@@ -1,0 +1,172 @@
+{
+  "id": "cv_01_01102",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "MEHMET DOĞAN",
+        "email": "mehmetdogan@gmail.com",
+        "phone": "05371323839",
+        "currentLocation": "Bursa",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/mehmetdogan",
+          "github.com/mehmetdogan"
+        ]
+      },
+      "skills": [
+        "Kubernetes",
+        "Java",
+        "Swift",
+        "Git",
+        "Python",
+        "JavaScript",
+        "Microservices",
+        "Zaman Yönetimi",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "C1"
+        },
+        {
+          "language": "Almanca",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2018-09",
+          "endDate": "2020-06",
+          "gpa": "3.69 / 4.00",
+          "location": "İzmir"
+        },
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2011-09",
+          "endDate": "2016-06",
+          "gpa": "2.54/4.00",
+          "location": "İzmir"
+        },
+        {
+          "school": "Sakarya Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Havelsan",
+          "position": "Senior Backend Developer",
+          "startDate": "2024-07",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            14,
+            18
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Takım Lideri",
+          "startDate": "2021-05",
+          "endDate": "2024-07",
+          "location": "Ankara",
+          "descriptionLines": [
+            23,
+            26
+          ]
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Backend Developer",
+          "startDate": "2017-08",
+          "endDate": "2021-02",
+          "location": "Antalya",
+          "descriptionLines": [
+            31,
+            32
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Backend Developer",
+          "startDate": "",
+          "endDate": "",
+          "location": "İzmir",
+          "descriptionLines": [
+            37,
+            38
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2015",
+          "endDate": "2015",
+          "location": "İstanbul",
+          "descriptionLines": [
+            43,
+            46
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"MEHMET DOĞAN\",\n    \"email\": \"mehmetdogan@gmail.com\",\n    \"phone\": \"05371323839\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/mehmetdogan\",\n      \"github.com/mehmetdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Kubernetes\",\n    \"Java\",\n    \"Swift\",\n    \"Git\",\n    \"Python\",\n    \"JavaScript\",\n    \"Microservices\",\n    \"Zaman Yönetimi\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C1\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"3.69 / 4.00\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"2.54/4.00\",\n      \"location\": \"İzmir\"\n    },\n    {\n      \"school\": \"Sakarya Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        14,\n        18\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2021-05\",\n      \"endDate\": \"2024-07\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        23,\n        26\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2017-08\",\n      \"endDate\": \"2021-02\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        31,\n        32\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        37,\n        38\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2015\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        43,\n        46\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.94,
+    "education": 4.43,
+    "work": 6.32,
+    "total": 14.69
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1832,
+        "generated": 218,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1930,
+        "generated": 247,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1877,
+        "generated": 379,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

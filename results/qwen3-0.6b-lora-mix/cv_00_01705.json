@@ -1,0 +1,158 @@
+{
+  "id": "cv_00_01705",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Halil Can Yılmaz",
+        "email": "halil.yilmaz90@gmail.com",
+        "phone": "0554-139-25-16",
+        "currentLocation": "",
+        "headline": "Muhasebe Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "Power BI",
+        "Bloomberg",
+        "SAP FI",
+        "SQL",
+        "UFRS",
+        "Netsis",
+        "Excel",
+        "Finansal Modelleme",
+        "VUK",
+        "Maliyet Muhasebesi",
+        "Logo Tiger",
+        "Nakit Akış Yönetimi",
+        "Etkili İletişim",
+        "Microsoft Office",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2021-09",
+          "endDate": "2023-06",
+          "gpa": "2.44",
+          "location": ""
+        },
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İktisat",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "3.65/4",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İş Bankası",
+          "position": "Finans Müdürü",
+          "startDate": "2025-06",
+          "endDate": "2026-10",
+          "location": "İstanbul",
+          "descriptionLines": [
+            11,
+            12
+          ]
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2022-05",
+          "endDate": "2025-06",
+          "location": "İzmir",
+          "descriptionLines": [
+            17,
+            17
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2021-04",
+          "endDate": "2021-12",
+          "location": "İzmir",
+          "descriptionLines": [
+            22,
+            22
+          ]
+        },
+        {
+          "company": "PwC Türkiye",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2019-07",
+          "endDate": "2021-01",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            27,
+            27
+          ]
+        },
+        {
+          "company": "Anadolu Efes",
+          "position": "Finans Stajyeri",
+          "startDate": "2018-06",
+          "endDate": "2018-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            32,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Halil Can Yılmaz\",\n    \"email\": \"halil.yilmaz90@gmail.com\",\n    \"phone\": \"0554-139-25-16\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Muhasebe Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"Bloomberg\",\n    \"SAP FI\",\n    \"SQL\",\n    \"UFRS\",\n    \"Netsis\",\n    \"Excel\",\n    \"Finansal Modelleme\",\n    \"VUK\",\n    \"Maliyet Muhasebesi\",\n    \"Logo Tiger\",\n    \"Nakit Akış Yönetimi\",\n    \"Etkili İletişim\",\n    \"Microsoft Office\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"2.44\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İktisat\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"3.65/4\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2025-06\",\n      \"endDate\": \"2026-10\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        11,\n        12\n      ]\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2022-05\",\n      \"endDate\": \"2025-06\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        17,\n        17\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2021-04\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        22,\n        22\n      ]\n    },\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2019-07\",\n      \"endDate\": \"2021-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        27,\n        27\n      ]\n    },\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Finans Stajyeri\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        32,\n        33\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.6,
+    "education": 2.83,
+    "work": 6.37,
+    "total": 12.8
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1321,
+        "generated": 216,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1419,
+        "generated": 157,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1366,
+        "generated": 409,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

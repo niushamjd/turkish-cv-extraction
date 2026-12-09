@@ -1,0 +1,143 @@
+{
+  "id": "cv_01_00647",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "EBRU KARACA",
+        "email": "ebrukaraca87@gmail.com",
+        "phone": "0555-325-51-24",
+        "currentLocation": "İzmir",
+        "headline": "Makine Öğrenmesi Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/ebrukaraca",
+          "https://github.com/ebrukaraca"
+        ]
+      },
+      "skills": [
+        "Hadoop",
+        "Tableau",
+        "İstatistiksel Modelleme",
+        "PyTorch",
+        "BigQuery",
+        "Excel",
+        "Looker",
+        "NumPy",
+        "Spark",
+        "SQL",
+        "scikit-learn"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Master",
+          "major": "İstatistik",
+          "startDate": "2015-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2011-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Arçelik",
+          "position": "Veri Mühendisi",
+          "startDate": "2017-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            31,
+            38
+          ]
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Veri Mühendisi",
+          "startDate": "2015-11",
+          "endDate": "2017-09",
+          "location": "",
+          "descriptionLines": [
+            42,
+            48
+          ]
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2014-06",
+          "endDate": "2014-08",
+          "location": "",
+          "descriptionLines": [
+            55,
+            62
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"EBRU KARACA\",\n    \"email\": \"ebrukaraca87@gmail.com\",\n    \"phone\": \"0555-325-51-24\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Makine Öğrenmesi Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/ebrukaraca\",\n      \"https://github.com/ebrukaraca\"\n    ]\n  },\n  \"skills\": [\n    \"Hadoop\",\n    \"Tableau\",\n    \"İstatistiksel Modelleme\",\n    \"PyTorch\",\n    \"BigQuery\",\n    \"Excel\",\n    \"Looker\",\n    \"NumPy\",\n    \"Spark\",\n    \"SQL\",\n    \"scikit-learn\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        31,\n        38\n      ]\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2015-11\",\n      \"endDate\": \"2017-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        42,\n        48\n      ]\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2014-06\",\n      \"endDate\": \"2014-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        55,\n        62\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.61,
+    "education": 2.77,
+    "work": 4.71,
+    "total": 11.09
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1381,
+        "generated": 214,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1479,
+        "generated": 150,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1426,
+        "generated": 289,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

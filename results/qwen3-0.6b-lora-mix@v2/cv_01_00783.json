@@ -1,0 +1,149 @@
+{
+  "id": "cv_01_00783",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ece Ekinci",
+        "email": "ece_ekinci@hotmail.com",
+        "phone": "0537 358 31 98",
+        "currentLocation": "Ankara",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/eceekinci"
+        ]
+      },
+      "skills": [
+        "Flutter",
+        "MongoDB",
+        "Python",
+        "TypeScript",
+        "Microservices",
+        "REST API",
+        "Kafka",
+        "Kotlin",
+        "AWS",
+        "React",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2014",
+          "endDate": "2019",
+          "gpa": "94/100",
+          "location": "Ankara"
+        },
+        {
+          "school": "Cumhuriyet Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "",
+          "location": "Konya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Getir",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2024",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Obss",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2023",
+          "endDate": "2024",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2019",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Peak Games",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2017",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Insider",
+          "position": "Stajyer",
+          "startDate": "2018",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2018",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ece Ekinci\",\n    \"email\": \"ece_ekinci@hotmail.com\",\n    \"phone\": \"0537 358 31 98\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/eceekinci\"\n    ]\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"MongoDB\",\n    \"Python\",\n    \"TypeScript\",\n    \"Microservices\",\n    \"REST API\",\n    \"Kafka\",\n    \"Kotlin\",\n    \"AWS\",\n    \"React\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"94/100\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Cumhuriyet Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Obss\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2024\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.83,
+    "education": 2.57,
+    "work": 5.45,
+    "total": 10.85
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 993,
+        "generated": 176,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1091,
+        "generated": 153,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1038,
+        "generated": 362,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

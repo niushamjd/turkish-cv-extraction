@@ -1,0 +1,145 @@
+{
+  "id": "cv_00_00905",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "TUĞBA KAYA",
+        "email": "tugbakaya@gmail.com",
+        "phone": "+90 (505) 221 5831",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/tugbakaya"
+        ]
+      },
+      "skills": [
+        "Power BI",
+        "UFRS",
+        "Bütçeleme",
+        "Nakit Akış Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "PhD",
+          "major": "İşletme (MBA)",
+          "startDate": "2012-09",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Master",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2010-09",
+          "endDate": "2012-06",
+          "gpa": "3.86",
+          "location": ""
+        },
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bankacılık ve Finans",
+          "startDate": "2006-09",
+          "endDate": "2010-06",
+          "gpa": "2.56",
+          "location": ""
+        },
+        {
+          "school": "Gündoğdu Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Halkbank",
+          "position": "Kıdemli Finansal Analist",
+          "startDate": "2016-02",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            17,
+            19
+          ]
+        },
+        {
+          "company": "Ziraat Bankası",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2013-07",
+          "endDate": "2015-10",
+          "location": "İzmir",
+          "descriptionLines": [
+            23,
+            27
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Müfettiş Yardımcısı",
+          "startDate": "2010-08",
+          "endDate": "2013-02",
+          "location": "İzmir",
+          "descriptionLines": [
+            31,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"TUĞBA KAYA\",\n    \"email\": \"tugbakaya@gmail.com\",\n    \"phone\": \"+90 (505) 221 5831\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/tugbakaya\"\n    ]\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"UFRS\",\n    \"Bütçeleme\",\n    \"Nakit Akış Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"PhD\",\n      \"major\": \"İşletme (MBA)\",\n      \"startDate\": \"2012-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"3.86\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"2.56\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gündoğdu Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Kıdemli Finansal Analist\",\n      \"startDate\": \"2016-02\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        17,\n        19\n      ]\n    },\n    {\n      \"company\": \"Ziraat Bankası\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2013-07\",\n      \"endDate\": \"2015-10\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        23,\n        27\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Müfettiş Yardımcısı\",\n      \"startDate\": \"2010-08\",\n      \"endDate\": \"2013-02\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        31,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.56,
+    "education": 4.83,
+    "work": 3.98,
+    "total": 11.370000000000001
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1157,
+        "generated": 149,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1255,
+        "generated": 306,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1202,
+        "generated": 249,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

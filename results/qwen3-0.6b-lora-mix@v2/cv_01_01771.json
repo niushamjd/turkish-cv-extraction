@@ -1,0 +1,157 @@
+{
+  "id": "cv_01_01771",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ebru Doğan",
+        "email": "ebru_dogan@gmail.com",
+        "phone": "+905445183986",
+        "currentLocation": "",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "www.linkedin.com/in/ebrudogan",
+          "www.ebrudogan.dev"
+        ]
+      },
+      "skills": [
+        "JavaScript",
+        "Kotlin",
+        "Microservices",
+        "RabbitMQ",
+        "CI/CD",
+        "Node.js",
+        ".NET Core",
+        "C#",
+        "Java",
+        "AWS",
+        "React",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Takım Lideri",
+          "startDate": "2019-02",
+          "endDate": "2022-10",
+          "location": "",
+          "descriptionLines": [
+            11,
+            18
+          ]
+        },
+        {
+          "company": "Sahibinden.com",
+          "position": "Yazılım Mimarı",
+          "startDate": "2016-01",
+          "endDate": "2019-02",
+          "location": "",
+          "descriptionLines": [
+            23,
+            28
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Senior Backend Developer",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": [
+            32,
+            39
+          ]
+        },
+        {
+          "company": "Sahibinden.com",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2011-11",
+          "endDate": "2014-06",
+          "location": "",
+          "descriptionLines": [
+            44,
+            46
+          ]
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2010-01",
+          "endDate": "2011-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Stajyer",
+          "startDate": "2008-07",
+          "endDate": "2008-08",
+          "location": "",
+          "descriptionLines": [
+            55,
+            60
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ebru Doğan\",\n    \"email\": \"ebru_dogan@gmail.com\",\n    \"phone\": \"+905445183986\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/ebrudogan\",\n      \"www.ebrudogan.dev\"\n    ]\n  },\n  \"skills\": [\n    \"JavaScript\",\n    \"Kotlin\",\n    \"Microservices\",\n    \"RabbitMQ\",\n    \"CI/CD\",\n    \"Node.js\",\n    \".NET Core\",\n    \"C#\",\n    \"Java\",\n    \"AWS\",\n    \"React\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2019-02\",\n      \"endDate\": \"2022-10\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        18\n      ]\n    },\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2019-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        28\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        39\n      ]\n    },\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2011-11\",\n      \"endDate\": \"2014-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        44,\n        46\n      ]\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2010-01\",\n      \"endDate\": \"2011-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2008-07\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        55,\n        60\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.46,
+    "education": 1.96,
+    "work": 7.07,
+    "total": 12.49
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1704,
+        "generated": 191,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1802,
+        "generated": 82,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1749,
+        "generated": 438,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

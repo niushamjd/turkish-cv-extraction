@@ -1,0 +1,139 @@
+{
+  "id": "cv_01_01792",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Derya Aydın",
+        "email": "deryaaydin93@outlook.com",
+        "phone": "+90 537 568 31 36",
+        "currentLocation": "İzmir",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "https://linkedin.com/in/deryaaydin",
+          "https://github.com/deryaaydin"
+        ]
+      },
+      "skills": [
+        "Kafka",
+        "Swift",
+        "PostgreSQL",
+        "Microservices",
+        "Node.js",
+        "MongoDB",
+        "Microsoft Office"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        },
+        {
+          "language": "Rusça",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Cumhuriyet Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2000-09",
+          "endDate": "2004-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Peak Games",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2010-03",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            11,
+            15
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2008-08",
+          "endDate": "2009-09",
+          "location": "İzmir",
+          "descriptionLines": [
+            17,
+            21
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2007-07",
+          "endDate": "2007-09",
+          "location": "İstanbul",
+          "descriptionLines": [
+            23,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Derya Aydın\",\n    \"email\": \"deryaaydin93@outlook.com\",\n    \"phone\": \"+90 537 568 31 36\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"https://linkedin.com/in/deryaaydin\",\n      \"https://github.com/deryaaydin\"\n    ]\n  },\n  \"skills\": [\n    \"Kafka\",\n    \"Swift\",\n    \"PostgreSQL\",\n    \"Microservices\",\n    \"Node.js\",\n    \"MongoDB\",\n    \"Microsoft Office\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Cumhuriyet Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2000-09\",\n      \"endDate\": \"2004-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2010-03\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        11,\n        15\n      ]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2008-08\",\n      \"endDate\": \"2009-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        17,\n        21\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2007-07\",\n      \"endDate\": \"2007-09\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        23,\n        25\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 4.36,
+    "education": 2.95,
+    "work": 4.21,
+    "total": 11.52
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1531,
+        "generated": 261,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1629,
+        "generated": 158,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1576,
+        "generated": 248,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

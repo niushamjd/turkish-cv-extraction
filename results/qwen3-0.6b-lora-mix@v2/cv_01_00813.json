@@ -1,0 +1,181 @@
+{
+  "id": "cv_01_00813",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "DERYA ÜNAL",
+        "email": "derya.unal@gmail.com",
+        "phone": "",
+        "currentLocation": "Ankara",
+        "headline": "Full Stack Geliştirici",
+        "links": []
+      },
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "REST API",
+        "Kotlin",
+        "Go",
+        "MongoDB",
+        "RabbitMQ",
+        ".NET Core",
+        "CI/CD",
+        "Swift",
+        "Linux",
+        "SQL"
+      ],
+      "languages": []
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "gpa": "82/100",
+          "location": "Denizli"
+        },
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": "Denizli"
+        },
+        {
+          "school": "Mersin Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": "Mersin"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Yemeksepeti",
+          "position": "Senior Backend Developer",
+          "startDate": "2024-07",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2020-11",
+          "endDate": "2024-02",
+          "location": "Antalya",
+          "descriptionLines": [
+            16,
+            16
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Takım Lideri",
+          "startDate": "2019-10",
+          "endDate": "2020-09",
+          "location": "İzmir",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        },
+        {
+          "company": "Papara",
+          "position": "Backend Developer",
+          "startDate": "2015-10",
+          "endDate": "2019-10",
+          "location": "İzmir",
+          "descriptionLines": [
+            27,
+            27
+          ]
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Backend Developer",
+          "startDate": "2013-11",
+          "endDate": "2015-06",
+          "location": "Antalya",
+          "descriptionLines": [
+            32,
+            32
+          ]
+        },
+        {
+          "company": "Insider",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2011",
+          "endDate": "2011",
+          "location": "İstanbul",
+          "descriptionLines": [
+            36,
+            36
+          ]
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Stajyer",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "İzmir",
+          "descriptionLines": [
+            40,
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"DERYA ÜNAL\",\n    \"email\": \"derya.unal@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"TypeScript\",\n    \"JavaScript\",\n    \"REST API\",\n    \"Kotlin\",\n    \"Go\",\n    \"MongoDB\",\n    \"RabbitMQ\",\n    \".NET Core\",\n    \"CI/CD\",\n    \"Swift\",\n    \"Linux\",\n    \"SQL\"\n  ],\n  \"languages\": []\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"82/100\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Mersin Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"Mersin\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2020-11\",\n      \"endDate\": \"2024-02\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        16,\n        16\n      ]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2019-10\",\n      \"endDate\": \"2020-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2015-10\",\n      \"endDate\": \"2019-10\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        27,\n        27\n      ]\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2013-11\",\n      \"endDate\": \"2015-06\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        32,\n        32\n      ]\n    },\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        36,\n        36\n      ]\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        40,\n        40\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.39,
+    "education": 4.05,
+    "work": 8.11,
+    "total": 14.549999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1238,
+        "generated": 134,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1336,
+        "generated": 248,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1283,
+        "generated": 535,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

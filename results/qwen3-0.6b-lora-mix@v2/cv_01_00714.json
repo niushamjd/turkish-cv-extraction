@@ -1,0 +1,129 @@
+{
+  "id": "cv_01_00714",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İsmail Aydın",
+        "email": "ismail_aydin@hotmail.com",
+        "phone": "+90 554 515 6221",
+        "currentLocation": "Adana",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/ismailaydin"
+        ]
+      },
+      "skills": [
+        "Power BI",
+        "VUK",
+        "SAP FI",
+        "Logo Tiger",
+        "Nakit Akış Yönetimi",
+        "Bütçeleme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Maliye",
+          "startDate": "2009-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Halkbank",
+          "position": "Finansal Analist",
+          "startDate": "2015-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            6,
+            10
+          ]
+        },
+        {
+          "company": "Halkbank",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2013-09",
+          "endDate": "2014-08",
+          "location": "",
+          "descriptionLines": [
+            14,
+            17
+          ]
+        },
+        {
+          "company": "KPMG Türkiye",
+          "position": "Finans Stajyeri",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": [
+            21,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İsmail Aydın\",\n    \"email\": \"ismail_aydin@hotmail.com\",\n    \"phone\": \"+90 554 515 6221\",\n    \"currentLocation\": \"Adana\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/ismailaydin\"\n    ]\n  },\n  \"skills\": [\n    \"Power BI\",\n    \"VUK\",\n    \"SAP FI\",\n    \"Logo Tiger\",\n    \"Nakit Akış Yönetimi\",\n    \"Bütçeleme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Maliye\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        6,\n        10\n      ]\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2014-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        17\n      ]\n    },\n    {\n      \"company\": \"KPMG Türkiye\",\n      \"position\": \"Finans Stajyeri\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        23\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.7,
+    "education": 2.59,
+    "work": 3.53,
+    "total": 8.82
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1065,
+        "generated": 164,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1163,
+        "generated": 151,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1110,
+        "generated": 221,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

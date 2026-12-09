@@ -1,0 +1,176 @@
+{
+  "id": "cv_00_00472",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Doğan",
+        "email": "omerdogan86@outlook.com",
+        "phone": "0 (531) 286 33 15",
+        "currentLocation": "Kocaeli",
+        "headline": "Kalite Mühendisi",
+        "links": [
+          "www.linkedin.com/in/omerdogan"
+        ]
+      },
+      "skills": [
+        "GD&T",
+        "CATIA",
+        "Minitab",
+        "5S",
+        "MATLAB",
+        "AutoCAD",
+        "SolidWorks",
+        "PLC",
+        "Takım Çalışması",
+        "Problem Çözme",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "2.41",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2005-06",
+          "gpa": "82/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2020-04",
+          "endDate": "2024-01",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "Otokar",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2016-11",
+          "endDate": "2020-03",
+          "location": "Ankara",
+          "descriptionLines": [
+            14,
+            15
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2015-03",
+          "endDate": "2016-09",
+          "location": "Antalya",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Roketsan",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2013-07",
+          "endDate": "2014-10",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            26,
+            27
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Üretim Mühendisi",
+          "startDate": "2009-12",
+          "endDate": "2013-07",
+          "location": "Antalya",
+          "descriptionLines": [
+            32,
+            33
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Üretim Stajyeri",
+          "startDate": "2008-06",
+          "endDate": "2008-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            38,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ömer Doğan\",\n    \"email\": \"omerdogan86@outlook.com\",\n    \"phone\": \"0 (531) 286 33 15\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"Kalite Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/omerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"GD&T\",\n    \"CATIA\",\n    \"Minitab\",\n    \"5S\",\n    \"MATLAB\",\n    \"AutoCAD\",\n    \"SolidWorks\",\n    \"PLC\",\n    \"Takım Çalışması\",\n    \"Problem Çözme\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"2.41\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"82/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2020-04\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"Otokar\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2016-11\",\n      \"endDate\": \"2020-03\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        14,\n        15\n      ]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2015-03\",\n      \"endDate\": \"2016-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2013-07\",\n      \"endDate\": \"2014-10\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        26,\n        27\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2009-12\",\n      \"endDate\": \"2013-07\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        32,\n        33\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        38,\n        39\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.37,
+    "education": 3.97,
+    "work": 7.68,
+    "total": 15.02
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1348,
+        "generated": 197,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1446,
+        "generated": 236,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1393,
+        "generated": 498,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

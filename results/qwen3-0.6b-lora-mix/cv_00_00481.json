@@ -1,0 +1,125 @@
+{
+  "id": "cv_00_00481",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gül Ünal",
+        "email": "gulunal@hotmail.com",
+        "phone": "0505 594 38 41",
+        "currentLocation": "Mersin",
+        "headline": "Denetçi",
+        "links": [
+          "linkedin.com/in/gulunal"
+        ]
+      },
+      "skills": [
+        "SAP FI",
+        "Bütçeleme",
+        "Finansal Modelleme",
+        "Excel",
+        "Nakit Akış Yönetimi",
+        "SQL",
+        "Logo Tiger",
+        "Proje Yönetimi",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "Fransızca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Uluslararası Ticaret ve Finansman",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "gpa": "2.31/4",
+          "location": ""
+        },
+        {
+          "school": "Kurt Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Anadolu Efes",
+          "position": "Stajyer",
+          "startDate": "2024-07",
+          "endDate": "2024-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            12,
+            15
+          ]
+        },
+        {
+          "company": "Ziraat Bankası",
+          "position": "Stajyer",
+          "startDate": "2025-07",
+          "endDate": "2025-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            17,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gül Ünal\",\n    \"email\": \"gulunal@hotmail.com\",\n    \"phone\": \"0505 594 38 41\",\n    \"currentLocation\": \"Mersin\",\n    \"headline\": \"Denetçi\",\n    \"links\": [\n      \"linkedin.com/in/gulunal\"\n    ]\n  },\n  \"skills\": [\n    \"SAP FI\",\n    \"Bütçeleme\",\n    \"Finansal Modelleme\",\n    \"Excel\",\n    \"Nakit Akış Yönetimi\",\n    \"SQL\",\n    \"Logo Tiger\",\n    \"Proje Yönetimi\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Uluslararası Ticaret ve Finansman\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"2.31/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kurt Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2024-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        12,\n        15\n      ]\n    },\n    {\n      \"company\": \"Ziraat Bankası\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        17,\n        20\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.17,
+    "education": 2.64,
+    "work": 2.69,
+    "total": 8.5
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 936,
+        "generated": 203,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1034,
+        "generated": 154,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 981,
+        "generated": 166,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

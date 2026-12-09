@@ -1,0 +1,143 @@
+{
+  "id": "cv_01_01196",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Kılıç",
+        "email": "duygu.kilic97@outlook.com",
+        "phone": "0538 814 17 97",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/duygukilic"
+        ]
+      },
+      "skills": [
+        "SQL",
+        "Logo Tiger",
+        "Maliyet Muhasebesi",
+        "VUK",
+        "Netsis"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Muhasebe ve Vergi Uygulamaları",
+          "startDate": "2019-09",
+          "endDate": "2021-06",
+          "gpa": "3.68 / 4.00",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Anadolu Efes",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2025-03",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            10,
+            13
+          ]
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Finansal Analist",
+          "startDate": "2024-02",
+          "endDate": "2024-12",
+          "location": "Ankara",
+          "descriptionLines": [
+            18,
+            21
+          ]
+        },
+        {
+          "company": "Koç Holding",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2021-10",
+          "endDate": "2023-12",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            26,
+            28
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetim Stajyeri",
+          "startDate": "2020",
+          "endDate": "2020",
+          "location": "Antalya",
+          "descriptionLines": [
+            33,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Kılıç\",\n    \"email\": \"duygu.kilic97@outlook.com\",\n    \"phone\": \"0538 814 17 97\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/duygukilic\"\n    ]\n  },\n  \"skills\": [\n    \"SQL\",\n    \"Logo Tiger\",\n    \"Maliyet Muhasebesi\",\n    \"VUK\",\n    \"Netsis\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Muhasebe ve Vergi Uygulamaları\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"3.68 / 4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2025-03\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        10,\n        13\n      ]\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2024-02\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        18,\n        21\n      ]\n    },\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2021-10\",\n      \"endDate\": \"2023-12\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        26,\n        28\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2020\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        33,\n        35\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.17,
+    "education": 3.15,
+    "work": 5.13,
+    "total": 11.45
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1353,
+        "generated": 184,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1451,
+        "generated": 179,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1398,
+        "generated": 321,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

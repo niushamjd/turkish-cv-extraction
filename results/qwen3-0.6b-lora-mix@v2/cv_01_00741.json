@@ -1,0 +1,130 @@
+{
+  "id": "cv_01_00741",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "MERVE POLAT",
+        "email": "merve_polat@gmail.com",
+        "phone": "+90 533 491 73 25",
+        "currentLocation": "",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "https://www.linkedin.com/in/mervepolat"
+        ]
+      },
+      "skills": [
+        "SEO",
+        "E-posta Pazarlaması",
+        "İçerik Pazarlaması",
+        "Google Ads",
+        "Meta Ads",
+        "Canva",
+        "SEM",
+        "Adobe Photoshop",
+        "Marka Yönetimi",
+        "HubSpot",
+        "Microsoft Office",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Master",
+          "major": "Pazarlama",
+          "startDate": "2022",
+          "endDate": "2024",
+          "gpa": "2.33 / 4.00",
+          "location": ""
+        },
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Halkla İlişkiler ve Tanıtım",
+          "startDate": "2018",
+          "endDate": "2022",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Kılıç Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2014",
+          "endDate": "2018",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Eti Gıda",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Boyner",
+          "position": "İçerik Editörü",
+          "startDate": "",
+          "endDate": "",
+          "location": "İstanbul",
+          "descriptionLines": [
+            14,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"MERVE POLAT\",\n    \"email\": \"merve_polat@gmail.com\",\n    \"phone\": \"+90 533 491 73 25\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"https://www.linkedin.com/in/mervepolat\"\n    ]\n  },\n  \"skills\": [\n    \"SEO\",\n    \"E-posta Pazarlaması\",\n    \"İçerik Pazarlaması\",\n    \"Google Ads\",\n    \"Meta Ads\",\n    \"Canva\",\n    \"SEM\",\n    \"Adobe Photoshop\",\n    \"Marka Yönetimi\",\n    \"HubSpot\",\n    \"Microsoft Office\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2024\",\n      \"gpa\": \"2.33 / 4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Halkla İlişkiler ve Tanıtım\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kılıç Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2018\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        14,\n        18\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.67,
+    "education": 3.54,
+    "work": 2.42,
+    "total": 9.629999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1262,
+        "generated": 224,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1360,
+        "generated": 210,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1307,
+        "generated": 133,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

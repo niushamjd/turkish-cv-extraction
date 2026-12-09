@@ -91,6 +91,7 @@ the raw and the +norm number, so we see how much is reading and how much is form
 | same + `postprocess.py` (dates, degrees): overall F1 0.832 | `results/vlm-qwen2.5vl-3b+norm/` | Niyousha |
 | Qwen3-0.6B zero-shot (text lines, MLX, local): overall F1 0.455 (0.497 +norm), 10 s/CV | `results/qwen3-0.6b/` | Niyousha |
 | Qwen3-0.6B + LoRA (1 epoch on 1,800 synthetic train CVs): overall F1 0.999, 0% hallucination, 11 s/CV (same generator as test, see report notes §10) | `results/qwen3-0.6b-lora/` | Niyousha |
+| Qwen3-0.6B + LoRA run 2 (half v1 + half v2 training CVs): overall F1 1.000; on the v2 test set 0.997 (run 1: 0.869) | `results/qwen3-0.6b-lora-mix/`, `results/qwen3-0.6b-lora-mix@v2/` | Niyousha |
 | Gemini (text, indexed lines) | `results/gemini-.../` | İpek |
 | Tesseract OCR + LLM | to do | |
 

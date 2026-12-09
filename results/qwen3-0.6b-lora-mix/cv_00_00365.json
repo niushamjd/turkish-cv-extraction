@@ -1,0 +1,172 @@
+{
+  "id": "cv_00_00365",
+  "method": "qwen3-0.6b-lora-mix",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "EREN GÜNDOĞDU",
+        "email": "erengundogdu@gmail.com",
+        "phone": "+90 545 564 6037",
+        "currentLocation": "İzmir",
+        "headline": "Mali Müşavir",
+        "links": [
+          "www.linkedin.com/in/erengundogdu"
+        ]
+      },
+      "skills": [
+        "Maliyet Muhasebesi",
+        "Power BI",
+        "Logo Tiger",
+        "Excel",
+        "Netsis",
+        "SAP FI",
+        "Bloomberg",
+        "UFRS",
+        "Nakit Akış Yönetimi",
+        "SQL",
+        "Microsoft Office",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İktisat",
+          "startDate": "2008-09",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ford Otosan",
+          "position": "Kıdemli Denetçi",
+          "startDate": "2024-02",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            8,
+            8
+          ]
+        },
+        {
+          "company": "Anadolu Efes",
+          "position": "Finans Müdürü",
+          "startDate": "2019-11",
+          "endDate": "2023-10",
+          "location": "İzmir",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Anadolu Efes",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2016-07",
+          "endDate": "2019-09",
+          "location": "Ankara",
+          "descriptionLines": [
+            13,
+            14
+          ]
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2014-05",
+          "endDate": "2016-06",
+          "location": "Antalya",
+          "descriptionLines": [
+            16,
+            17
+          ]
+        },
+        {
+          "company": "Tüpraş",
+          "position": "Finansal Analist",
+          "startDate": "2013-01",
+          "endDate": "2014-04",
+          "location": "Bursa",
+          "descriptionLines": [
+            19,
+            20
+          ]
+        },
+        {
+          "company": "Halkbank",
+          "position": "Denetim Stajyeri",
+          "startDate": "2011-06",
+          "endDate": "2011-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            22,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"EREN GÜNDOĞDU\",\n    \"email\": \"erengundogdu@gmail.com\",\n    \"phone\": \"+90 545 564 6037\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Mali Müşavir\",\n    \"links\": [\n      \"www.linkedin.com/in/erengundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"Maliyet Muhasebesi\",\n    \"Power BI\",\n    \"Logo Tiger\",\n    \"Excel\",\n    \"Netsis\",\n    \"SAP FI\",\n    \"Bloomberg\",\n    \"UFRS\",\n    \"Nakit Akış Yönetimi\",\n    \"SQL\",\n    \"Microsoft Office\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İktisat\",\n      \"startDate\": \"2008-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"2024-02\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        8,\n        8\n      ]\n    },\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2019-11\",\n      \"endDate\": \"2023-10\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Anadolu Efes\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2019-09\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        13,\n        14\n      ]\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2014-05\",\n      \"endDate\": \"2016-06\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        16,\n        17\n      ]\n    },\n    {\n      \"company\": \"Tüpraş\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2014-04\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        19,\n        20\n      ]\n    },\n    {\n      \"company\": \"Halkbank\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2011-06\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        22,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.72,
+    "education": 2.6,
+    "work": 7.26,
+    "total": 13.58
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1171,
+        "generated": 231,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1269,
+        "generated": 148,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1216,
+        "generated": 479,
+        "peak_memory_gb": 2.89,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

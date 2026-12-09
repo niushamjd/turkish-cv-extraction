@@ -1,0 +1,110 @@
+{
+  "id": "cv_01_01331",
+  "method": "qwen3-0.6b-lora-mix@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Serkan Tekin",
+        "email": "stekin@gmail.com",
+        "phone": "0536-879-91-24",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/serkantekin"
+        ]
+      },
+      "skills": [
+        "UFRS",
+        "Power BI",
+        "VUK",
+        "Netsis",
+        "Maliyet Muhasebesi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İktisat",
+          "startDate": "2022-09",
+          "endDate": "present",
+          "gpa": "2,99/4,00",
+          "location": ""
+        },
+        {
+          "school": "Demir Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Sabancı Holding",
+          "position": "Finans Stajyeri",
+          "startDate": "2026-06",
+          "endDate": "2026-07",
+          "location": "Ankara",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Serkan Tekin\",\n    \"email\": \"stekin@gmail.com\",\n    \"phone\": \"0536-879-91-24\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/serkantekin\"\n    ]\n  },\n  \"skills\": [\n    \"UFRS\",\n    \"Power BI\",\n    \"VUK\",\n    \"Netsis\",\n    \"Maliyet Muhasebesi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İktisat\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"2,99/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Demir Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Finans Stajyeri\",\n      \"startDate\": \"2026-06\",\n      \"endDate\": \"2026-07\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.79,
+    "education": 2.3,
+    "work": 1.57,
+    "total": 6.66
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 852,
+        "generated": 178,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 950,
+        "generated": 139,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 897,
+        "generated": 89,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}
