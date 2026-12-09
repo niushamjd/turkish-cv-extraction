@@ -1,0 +1,112 @@
+{
+  "id": "cv_01_00387",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ahmet Kurt",
+        "email": "ahmetkurt@gmail.com",
+        "phone": "+90 (551) 316 3586",
+        "currentLocation": "İzmir",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "www.linkedin.com/in/ahmetkurt"
+        ]
+      },
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "Swift",
+        "AWS",
+        "Kubernetes",
+        "React",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Intermediate"
+        },
+        {
+          "language": "Fransızca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2021-06",
+          "gpa": "",
+          "location": "Sakarya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Mimarı",
+          "startDate": "2025-03",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2022-02",
+          "endDate": "2025-05",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ahmet Kurt\",\n    \"email\": \"ahmetkurt@gmail.com\",\n    \"phone\": \"+90 (551) 316 3586\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/ahmetkurt\"\n    ]\n  },\n  \"skills\": [\n    \"TypeScript\",\n    \"JavaScript\",\n    \"Swift\",\n    \"AWS\",\n    \"Kubernetes\",\n    \"React\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Intermediate\"\n    },\n    {\n      \"language\": \"Fransızca\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"\",\n      \"location\": \"Sakarya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2025-03\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2022-02\",\n      \"endDate\": \"2025-05\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.11,
+    "education": 1.59,
+    "work": 2.34,
+    "total": 7.04
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 845,
+        "generated": 201,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 943,
+        "generated": 87,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 890,
+        "generated": 144,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

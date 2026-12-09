@@ -1,0 +1,100 @@
+{
+  "id": "cv_01_01611",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Şimşek",
+        "email": "ali.simsek@gmail.com",
+        "phone": "0546 452 65 28",
+        "currentLocation": "",
+        "headline": "Makine Öğrenmesi Mühendisi",
+        "links": [
+          "linkedin.com/in/alisimsek",
+          "alisimsek.com"
+        ]
+      },
+      "skills": [
+        "NLP",
+        "Pandas",
+        "scikit-learn",
+        "TensorFlow",
+        "Etkili İletişim",
+        "Problem Çözme",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2022-09",
+          "endDate": "2026-06",
+          "gpa": "3.67/4",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkish Airlines",
+          "position": "Stajyer",
+          "startDate": "2025-06",
+          "endDate": "2025-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ali Şimşek\",\n    \"email\": \"ali.simsek@gmail.com\",\n    \"phone\": \"0546 452 65 28\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Makine Öğrenmesi Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/alisimsek\",\n      \"alisimsek.com\"\n    ]\n  },\n  \"skills\": [\n    \"NLP\",\n    \"Pandas\",\n    \"scikit-learn\",\n    \"TensorFlow\",\n    \"Etkili İletişim\",\n    \"Problem Çözme\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"3.67/4\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-06\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.97,
+    "education": 1.64,
+    "work": 1.62,
+    "total": 6.23
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 906,
+        "generated": 180,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1004,
+        "generated": 85,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 951,
+        "generated": 85,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

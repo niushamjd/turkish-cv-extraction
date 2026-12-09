@@ -1,0 +1,139 @@
+{
+  "id": "cv_01_01545",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Kemal Erkan",
+        "email": "oguz.erkan@gmail.com",
+        "phone": "+905552709830",
+        "currentLocation": "",
+        "headline": "Veri Bilimci",
+        "links": [
+          "https://github.com/oguzerkan"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "SQL",
+        "PyTorch",
+        "Pandas"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Matematik",
+          "startDate": "2019-09",
+          "endDate": "2023-01",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "İzmir",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2019-01",
+          "endDate": "2023-05",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkish Airlines",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "Veri Mühendisi",
+          "startDate": "2023-01",
+          "endDate": "2026-05",
+          "location": "",
+          "descriptionLines": [
+            18,
+            19
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2026-01",
+          "endDate": "2023-11",
+          "location": "",
+          "descriptionLines": [
+            23,
+            26
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Stajyer",
+          "startDate": "2019-01",
+          "endDate": "2023-01",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Kemal Erkan\",\n    \"email\": \"oguz.erkan@gmail.com\",\n    \"phone\": \"+905552709830\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Bilimci\",\n    \"links\": [\n      \"https://github.com/oguzerkan\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"SQL\",\n    \"PyTorch\",\n    \"Pandas\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Matematik\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2023-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İzmir\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2023-05\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        14\n      ]\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2026-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        19\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"2023-11\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        26\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2023-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.87,
+    "education": 2.49,
+    "work": 4.62,
+    "total": 9.98
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1060,
+        "generated": 169,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1158,
+        "generated": 139,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1105,
+        "generated": 291,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

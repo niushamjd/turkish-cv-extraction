@@ -1,0 +1,105 @@
+{
+  "id": "cv_01_01474",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ahmet Uzun",
+        "email": "ahmetuzun81@gmail.com",
+        "phone": "0532-488-24-33",
+        "currentLocation": "Ankara",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "www.linkedin.com/in/ahmetuzun",
+          "github.com/ahmetuzun"
+        ]
+      },
+      "skills": [
+        "Java",
+        "React",
+        "PostgreSQL",
+        "Git",
+        "RabbitMQ",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Upper-Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Yazılım Mühendisliği",
+          "startDate": "2023-01",
+          "endDate": "present",
+          "gpa": "3.22",
+          "location": ""
+        },
+        {
+          "school": "İstanbul",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2018-01",
+          "endDate": "2022-01",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Logo Yazılım",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2026",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ahmet Uzun\",\n    \"email\": \"ahmetuzun81@gmail.com\",\n    \"phone\": \"0532-488-24-33\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/ahmetuzun\",\n      \"github.com/ahmetuzun\"\n    ]\n  },\n  \"skills\": [\n    \"Java\",\n    \"React\",\n    \"PostgreSQL\",\n    \"Git\",\n    \"RabbitMQ\",\n    \"Docker\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yazılım Mühendisliği\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"present\",\n      \"gpa\": \"3.22\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"İstanbul\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2018-01\",\n      \"endDate\": \"2022-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.72,
+    "education": 2.47,
+    "work": 1.34,
+    "total": 6.53
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 763,
+        "generated": 172,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 861,
+        "generated": 144,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 808,
+        "generated": 66,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

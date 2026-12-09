@@ -1,0 +1,112 @@
+{
+  "id": "cv_01_00237",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Can Özkan",
+        "email": "canozkan96@gmail.com",
+        "phone": "0 (505) 814 64 84",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "NumPy",
+        "Looker",
+        "Airflow",
+        "Tableau",
+        "scikit-learn",
+        "Python",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2019-09",
+          "endDate": "2024-06",
+          "gpa": "82/100",
+          "location": "İzmir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2024-09",
+          "endDate": "2026-08",
+          "location": "İstanbul",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2023-07",
+          "endDate": "2023-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Can Özkan\",\n    \"email\": \"canozkan96@gmail.com\",\n    \"phone\": \"0 (505) 814 64 84\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"NumPy\",\n    \"Looker\",\n    \"Airflow\",\n    \"Tableau\",\n    \"scikit-learn\",\n    \"Python\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"82/100\",\n      \"location\": \"İzmir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2023-07\",\n      \"endDate\": \"2023-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        16,\n        18\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.86,
+    "education": 1.81,
+    "work": 2.95,
+    "total": 7.62
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1199,
+        "generated": 169,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1297,
+        "generated": 90,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1244,
+        "generated": 170,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "cv_01_01430",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gökhan Gündoğdu",
+        "email": "gokhan.gundogdu37@gmail.com",
+        "phone": "0532-372-86-33",
+        "currentLocation": "Konya",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/gokhangundogdu"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "Finansal Modelleme",
+        "Power BI",
+        "Netsis",
+        "Proje Yönetimi",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Master",
+          "major": "İşletme",
+          "startDate": "2021-09",
+          "endDate": "2023-01",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Hacettepe Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Genel Not Ortalaması",
+          "startDate": "2017-09",
+          "endDate": "2021-01",
+          "gpa": "3.51/4",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2013-01",
+          "endDate": "2017-01",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İş Bankası",
+          "position": "Finans Müdürü",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2022-01",
+          "endDate": "2025-01",
+          "location": "",
+          "descriptionLines": [
+            35,
+            39
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Denetim Stajyeri",
+          "startDate": "2019-01",
+          "endDate": "2020-01",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "KPMG Türkiye",
+          "position": "Stajyer",
+          "startDate": "2020-01",
+          "endDate": "2023-01",
+          "location": "",
+          "descriptionLines": [
+            46,
+            55
+          ]
+        },
+        {
+          "company": "Kredi Risk Skorlama Çalışması",
+          "position": "Akademik Projeler",
+          "startDate": "2022",
+          "endDate": "2023",
+          "location": "",
+          "descriptionLines": [
+            59,
+            61
+          ]
+        },
+        {
+          "company": "Hisse Senedi Portföy Analizi",
+          "position": "Bağlantı: https://example.com/proje/426",
+          "startDate": "2023",
+          "endDate": "2027",
+          "location": "",
+          "descriptionLines": [
+            66,
+            70
+          ]
+        },
+        {
+          "company": "Onur ve Ödüller",
+          "position": "Hackathon Birinciliği",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "Pamukkale Üniversitesi",
+          "descriptionLines": []
+        },
+        {
+          "company": "Pamukkale Üniversitesi",
+          "position": "Dekanlık Onur Listesi",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gökhan Gündoğdu\",\n    \"email\": \"gokhan.gundogdu37@gmail.com\",\n    \"phone\": \"0532-372-86-33\",\n    \"currentLocation\": \"Konya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/gokhangundogdu\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Finansal Modelleme\",\n    \"Power BI\",\n    \"Netsis\",\n    \"Proje Yönetimi\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2023-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Hacettepe Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Genel Not Ortalaması\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2021-01\",\n      \"gpa\": \"3.51/4\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2017-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Finans Müdürü\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2025-01\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        35,\n        39\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2020-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"KPMG Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2020-01\",\n      \"endDate\": \"2023-01\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        46,\n        55\n      ]\n    },\n    {\n      \"company\": \"Kredi Risk Skorlama Çalışması\",\n      \"position\": \"Akademik Projeler\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        59,\n        61\n      ]\n    },\n    {\n      \"company\": \"Hisse Senedi Portföy Analizi\",\n      \"position\": \"Bağlantı: https://example.com/proje/426\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2027\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        66,\n        70\n      ]\n    },\n    {\n      \"company\": \"Onur ve Ödüller\",\n      \"position\": \"Hackathon Birinciliği\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"Pamukkale Üniversitesi\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Pamukkale Üniversitesi\",\n      \"position\": \"Dekanlık Onur Listesi\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.09,
+    "education": 3.99,
+    "work": 8.84,
+    "total": 15.92
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1426,
+        "generated": 170,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1524,
+        "generated": 228,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1471,
+        "generated": 561,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

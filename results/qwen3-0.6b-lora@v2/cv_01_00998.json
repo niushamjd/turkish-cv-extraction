@@ -1,0 +1,110 @@
+{
+  "id": "cv_01_00998",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Okan Çetin",
+        "email": "okan.cetin@yandex.com",
+        "phone": "0552 169 60 83",
+        "currentLocation": "Kocaeli",
+        "headline": "",
+        "links": [
+          "https://www.okancetin.com"
+        ]
+      },
+      "skills": [
+        "Ana dil",
+        "Türkçe",
+        "İngilizce"
+      ],
+      "languages": []
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "2021-09",
+          "endDate": "2025-01",
+          "gpa": "3.46",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "İK Uzman Yardımcısı",
+          "position": "İK Hava Yolları",
+          "startDate": "2025-07",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            15,
+            16
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2024-07",
+          "endDate": "2024-09",
+          "location": "Bursa",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Okan Çetin\",\n    \"email\": \"okan.cetin@yandex.com\",\n    \"phone\": \"0552 169 60 83\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.okancetin.com\"\n    ]\n  },\n  \"skills\": [\n    \"Ana dil\",\n    \"Türkçe\",\n    \"İngilizce\"\n  ],\n  \"languages\": []\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-01\",\n      \"gpa\": \"3.46\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"İK Uzman Yardımcısı\",\n      \"position\": \"İK Hava Yolları\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        15,\n        16\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.25,
+    "education": 2.75,
+    "work": 2.79,
+    "total": 7.79
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1103,
+        "generated": 122,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1201,
+        "generated": 157,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1148,
+        "generated": 162,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

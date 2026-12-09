@@ -1,0 +1,152 @@
+{
+  "id": "cv_01_00023",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ece Can Erkan",
+        "email": "eceerkan@gmail.com",
+        "phone": "+90 536 666 36 26",
+        "currentLocation": "Kayseri",
+        "headline": "Marka Yöneticisi",
+        "links": [
+          "https://linkedin.com/in/eceerkan"
+        ]
+      },
+      "skills": [
+        "CRM",
+        "Marka Yönetimi",
+        "Hootsuite",
+        "Canva",
+        "Meta Ads",
+        "SEM"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2002-09",
+          "endDate": "2006-01",
+          "gpa": "72",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2018-03",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            30,
+            36
+          ]
+        },
+        {
+          "company": "Boyner",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2014-06",
+          "endDate": "2018-02",
+          "location": "",
+          "descriptionLines": [
+            39,
+            47
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2010-06",
+          "endDate": "2014-01",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koton",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2006-10",
+          "endDate": "2010-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Stajyer",
+          "startDate": "2005-06",
+          "endDate": "2005-08",
+          "location": "",
+          "descriptionLines": [
+            55,
+            59
+          ]
+        },
+        {
+          "company": "Veren kurum",
+          "position": "Başarılar Başarılı Stajyer Ödülü",
+          "startDate": "2004",
+          "endDate": "2003",
+          "location": "Uludağ Üniversitesi",
+          "descriptionLines": []
+        },
+        {
+          "company": "Uludağ Üniversitesi",
+          "position": "Yet Yüksek Onur Öğrencisi",
+          "startDate": "2003",
+          "endDate": "2003",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ece Can Erkan\",\n    \"email\": \"eceerkan@gmail.com\",\n    \"phone\": \"+90 536 666 36 26\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": [\n      \"https://linkedin.com/in/eceerkan\"\n    ]\n  },\n  \"skills\": [\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Hootsuite\",\n    \"Canva\",\n    \"Meta Ads\",\n    \"SEM\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-01\",\n      \"gpa\": \"72\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2018-03\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        36\n      ]\n    },\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2014-06\",\n      \"endDate\": \"2018-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        39,\n        47\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2010-06\",\n      \"endDate\": \"2014-01\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koton\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2006-10\",\n      \"endDate\": \"2010-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2005-06\",\n      \"endDate\": \"2005-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        55,\n        59\n      ]\n    },\n    {\n      \"company\": \"Veren kurum\",\n      \"position\": \"Başarılar Başarılı Stajyer Ödülü\",\n      \"startDate\": \"2004\",\n      \"endDate\": \"2003\",\n      \"location\": \"Uludağ Üniversitesi\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Uludağ Üniversitesi\",\n      \"position\": \"Yet Yüksek Onur Öğrencisi\",\n      \"startDate\": \"2003\",\n      \"endDate\": \"2003\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.39,
+    "education": 1.9,
+    "work": 7.64,
+    "total": 12.93
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1288,
+        "generated": 179,
+        "peak_memory_gb": 2.64,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1386,
+        "generated": 84,
+        "peak_memory_gb": 2.64,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1333,
+        "generated": 484,
+        "peak_memory_gb": 2.64,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

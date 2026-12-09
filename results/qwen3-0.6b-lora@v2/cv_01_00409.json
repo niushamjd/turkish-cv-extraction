@@ -1,0 +1,150 @@
+{
+  "id": "cv_01_00409",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "MURAT ÖZKAN",
+        "email": "muratozkan94@hotmail.com",
+        "phone": "+905073873923",
+        "currentLocation": "",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "www.linkedin.com/in/muratozkan"
+        ]
+      },
+      "skills": [
+        "scikit-learn",
+        "İstatistiksel Modelleme",
+        "Tableau",
+        "Pandas",
+        "TensorFlow",
+        "BigQuery",
+        "NLP",
+        "Python",
+        "Power BI",
+        "NumPy",
+        "Makine Öğrenmesi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        },
+        {
+          "language": "Almanca",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Master",
+          "major": "İstatistik",
+          "startDate": "2024-09",
+          "endDate": "2024-06",
+          "gpa": "3.55/4.00",
+          "location": ""
+        },
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Matematik",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Migros",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2024-12",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Bankası",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2023-07",
+          "endDate": "2024-10",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Jr. Veri Bilimci",
+          "startDate": "2022-08",
+          "endDate": "2023-05",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2021-01",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"MURAT ÖZKAN\",\n    \"email\": \"muratozkan94@hotmail.com\",\n    \"phone\": \"+905073873923\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/muratozkan\"\n    ]\n  },\n  \"skills\": [\n    \"scikit-learn\",\n    \"İstatistiksel Modelleme\",\n    \"Tableau\",\n    \"Pandas\",\n    \"TensorFlow\",\n    \"BigQuery\",\n    \"NLP\",\n    \"Python\",\n    \"Power BI\",\n    \"NumPy\",\n    \"Makine Öğrenmesi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"3.55/4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Matematik\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2024-12\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2023-07\",\n      \"endDate\": \"2024-10\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Jr. Veri Bilimci\",\n      \"startDate\": \"2022-08\",\n      \"endDate\": \"2023-05\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.86,
+    "education": 3.5,
+    "work": 4.35,
+    "total": 11.709999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1121,
+        "generated": 244,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1219,
+        "generated": 212,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1166,
+        "generated": 273,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

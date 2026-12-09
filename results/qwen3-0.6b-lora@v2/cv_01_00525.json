@@ -1,0 +1,117 @@
+{
+  "id": "cv_01_00525",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "SILA DOĞAN",
+        "email": "sila_dogan@gmail.com",
+        "phone": "+90 554 763 2526",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "E-posta Pazarlaması",
+        "Marka Yönetimi",
+        "Hootsuite",
+        "Canva",
+        "HubSpot",
+        "CRM",
+        "Meta Ads",
+        "Adobe Photoshop",
+        "Google Analytics"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Halkla İlişkiler ve Tanıtım",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Konya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ülker",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2025-03",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        },
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "İçerik Editörü",
+          "startDate": "2020-12",
+          "endDate": "2024-09",
+          "location": "",
+          "descriptionLines": [
+            30,
+            35
+          ]
+        },
+        {
+          "company": "Ajanslarla koordinasyon ve kreatif brief hazırlanması",
+          "startDate": "2018-06",
+          "endDate": "2018-07",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"SILA DOĞAN\",\n    \"email\": \"sila_dogan@gmail.com\",\n    \"phone\": \"+90 554 763 2526\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"E-posta Pazarlaması\",\n    \"Marka Yönetimi\",\n    \"Hootsuite\",\n    \"Canva\",\n    \"HubSpot\",\n    \"CRM\",\n    \"Meta Ads\",\n    \"Adobe Photoshop\",\n    \"Google Analytics\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Halkla İlişkiler ve Tanıtım\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2025-03\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    },\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2020-12\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        35\n      ]\n    },\n    {\n      \"company\": \"Ajanslarla koordinasyon ve kreatif brief hazırlanması\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2018-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.89,
+    "education": 1.97,
+    "work": 4.09,
+    "total": 8.95
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1200,
+        "generated": 160,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1298,
+        "generated": 90,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1245,
+        "generated": 214,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

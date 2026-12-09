@@ -1,0 +1,136 @@
+{
+  "id": "cv_01_00282",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Halil Ünal",
+        "email": "halil.unal14@hotmail.com",
+        "phone": "+905462529976",
+        "currentLocation": "",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "www.linkedin.com/in/halilunal",
+          "github.com/halilunal",
+          "www.halilunal.dev"
+        ]
+      },
+      "skills": [
+        "Node.js",
+        "MongoDB",
+        "Kubernetes",
+        "TypeScript",
+        "Kafka",
+        "Docker",
+        "Microservices"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Dokuz Eylül Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2022",
+          "endDate": "2026",
+          "gpa": "3.87 / 4.00",
+          "location": ""
+        },
+        {
+          "school": "Güneş Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2018",
+          "endDate": "2022",
+          "gpa": "88/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            10,
+            13
+          ]
+        },
+        {
+          "company": "Sahibinden.com",
+          "position": "Stajyer",
+          "startDate": "2024",
+          "endDate": "2024",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            17,
+            18
+          ]
+        },
+        {
+          "company": "Sahibinden.com",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2025",
+          "endDate": "2025",
+          "location": "İstanbul",
+          "descriptionLines": [
+            22,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Halil Ünal\",\n    \"email\": \"halil.unal14@hotmail.com\",\n    \"phone\": \"+905462529976\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"www.linkedin.com/in/halilunal\",\n      \"github.com/halilunal\",\n      \"www.halilunal.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Node.js\",\n    \"MongoDB\",\n    \"Kubernetes\",\n    \"TypeScript\",\n    \"Kafka\",\n    \"Docker\",\n    \"Microservices\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Dokuz Eylül Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"gpa\": \"3.87 / 4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Güneş Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"88/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        10,\n        13\n      ]\n    },\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2024\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        17,\n        18\n      ]\n    },\n    {\n      \"company\": \"Sahibinden.com\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        22,\n        24\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.23,
+    "education": 2.79,
+    "work": 3.68,
+    "total": 9.7
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1088,
+        "generated": 201,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1186,
+        "generated": 164,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1133,
+        "generated": 230,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

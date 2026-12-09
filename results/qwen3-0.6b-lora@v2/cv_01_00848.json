@@ -1,0 +1,150 @@
+{
+  "id": "cv_01_00848",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Doğan",
+        "email": "kdogan@gmail.com",
+        "phone": "0555 145 58 49",
+        "currentLocation": "Antalya",
+        "headline": "Makine Öğrenmesi Mühendisi",
+        "links": [
+          "https://example.com/proje/994"
+        ]
+      },
+      "skills": [
+        "Tableau",
+        "Power BI",
+        "Spark",
+        "Makine Öğrenmesi",
+        "Hadoop",
+        "İstatistiksel Modelleme",
+        "Excel",
+        "PyTorch",
+        "Pandas",
+        "Etkili İletişim",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Master",
+          "major": "İstatistik",
+          "startDate": "2010",
+          "endDate": "2012",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Selçuk Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2006",
+          "endDate": "2010",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Türk Telekom",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2014",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şehir",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2011",
+          "endDate": "2014",
+          "location": "Ankara",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Getir",
+          "startDate": "2012",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şehir",
+          "position": "Veri Mühendisi",
+          "startDate": "2011",
+          "endDate": "2014",
+          "location": "İzmir",
+          "descriptionLines": [
+            16,
+            17
+          ]
+        },
+        {
+          "company": "Akademik Projeler",
+          "position": "Akademi Kazası Veri Analizi",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Kaan Doğan\",\n    \"email\": \"kdogan@gmail.com\",\n    \"phone\": \"0555 145 58 49\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"Makine Öğrenmesi Mühendisi\",\n    \"links\": [\n      \"https://example.com/proje/994\"\n    ]\n  },\n  \"skills\": [\n    \"Tableau\",\n    \"Power BI\",\n    \"Spark\",\n    \"Makine Öğrenmesi\",\n    \"Hadoop\",\n    \"İstatistiksel Modelleme\",\n    \"Excel\",\n    \"PyTorch\",\n    \"Pandas\",\n    \"Etkili İletişim\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2012\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Selçuk Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Türk Telekom\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şehir\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2014\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Getir\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şehir\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2014\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        16,\n        17\n      ]\n    },\n    {\n      \"company\": \"Akademik Projeler\",\n      \"position\": \"Akademi Kazası Veri Analizi\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.38,
+    "education": 2.39,
+    "work": 5.4,
+    "total": 11.17
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1058,
+        "generated": 208,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1156,
+        "generated": 134,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1103,
+        "generated": 345,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

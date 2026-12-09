@@ -1,0 +1,156 @@
+{
+  "id": "cv_01_01089",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Esra Ateş",
+        "email": "esra_ates@hotmail.com",
+        "phone": "+90 539 235 62 70",
+        "currentLocation": "Bursa",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/esraates",
+          "https://www.esraates.com"
+        ]
+      },
+      "skills": [
+        "Canva",
+        "Adobe Photoshop",
+        "E-posta Pazarlaması",
+        "SEM",
+        "Hootsuite",
+        "Meta Ads",
+        "HubSpot",
+        "SEO"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bachelor",
+          "major": "İletişim",
+          "startDate": "2005-05",
+          "endDate": "2010-06",
+          "gpa": "3.90/4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2018",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2017",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": [
+            15,
+            18
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2015",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": [
+            22,
+            26
+          ]
+        },
+        {
+          "company": "Ülker",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2012",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": [
+            30,
+            33
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "İçerik Editörü",
+          "startDate": "2010",
+          "endDate": "2011",
+          "location": "",
+          "descriptionLines": [
+            37,
+            40
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Stajyer",
+          "startDate": "2009",
+          "endDate": "2009",
+          "location": "",
+          "descriptionLines": [
+            44,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Esra Ateş\",\n    \"email\": \"esra_ates@hotmail.com\",\n    \"phone\": \"+90 539 235 62 70\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/esraates\",\n      \"https://www.esraates.com\"\n    ]\n  },\n  \"skills\": [\n    \"Canva\",\n    \"Adobe Photoshop\",\n    \"E-posta Pazarlaması\",\n    \"SEM\",\n    \"Hootsuite\",\n    \"Meta Ads\",\n    \"HubSpot\",\n    \"SEO\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İletişim\",\n      \"startDate\": \"2005-05\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"3.90/4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        15,\n        18\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        22,\n        26\n      ]\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        33\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2011\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        37,\n        40\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2009\",\n      \"endDate\": \"2009\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        44,\n        45\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.31,
+    "education": 2.11,
+    "work": 7.04,
+    "total": 12.46
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1514,
+        "generated": 181,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1612,
+        "generated": 95,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1559,
+        "generated": 433,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

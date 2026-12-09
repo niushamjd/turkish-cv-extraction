@@ -1,0 +1,145 @@
+{
+  "id": "cv_01_01274",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ömer Demir",
+        "email": "omerdemir74@gmail.com",
+        "phone": "",
+        "currentLocation": "Ankara",
+        "headline": "Kalite Mühendisi",
+        "links": [
+          "https://linkedin.com/in/omerdemir"
+        ]
+      },
+      "skills": [
+        "5S",
+        "Lean Manufacturing",
+        "Six Sigma",
+        "CATIA",
+        "PLC",
+        "MATLAB",
+        "Minitab"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2016",
+          "endDate": "2020",
+          "gpa": "",
+          "location": "Denizli"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2012",
+          "endDate": "2016",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vestel",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2025",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            33,
+            34
+          ]
+        },
+        {
+          "company": "Şişecam",
+          "position": "Makine Mühendisi",
+          "startDate": "2023",
+          "endDate": "2025",
+          "location": "Bursa",
+          "descriptionLines": [
+            38,
+            40
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Üretim Mühendisi",
+          "startDate": "2020",
+          "endDate": "2022",
+          "location": "İstanbul",
+          "descriptionLines": [
+            44,
+            46
+          ]
+        },
+        {
+          "company": "Şişecam",
+          "position": "Stajyer Mühendis",
+          "startDate": "2019",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            50,
+            51
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ömer Demir\",\n    \"email\": \"omerdemir74@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Kalite Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/omerdemir\"\n    ]\n  },\n  \"skills\": [\n    \"5S\",\n    \"Lean Manufacturing\",\n    \"Six Sigma\",\n    \"CATIA\",\n    \"PLC\",\n    \"MATLAB\",\n    \"Minitab\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2016\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        33,\n        34\n      ]\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2025\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        38,\n        40\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2022\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        44,\n        46\n      ]\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        50,\n        51\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.4,
+    "education": 2.59,
+    "work": 4.83,
+    "total": 10.82
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1093,
+        "generated": 206,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1191,
+        "generated": 145,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1138,
+        "generated": 300,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "cv_01_00278",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "DEFNE KURT",
+        "email": "defnekurt92@gmail.com",
+        "phone": "+90 533 234 84 95",
+        "currentLocation": "Eskişehir",
+        "headline": "",
+        "links": [
+          "www.linkedin.com/in/defnekurt",
+          "github.com/defnekurt"
+        ]
+      },
+      "skills": [
+        "Flutter",
+        "Node.js",
+        "Java",
+        "RabbitMQ",
+        "Git",
+        "Docker",
+        "AWS",
+        "Microsoft Office",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2008",
+          "endDate": "2012",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2008",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Getir",
+          "position": "Yazılım Mimarı",
+          "startDate": "2022",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Getir",
+          "position": "Yazılım Mimarı",
+          "startDate": "2021",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Takım Lideri",
+          "startDate": "2019",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2015",
+          "endDate": "2019",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2012",
+          "endDate": "2015",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Yazılım",
+          "startDate": "2010",
+          "endDate": "2011",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara",
+          "position": "Geliştirici",
+          "startDate": "2011",
+          "endDate": "2011",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"DEFNE KURT\",\n    \"email\": \"defnekurt92@gmail.com\",\n    \"phone\": \"+90 533 234 84 95\",\n    \"currentLocation\": \"Eskişehir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"www.linkedin.com/in/defnekurt\",\n      \"github.com/defnekurt\"\n    ]\n  },\n  \"skills\": [\n    \"Flutter\",\n    \"Node.js\",\n    \"Java\",\n    \"RabbitMQ\",\n    \"Git\",\n    \"Docker\",\n    \"AWS\",\n    \"Microsoft Office\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2008\",\n      \"endDate\": \"2012\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2008\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2019\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Yazılım\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2011\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Geliştirici\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2011\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.92,
+    "education": 2.32,
+    "work": 6.12,
+    "total": 11.36
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 991,
+        "generated": 181,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1089,
+        "generated": 135,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1036,
+        "generated": 409,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

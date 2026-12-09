@@ -1,0 +1,152 @@
+{
+  "id": "cv_01_01062",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "İrem Koç",
+        "email": "iremkoc@gmail.com",
+        "phone": "+90 539 566 85 89",
+        "currentLocation": "Gaziantep",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "linkedin.com/in/iremkoc",
+          "github.com/iremkoc"
+        ]
+      },
+      "skills": [
+        "SQL",
+        "Node.js",
+        "Python",
+        "REST API",
+        "Spring Boot",
+        "Java",
+        "Linux",
+        "Redis",
+        "Go"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Gaziantep Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Yazılım Mimarı",
+          "startDate": "2019",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": [
+            11,
+            12
+          ]
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2014",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": [
+            16,
+            22
+          ]
+        },
+        {
+          "company": "Param",
+          "position": "Kıdemli Yazılım Mühendisi",
+          "startDate": "2013",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara",
+          "position": "Senior Backend Developer",
+          "startDate": "2010",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": [
+            31,
+            35
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Backend Developer",
+          "startDate": "2010",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": [
+            40,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"İrem Koç\",\n    \"email\": \"iremkoc@gmail.com\",\n    \"phone\": \"+90 539 566 85 89\",\n    \"currentLocation\": \"Gaziantep\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/iremkoc\",\n      \"github.com/iremkoc\"\n    ]\n  },\n  \"skills\": [\n    \"SQL\",\n    \"Node.js\",\n    \"Python\",\n    \"REST API\",\n    \"Spring Boot\",\n    \"Java\",\n    \"Linux\",\n    \"Redis\",\n    \"Go\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gaziantep Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2001-09\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        12\n      ]\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        22\n      ]\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Kıdemli Yazılım Mühendisi\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        31,\n        35\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        40,\n        45\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.44,
+    "education": 3.06,
+    "work": 5.83,
+    "total": 12.33
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1635,
+        "generated": 185,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1733,
+        "generated": 154,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1680,
+        "generated": 344,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

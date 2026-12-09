@@ -1,0 +1,115 @@
+{
+  "id": "cv_01_01592",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Şükrü Çakır",
+        "email": "sukru.cakir@yandex.com",
+        "phone": "0506-104-85-52",
+        "currentLocation": "İstanbul",
+        "headline": "Veri Analisti",
+        "links": []
+      },
+      "skills": [
+        "A/B Testi",
+        "NLP",
+        "Power BI",
+        "Pandas",
+        "BigQuery",
+        "Hadoop",
+        "SQL",
+        "R",
+        "Spark",
+        "NumPy"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İstatistik",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Pegasus Hava Yolları",
+          "position": "Stajyer",
+          "startDate": "2025-06",
+          "endDate": "2025-08",
+          "location": "",
+          "descriptionLines": [
+            24,
+            27
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2026-0Yaz",
+          "endDate": "2026-08",
+          "location": "",
+          "descriptionLines": [
+            31,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Şükrü Çakır\",\n    \"email\": \"sukru.cakir@yandex.com\",\n    \"phone\": \"0506-104-85-52\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"A/B Testi\",\n    \"NLP\",\n    \"Power BI\",\n    \"Pandas\",\n    \"BigQuery\",\n    \"Hadoop\",\n    \"SQL\",\n    \"R\",\n    \"Spark\",\n    \"NumPy\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İstatistik\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Pegasus Hava Yolları\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2025-06\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        27\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2026-0Yaz\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        31,\n        33\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.18,
+    "education": 1.53,
+    "work": 2.76,
+    "total": 7.47
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1098,
+        "generated": 192,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1196,
+        "generated": 71,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1143,
+        "generated": 163,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

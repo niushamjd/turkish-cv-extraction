@@ -1,0 +1,137 @@
+{
+  "id": "cv_01_01006",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "AHMET POLAT",
+        "email": "ahmet.polat12@gmail.com",
+        "phone": "0546-740-33-43",
+        "currentLocation": "Bursa",
+        "headline": "Pazarlama Müdürü",
+        "links": []
+      },
+      "skills": [
+        "İçerik Pazarlaması",
+        "HubSpot",
+        "CRM",
+        "Google Ads",
+        "E-posta Pazarlaması"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Fluent"
+        },
+        {
+          "language": "Almanca",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İletişim",
+          "startDate": "2022-09",
+          "endDate": "2026-06",
+          "gpa": "80/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Procter & Gamble",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2025-0Y",
+          "endDate": "2023-0Y",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Akademik Projeler",
+          "position": "Akademi Medya Kampanya Analizi",
+          "startDate": "2023-03",
+          "endDate": "2023-04",
+          "location": "",
+          "descriptionLines": [
+            13,
+            14
+          ]
+        },
+        {
+          "company": "Grup Projesi",
+          "position": "Marka Bilinirliği Araştırması",
+          "startDate": "2025-01",
+          "endDate": "2023-01",
+          "location": "",
+          "descriptionLines": [
+            16,
+            18
+          ]
+        },
+        {
+          "company": "Yerel Marka",
+          "position": "Bitirme Projesi",
+          "startDate": "2025-01",
+          "endDate": "2023-02",
+          "location": "",
+          "descriptionLines": [
+            20,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"AHMET POLAT\",\n    \"email\": \"ahmet.polat12@gmail.com\",\n    \"phone\": \"0546-740-33-43\",\n    \"currentLocation\": \"Bursa\",\n    \"headline\": \"Pazarlama Müdürü\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"İçerik Pazarlaması\",\n    \"HubSpot\",\n    \"CRM\",\n    \"Google Ads\",\n    \"E-posta Pazarlaması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Fluent\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İletişim\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"80/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2025-0Y\",\n      \"endDate\": \"2023-0Y\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Akademik Projeler\",\n      \"position\": \"Akademi Medya Kampanya Analizi\",\n      \"startDate\": \"2023-03\",\n      \"endDate\": \"2023-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        14\n      ]\n    },\n    {\n      \"company\": \"Grup Projesi\",\n      \"position\": \"Marka Bilinirliği Araştırması\",\n      \"startDate\": \"2025-01\",\n      \"endDate\": \"2023-01\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        18\n      ]\n    },\n    {\n      \"company\": \"Yerel Marka\",\n      \"position\": \"Bitirme Projesi\",\n      \"startDate\": \"2025-01\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        20\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.81,
+    "education": 1.64,
+    "work": 5.67,
+    "total": 10.12
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1001,
+        "generated": 173,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1099,
+        "generated": 85,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1046,
+        "generated": 373,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

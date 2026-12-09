@@ -1,0 +1,110 @@
+{
+  "id": "cv_01_00151",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Europass Okan Deniz Karaca",
+        "email": "okan.karaca@outlook.com",
+        "phone": "",
+        "currentLocation": "Kayseri",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/okankaraca"
+        ]
+      },
+      "skills": [
+        "Ana dil",
+        "Türkçe",
+        "İngilizce"
+      ],
+      "languages": []
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "İşletme Yönetimi",
+          "startDate": "2020",
+          "endDate": "2022",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Polat Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2019",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Şişecam",
+          "position": "Kalite Mühendisi",
+          "startDate": "2023",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            14,
+            17
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2022",
+          "endDate": "2023",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            22,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Europass Okan Deniz Karaca\",\n    \"email\": \"okan.karaca@outlook.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/okankaraca\"\n    ]\n  },\n  \"skills\": [\n    \"Ana dil\",\n    \"Türkçe\",\n    \"İngilizce\"\n  ],\n  \"languages\": []\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"İşletme Yönetimi\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Polat Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        14,\n        17\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2023\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        22,\n        24\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.04,
+    "education": 2.53,
+    "work": 2.74,
+    "total": 7.3100000000000005
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1209,
+        "generated": 110,
+        "peak_memory_gb": 2.68,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1307,
+        "generated": 140,
+        "peak_memory_gb": 2.68,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1254,
+        "generated": 155,
+        "peak_memory_gb": 2.68,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

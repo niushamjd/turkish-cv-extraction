@@ -1,0 +1,142 @@
+{
+  "id": "cv_01_01248",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Çetin",
+        "email": "kaancetin97@gmail.com",
+        "phone": "+90 507 830 86 32",
+        "currentLocation": "",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": [
+          "https://kaancetin.com"
+        ]
+      },
+      "skills": [
+        "SEO",
+        "İçerik Pazarlaması",
+        "Meta Ads",
+        "Google Ads",
+        "Adobe Photoshop",
+        "SEM",
+        "Marka Yönetimi",
+        "E-posta Pazarlaması",
+        "Etkili İletişim",
+        "Takım Çalışması",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Master",
+          "major": "İşletme (MBA)",
+          "startDate": "2025-09",
+          "endDate": "2025-06",
+          "gpa": "3.69 / 4.00",
+          "location": ""
+        },
+        {
+          "school": "Halkla İlişkiler ve Tanıtım",
+          "degree": "Bachelor",
+          "major": "",
+          "startDate": "2019-16",
+          "endDate": "2023-10",
+          "gpa": "2.50 / 4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Unilever Türkiye",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            13,
+            13
+          ]
+        },
+        {
+          "company": "Medianova",
+          "position": "Dijital Pazarlama Uzmanı",
+          "startDate": "2021-07",
+          "endDate": "2021-15",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "DeFacto",
+          "position": "Stajyer",
+          "startDate": "2022-07",
+          "endDate": "2021-15",
+          "location": "Bursa",
+          "descriptionLines": [
+            18,
+            19
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2022-01",
+          "endDate": "2022-09",
+          "location": "Ankara",
+          "descriptionLines": [
+            22,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Kaan Çetin\",\n    \"email\": \"kaancetin97@gmail.com\",\n    \"phone\": \"+90 507 830 86 32\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": [\n      \"https://kaancetin.com\"\n    ]\n  },\n  \"skills\": [\n    \"SEO\",\n    \"İçerik Pazarlaması\",\n    \"Meta Ads\",\n    \"Google Ads\",\n    \"Adobe Photoshop\",\n    \"SEM\",\n    \"Marka Yönetimi\",\n    \"E-posta Pazarlaması\",\n    \"Etkili İletişim\",\n    \"Takım Çalışması\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Master\",\n      \"major\": \"İşletme (MBA)\",\n      \"startDate\": \"2025-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"3.69 / 4.00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Halkla İlişkiler ve Tanıtım\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"\",\n      \"startDate\": \"2019-16\",\n      \"endDate\": \"2023-10\",\n      \"gpa\": \"2.50 / 4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Unilever Türkiye\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        13,\n        13\n      ]\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Dijital Pazarlama Uzmanı\",\n      \"startDate\": \"2021-07\",\n      \"endDate\": \"2021-15\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2022-07\",\n      \"endDate\": \"2021-15\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        18,\n        19\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2022-09\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        22,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.45,
+    "education": 3.13,
+    "work": 4.94,
+    "total": 11.52
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1126,
+        "generated": 208,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1224,
+        "generated": 181,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1171,
+        "generated": 310,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

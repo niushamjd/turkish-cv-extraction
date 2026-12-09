@@ -1,0 +1,155 @@
+{
+  "id": "cv_01_01871",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "DUYGU SARI",
+        "email": "duygu.sari83@hotmail.com",
+        "phone": "0552-133-33-77",
+        "currentLocation": "Trabzon",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "https://github.com/duygusari",
+          "https://duygusari.dev"
+        ]
+      },
+      "skills": [
+        "RabbitMQ",
+        "C#",
+        "REST API",
+        "TypeScript",
+        "Linux",
+        "PostgreSQL",
+        "SQL"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Master",
+          "major": "Bilişim Sistemleri",
+          "startDate": "2017-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2011-09",
+          "endDate": "2015-01",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2007-09",
+          "endDate": "2011-01",
+          "gpa": "",
+          "location": "Antalya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Insider",
+          "position": "Senior Backend Developer",
+          "startDate": "2024-01",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            12,
+            12
+          ]
+        },
+        {
+          "company": "Hepsiburada",
+          "position": "Takım Lideri",
+          "startDate": "2020-12",
+          "endDate": "2024-05",
+          "location": "Bursa",
+          "descriptionLines": [
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Senior Backend Developer",
+          "startDate": "2016-03",
+          "endDate": "2017-01",
+          "location": "Antalya",
+          "descriptionLines": [
+            18,
+            19
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2015-08",
+          "endDate": "2016-01",
+          "location": "Antalya",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"DUYGU SARI\",\n    \"email\": \"duygu.sari83@hotmail.com\",\n    \"phone\": \"0552-133-33-77\",\n    \"currentLocation\": \"Trabzon\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"https://github.com/duygusari\",\n      \"https://duygusari.dev\"\n    ]\n  },\n  \"skills\": [\n    \"RabbitMQ\",\n    \"C#\",\n    \"REST API\",\n    \"TypeScript\",\n    \"Linux\",\n    \"PostgreSQL\",\n    \"SQL\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilişim Sistemleri\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2015-01\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2007-09\",\n      \"endDate\": \"2011-01\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        12,\n        12\n      ]\n    },\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2020-12\",\n      \"endDate\": \"2024-05\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        14,\n        15\n      ]\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2016-03\",\n      \"endDate\": \"2017-01\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        18,\n        19\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2015-08\",\n      \"endDate\": \"2016-01\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.76,
+    "education": 4.29,
+    "work": 5.53,
+    "total": 13.58
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1281,
+        "generated": 204,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1379,
+        "generated": 234,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1326,
+        "generated": 314,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

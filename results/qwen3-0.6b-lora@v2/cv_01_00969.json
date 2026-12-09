@@ -1,0 +1,122 @@
+{
+  "id": "cv_01_00969",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Çağrı Sarı",
+        "email": "cagrisari@outlook.com",
+        "phone": "0532-176-81-75",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/cagrisari"
+        ]
+      },
+      "skills": [
+        "LinkedIn Recruiter",
+        "Bordro",
+        "İş Hukuku",
+        "Yetkinlik Bazlı Mülakat",
+        "Excel",
+        "Performans Yönetimi",
+        "Workday",
+        "Problem Çözme"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Sosyoloji",
+          "startDate": "2008-09",
+          "endDate": "2012-06",
+          "gpa": "68/100",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2003-09",
+          "endDate": "2007-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Randstad",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "2014-02",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Adecco Türkiye",
+          "position": "Bordro Uzmanı",
+          "startDate": "2011-01",
+          "endDate": "2011-08",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2011-06",
+          "endDate": "2011-08",
+          "location": "İzmir",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Çağrı Sarı\",\n    \"email\": \"cagrisari@outlook.com\",\n    \"phone\": \"0532-176-81-75\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/cagrisari\"\n    ]\n  },\n  \"skills\": [\n    \"LinkedIn Recruiter\",\n    \"Bordro\",\n    \"İş Hukuku\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"Excel\",\n    \"Performans Yönetimi\",\n    \"Workday\",\n    \"Problem Çözme\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Sosyoloji\",\n      \"startDate\": \"2008-09\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"68/100\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2003-09\",\n      \"endDate\": \"2007-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2014-02\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Adecco Türkiye\",\n      \"position\": \"Bordro Uzmanı\",\n      \"startDate\": \"2011-01\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2011-06\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.44,
+    "education": 2.66,
+    "work": 3.48,
+    "total": 9.58
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1040,
+        "generated": 195,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1138,
+        "generated": 151,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1085,
+        "generated": 210,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

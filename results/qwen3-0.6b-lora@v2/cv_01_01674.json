@@ -1,0 +1,93 @@
+{
+  "id": "cv_01_01674",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Europass Elif Çakır",
+        "email": "ecakir@outlook.com",
+        "phone": "+90 541 495 99 42",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/elifcakir",
+          "Web sitesi",
+          "Doğum tarihi: Mayıs 1989",
+          "Uyruk: T.C."
+        ]
+      },
+      "skills": [
+        "Ana dil",
+        "Türkçe"
+      ],
+      "languages": []
+    },
+    "education": null,
+    "work": {
+      "workExperience": [
+        {
+          "company": "Deloitte Türkiye",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2024",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetim Stajyeri",
+          "startDate": "2022",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Borusan Holding",
+          "position": "Denetim Stajyeri",
+          "startDate": "2023",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Europass Elif Çakır\",\n    \"email\": \"ecakir@outlook.com\",\n    \"phone\": \"+90 541 495 99 42\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/elifcakir\",\n      \"Web sitesi\",\n      \"Doğum tarihi: Mayıs 1989\",\n      \"Uyruk: T.C.\"\n    ]\n  },\n  \"skills\": [\n    \"Ana dil\",\n    \"Türkçe\"\n  ],\n  \"languages\": []\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bankacılık ve Finans\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2024\",\n      \"gpa\": \"70\",\n      \"location\": \"Antalya\",\n      \"endDate\": \"2024\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Konya\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"Türkiye\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\":",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Deloitte Türkiye\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Borusan Holding\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.6,
+    "education": 33.09,
+    "work": 3.29,
+    "total": 38.980000000000004
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 898,
+        "generated": 143,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 996,
+        "generated": 2048,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "length"
+      },
+      "work": {
+        "prompt": 943,
+        "generated": 189,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

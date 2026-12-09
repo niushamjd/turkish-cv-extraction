@@ -1,0 +1,143 @@
+{
+  "id": "cv_01_01543",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gizem Bulut",
+        "email": "gizembulut85@gmail.com",
+        "phone": "+90 535 398 9337",
+        "currentLocation": "Antalya",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/gizembulut"
+        ]
+      },
+      "skills": [
+        "PostgreSQL",
+        "Go",
+        "Spring Boot",
+        "React",
+        "RabbitMQ",
+        "Flutter",
+        "Kotlin",
+        "Microservices",
+        "AWS",
+        "Linux",
+        "Swift",
+        "Node.js",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Bilişim Sistemleri",
+          "degree": "Master",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2016",
+          "endDate": "2018",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Sabancı Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2011",
+          "endDate": "2015",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Mimarı",
+          "startDate": "2024",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Param",
+          "position": "Yazılım Mimarı",
+          "startDate": "2021",
+          "endDate": "2023",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Frontend Geliştirici",
+          "startDate": "2017",
+          "endDate": "2021",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Getir",
+          "position": "Jr. Yazılım Mühendisi",
+          "startDate": "2015",
+          "endDate": "2017",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Stajyer",
+          "startDate": "2014",
+          "endDate": "2014",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Gizem Bulut\",\n    \"email\": \"gizembulut85@gmail.com\",\n    \"phone\": \"+90 535 398 9337\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/gizembulut\"\n    ]\n  },\n  \"skills\": [\n    \"PostgreSQL\",\n    \"Go\",\n    \"Spring Boot\",\n    \"React\",\n    \"RabbitMQ\",\n    \"Flutter\",\n    \"Kotlin\",\n    \"Microservices\",\n    \"AWS\",\n    \"Linux\",\n    \"Swift\",\n    \"Node.js\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Bilişim Sistemleri\",\n      \"degree\": \"Master\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2018\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Sabancı Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Param\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2023\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2021\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Jr. Yazılım Mühendisi\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2017\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.16,
+    "education": 2.61,
+    "work": 4.96,
+    "total": 10.73
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1084,
+        "generated": 189,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1182,
+        "generated": 146,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1129,
+        "generated": 311,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

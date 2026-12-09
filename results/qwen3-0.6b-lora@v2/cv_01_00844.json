@@ -1,0 +1,152 @@
+{
+  "id": "cv_01_00844",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "HÜLYA KARA",
+        "email": "hkara@hotmail.com",
+        "phone": "0555 525 90 41",
+        "currentLocation": "İstanbul",
+        "headline": "İK İş Ortağı",
+        "links": [
+          "https://www.hulyakara.com"
+        ]
+      },
+      "skills": [
+        "LinkedIn Recruiter",
+        "İşe Alım",
+        "Mülakat Teknikleri",
+        "Excel",
+        "İş Hukuku",
+        "Workday",
+        "Yetkinlik Bazlı Mülakat",
+        "Eğitim ve Gelişim",
+        "SAP HR Kişsel Projeler",
+        "Bitirme Projesi",
+        "Uzaktan Çalışma ve Verimlilik",
+        "Proje sonuçlarını bölüm jürisine sunarak tam puan aldım",
+        "Literatür taraması yaparak yöntem karşılaştırması",
+        "İş Hukuku ile veri toplama ve ön işleme adımlarını gerçekleştirdim"
+      ],
+      "languages": []
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Master",
+          "major": "Örgütsel Psikoloji",
+          "startDate": "2024-09",
+          "endDate": "2026-06",
+          "gpa": "3.77",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+          "startDate": "2019-09",
+          "endDate": "2024-01",
+          "gpa": "3.38",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Kayseri Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2020-06",
+          "gpa": "",
+          "location": "Kayseri"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Migros",
+          "position": "İnsan Kaynakları Uzmanı",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "Adecco Türkiye",
+          "position": "Bordro Uzmanı",
+          "startDate": "2022-02",
+          "endDate": "2022-05",
+          "location": "",
+          "descriptionLines": [
+            13,
+            16
+          ]
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2022-01",
+          "endDate": "2023-02",
+          "location": "",
+          "descriptionLines": [
+            20,
+            22
+          ]
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "Stajyer",
+          "startDate": "2023-01",
+          "endDate": "2023-02",
+          "location": "",
+          "descriptionLines": [
+            26,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"HÜLYA KARA\",\n    \"email\": \"hkara@hotmail.com\",\n    \"phone\": \"0555 525 90 41\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"İK İş Ortağı\",\n    \"links\": [\n      \"https://www.hulyakara.com\"\n    ]\n  },\n  \"skills\": [\n    \"LinkedIn Recruiter\",\n    \"İşe Alım\",\n    \"Mülakat Teknikleri\",\n    \"Excel\",\n    \"İş Hukuku\",\n    \"Workday\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"Eğitim ve Gelişim\",\n    \"SAP HR Kişsel Projeler\",\n    \"Bitirme Projesi\",\n    \"Uzaktan Çalışma ve Verimlilik\",\n    \"Proje sonuçlarını bölüm jürisine sunarak tam puan aldım\",\n    \"Literatür taraması yaparak yöntem karşılaştırması\",\n    \"İş Hukuku ile veri toplama ve ön işleme adımlarını gerçekleştirdim\"\n  ],\n  \"languages\": []\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Örgütsel Psikoloji\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"3.77\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Çalışma Ekonomisi ve Endüstri İlişkileri\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2024-01\",\n      \"gpa\": \"3.38\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Kayseri Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"\",\n      \"location\": \"Kayseri\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İnsan Kaynakları Uzmanı\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"Adecco Türkiye\",\n      \"position\": \"Bordro Uzmanı\",\n      \"startDate\": \"2022-02\",\n      \"endDate\": \"2022-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        16\n      ]\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2022-01\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        22\n      ]\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2023-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        30\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 4.4,
+    "education": 4.24,
+    "work": 5.19,
+    "total": 13.830000000000002
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1519,
+        "generated": 260,
+        "peak_memory_gb": 2.71,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1617,
+        "generated": 244,
+        "peak_memory_gb": 2.71,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1564,
+        "generated": 312,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "cv_01_00977",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Özdemir",
+        "email": "zeynep_ozdemir@gmail.com",
+        "phone": "+90 552 569 9671",
+        "currentLocation": "Adana",
+        "headline": "Yazılım Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/zeynepozdemir"
+        ]
+      },
+      "skills": [
+        "RabbitMQ",
+        "MongoDB",
+        "CI/CD",
+        "React",
+        "AWS",
+        "Node.js",
+        "Linux",
+        "TypeScript",
+        "Kafka",
+        "Takım Çalışması",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2017-01",
+          "endDate": "2022-01",
+          "gpa": "3.77 / 4.00",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Backend Developer",
+          "startDate": "2024-01",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": [
+            34,
+            36
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Frontend Geliştirici",
+          "startDate": "2023-01",
+          "endDate": "2024-01",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkish Technology",
+          "position": "Stajyer",
+          "startDate": "2020-06",
+          "endDate": "2020-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            43,
+            45
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2021-01",
+          "endDate": "2024-01",
+          "location": "İstanbul",
+          "descriptionLines": [
+            49,
+            58
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Özdemir\",\n    \"email\": \"zeynep_ozdemir@gmail.com\",\n    \"phone\": \"+90 552 569 9671\",\n    \"currentLocation\": \"Adana\",\n    \"headline\": \"Yazılım Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/zeynepozdemir\"\n    ]\n  },\n  \"skills\": [\n    \"RabbitMQ\",\n    \"MongoDB\",\n    \"CI/CD\",\n    \"React\",\n    \"AWS\",\n    \"Node.js\",\n    \"Linux\",\n    \"TypeScript\",\n    \"Kafka\",\n    \"Takım Çalışması\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2022-01\",\n      \"gpa\": \"3.77 / 4.00\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        34,\n        36\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkish Technology\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2020-06\",\n      \"endDate\": \"2020-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        43,\n        45\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        49,\n        58\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.44,
+    "education": 1.91,
+    "work": 4.87,
+    "total": 10.22
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1225,
+        "generated": 201,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1323,
+        "generated": 93,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1270,
+        "generated": 299,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "cv_01_00534",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Nazlı Uçar",
+        "email": "nazliucar@gmail.com",
+        "phone": "0 (544) 951 92 71",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "github.com/nazliucar"
+        ]
+      },
+      "skills": [
+        "Python",
+        "R",
+        "scikit-learn",
+        "Tableau",
+        "Etkili İletişim",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Selçuk Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Muhasebe ve Vergi Uygulamaları",
+          "startDate": "2006-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Arslan Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Trabzon",
+          "degree": "Bachelor",
+          "major": "Yetkinlikler",
+          "startDate": "",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2023-10",
+          "endDate": "2024-12",
+          "location": "",
+          "descriptionLines": [
+            8,
+            10
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2020-04",
+          "endDate": "2023-08",
+          "location": "",
+          "descriptionLines": [
+            14,
+            17
+          ]
+        },
+        {
+          "company": "Yapı Kredi",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2016-08",
+          "endDate": "2020-02",
+          "location": "",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Kalitesi",
+          "startDate": "2013-07",
+          "endDate": "2016-02",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Tableau ile müşteri kaybı",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2011-07",
+          "endDate": "2016-02",
+          "location": "",
+          "descriptionLines": [
+            26,
+            29
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Veri Mühendisi",
+          "startDate": "2013-04",
+          "endDate": "2016-03",
+          "location": "",
+          "descriptionLines": [
+            34,
+            37
+          ]
+        },
+        {
+          "company": "Akbank",
+          "position": "Stajyer",
+          "startDate": "2006-09",
+          "endDate": "2008-06",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkish Airlines",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2007-06",
+          "endDate": "2007-07",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Nazlı Uçar\",\n    \"email\": \"nazliucar@gmail.com\",\n    \"phone\": \"0 (544) 951 92 71\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/nazliucar\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"R\",\n    \"scikit-learn\",\n    \"Tableau\",\n    \"Etkili İletişim\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Selçuk Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Muhasebe ve Vergi Uygulamaları\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Arslan Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Trabzon\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Yetkinlikler\",\n      \"startDate\": \"\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2023-10\",\n      \"endDate\": \"2024-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        8,\n        10\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2020-04\",\n      \"endDate\": \"2023-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        17\n      ]\n    },\n    {\n      \"company\": \"Yapı Kredi\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2020-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Kalitesi\",\n      \"startDate\": \"2013-07\",\n      \"endDate\": \"2016-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Tableau ile müşteri kaybı\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2011-07\",\n      \"endDate\": \"2016-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        29\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2013-04\",\n      \"endDate\": \"2016-03\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        34,\n        37\n      ]\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2008-06\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkish Airlines\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2007-06\",\n      \"endDate\": \"2007-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.23,
+    "education": 4.22,
+    "work": 9.97,
+    "total": 17.42
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1516,
+        "generated": 175,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1614,
+        "generated": 226,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1561,
+        "generated": 585,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

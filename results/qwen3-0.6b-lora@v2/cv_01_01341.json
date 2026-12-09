@@ -1,0 +1,147 @@
+{
+  "id": "cv_01_01341",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ayşe Işık",
+        "email": "ayse_isik@gmail.com",
+        "phone": "05453246221",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "5S",
+        "AutoCAD",
+        "Kaizen",
+        "FMEA",
+        "Six Sigma",
+        "ANSYS",
+        "SAP PP"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2002-09",
+          "endDate": "2007-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Karsan",
+          "position": "Fabrika Müdürü",
+          "startDate": "2018-06",
+          "endDate": "2021-05",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Fabrika Müdürü",
+          "startDate": "2014-09",
+          "endDate": "2018-06",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Beko",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2012-03",
+          "endDate": "2014-07",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "BSH Türkiye",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2011-05",
+          "endDate": "2012-02",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Roketsan",
+          "position": "Kalite Mühendisi",
+          "startDate": "2008-01",
+          "endDate": "2010-12",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Stajyer",
+          "startDate": "2006-06",
+          "endDate": "2006-07",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ayşe Işık\",\n    \"email\": \"ayse_isik@gmail.com\",\n    \"phone\": \"05453246221\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"5S\",\n    \"AutoCAD\",\n    \"Kaizen\",\n    \"FMEA\",\n    \"Six Sigma\",\n    \"ANSYS\",\n    \"SAP PP\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2007-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2018-06\",\n      \"endDate\": \"2021-05\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2018-06\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Beko\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2012-03\",\n      \"endDate\": \"2014-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2011-05\",\n      \"endDate\": \"2012-02\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2008-01\",\n      \"endDate\": \"2010-12\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2006-06\",\n      \"endDate\": \"2006-07\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.03,
+    "education": 2.8,
+    "work": 6.02,
+    "total": 11.85
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1213,
+        "generated": 176,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1311,
+        "generated": 155,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1258,
+        "generated": 380,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

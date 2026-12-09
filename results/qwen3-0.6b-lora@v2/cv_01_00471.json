@@ -1,0 +1,165 @@
+{
+  "id": "cv_01_00471",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ali Aktaş",
+        "email": "ali_aktas@gmail.com",
+        "phone": "+905371569417",
+        "currentLocation": "Tekirdağ",
+        "headline": "Kalite Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "AutoCAD",
+        "Minitab",
+        "GD&T",
+        "PLC",
+        "Kaizen",
+        "5S",
+        "Six Sigma",
+        "SAP PP",
+        "CATIA"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Ankara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2006",
+          "endDate": "2011",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan",
+          "position": "Fabrika Müdürü",
+          "startDate": "2022",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            27,
+            29
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Fabrika Müdürü",
+          "startDate": "2019",
+          "endDate": "2021",
+          "location": "Antalya",
+          "descriptionLines": [
+            33,
+            36
+          ]
+        },
+        {
+          "company": "Otokar",
+          "position": "Fabrika Müdürü",
+          "startDate": "2016",
+          "endDate": "2019",
+          "location": "Antalya",
+          "descriptionLines": [
+            40,
+            44
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2014",
+          "endDate": "2016",
+          "location": "Bursa",
+          "descriptionLines": [
+            48,
+            54
+          ]
+        },
+        {
+          "company": "Bosch Türkiye",
+          "position": "Üretim Mühendisi",
+          "startDate": "2011",
+          "endDate": "2013",
+          "location": "İzmir",
+          "descriptionLines": [
+            58,
+            60
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Stajyer",
+          "startDate": "1 yıl",
+          "endDate": "2013",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            64,
+            69
+          ]
+        },
+        {
+          "company": "Tofaş",
+          "position": "Stajyer Mühendis",
+          "startDate": "2010",
+          "endDate": "2010",
+          "location": "Ankara",
+          "descriptionLines": [
+            73,
+            78
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ali Aktaş\",\n    \"email\": \"ali_aktas@gmail.com\",\n    \"phone\": \"+905371569417\",\n    \"currentLocation\": \"Tekirdağ\",\n    \"headline\": \"Kalite Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"AutoCAD\",\n    \"Minitab\",\n    \"GD&T\",\n    \"PLC\",\n    \"Kaizen\",\n    \"5S\",\n    \"Six Sigma\",\n    \"SAP PP\",\n    \"CATIA\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Ankara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2011\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        27,\n        29\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2021\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        33,\n        36\n      ]\n    },\n    {\n      \"company\": \"Otokar\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2019\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        40,\n        44\n      ]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2016\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        48,\n        54\n      ]\n    },\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2013\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        58,\n        60\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"1 yıl\",\n      \"endDate\": \"2013\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        64,\n        69\n      ]\n    },\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2010\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        73,\n        78\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.97,
+    "education": 1.79,
+    "work": 7.96,
+    "total": 12.72
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1565,
+        "generated": 161,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1663,
+        "generated": 76,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1610,
+        "generated": 505,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

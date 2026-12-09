@@ -1,0 +1,162 @@
+{
+  "id": "cv_01_01198",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "DUYGU ŞAHİN",
+        "email": "duygu.sahin@hotmail.com",
+        "phone": "",
+        "currentLocation": "",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": [
+          "https://linkedin.com/in/duygusahin"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "İşe Alım",
+        "Bordro"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        },
+        {
+          "language": "Almanca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2002-09",
+          "endDate": "2006-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Güneş Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2002-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Migros",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2018-12",
+          "endDate": "2020-04",
+          "location": "",
+          "descriptionLines": [
+            11,
+            13
+          ]
+        },
+        {
+          "company": "Ankara",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2016-01",
+          "endDate": "2018-12",
+          "location": "",
+          "descriptionLines": [
+            18,
+            21
+          ]
+        },
+        {
+          "company": "Yıllık performans değerlendirme sürecinin koordinasyonu",
+          "startDate": "2013-04",
+          "endDate": "2015-12",
+          "location": "",
+          "descriptionLines": [
+            24,
+            27
+          ]
+        },
+        {
+          "company": "İzmir",
+          "position": "İnsan Kaynakları Müdürü",
+          "startDate": "2015-04",
+          "endDate": "2015-12",
+          "location": "",
+          "descriptionLines": [
+            26,
+            27
+          ]
+        },
+        {
+          "company": "BİM",
+          "position": "Kıdemli İK İş Ortağı",
+          "startDate": "2013-03",
+          "endDate": "2015-04",
+          "location": "İstanbul",
+          "descriptionLines": [
+            31,
+            36
+          ]
+        },
+        {
+          "company": "Enerjisa",
+          "position": "Bordro Uzmanı",
+          "startDate": "2006-10",
+          "endDate": "2010-06",
+          "location": "İzmir",
+          "descriptionLines": [
+            40,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"DUYGU ŞAHİN\",\n    \"email\": \"duygu.sahin@hotmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"https://linkedin.com/in/duygusahin\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"İşe Alım\",\n    \"Bordro\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2002-09\",\n      \"endDate\": \"2006-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Güneş Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2002-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Migros\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2018-12\",\n      \"endDate\": \"2020-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        13\n      ]\n    },\n    {\n      \"company\": \"Ankara\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2018-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        21\n      ]\n    },\n    {\n      \"company\": \"Yıllık performans değerlendirme sürecinin koordinasyonu\",\n      \"startDate\": \"2013-04\",\n      \"endDate\": \"2015-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        27\n      ]\n    },\n    {\n      \"company\": \"İzmir\",\n      \"position\": \"İnsan Kaynakları Müdürü\",\n      \"startDate\": \"2015-04\",\n      \"endDate\": \"2015-12\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        27\n      ]\n    },\n    {\n      \"company\": \"BİM\",\n      \"position\": \"Kıdemli İK İş Ortağı\",\n      \"startDate\": \"2013-03\",\n      \"endDate\": \"2015-04\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        31,\n        36\n      ]\n    },\n    {\n      \"company\": \"Enerjisa\",\n      \"position\": \"Bordro Uzmanı\",\n      \"startDate\": \"2006-10\",\n      \"endDate\": \"2010-06\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        40,\n        45\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.74,
+    "education": 2.59,
+    "work": 7.4,
+    "total": 12.73
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1258,
+        "generated": 153,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1356,
+        "generated": 138,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1303,
+        "generated": 472,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "cv_01_00971",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Zeynep Güneş",
+        "email": "zeynep.gunes@gmail.com",
+        "phone": "0541 576 88 78",
+        "currentLocation": "",
+        "headline": "Mobil Uygulama Geliştirici",
+        "links": [
+          "linkedin.com/in/zeynepgunes",
+          "github.com/zeynepgunes"
+        ]
+      },
+      "skills": [
+        "TypeScript",
+        "Kafka",
+        "Python",
+        "CI/CD",
+        "React",
+        "Git",
+        "AWS",
+        "SQL"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2013-09",
+          "endDate": "2017-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Insider",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2020-04",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            31,
+            34
+          ]
+        },
+        {
+          "company": "Mobven",
+          "position": "Frontend Geliştirici",
+          "startDate": "2017-01",
+          "endDate": "2019-01",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            38,
+            39
+          ]
+        },
+        {
+          "company": "Peak Games",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2015-06",
+          "endDate": "2015-01",
+          "location": "İzmir",
+          "descriptionLines": [
+            43,
+            45
+          ]
+        },
+        {
+          "company": "Yaz",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2016-01",
+          "endDate": "2019-01",
+          "location": "İzmir",
+          "descriptionLines": [
+            49,
+            52
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Zeynep Güneş\",\n    \"email\": \"zeynep.gunes@gmail.com\",\n    \"phone\": \"0541 576 88 78\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Mobil Uygulama Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/zeynepgunes\",\n      \"github.com/zeynepgunes\"\n    ]\n  },\n  \"skills\": [\n    \"TypeScript\",\n    \"Kafka\",\n    \"Python\",\n    \"CI/CD\",\n    \"React\",\n    \"Git\",\n    \"AWS\",\n    \"SQL\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2017-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2020-04\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        31,\n        34\n      ]\n    },\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2017-01\",\n      \"endDate\": \"2019-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        38,\n        39\n      ]\n    },\n    {\n      \"company\": \"Peak Games\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2015-06\",\n      \"endDate\": \"2015-01\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        43,\n        45\n      ]\n    },\n    {\n      \"company\": \"Yaz\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2016-01\",\n      \"endDate\": \"2019-01\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        49,\n        52\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.65,
+    "education": 1.96,
+    "work": 5.64,
+    "total": 11.25
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1320,
+        "generated": 197,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1418,
+        "generated": 83,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1365,
+        "generated": 320,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

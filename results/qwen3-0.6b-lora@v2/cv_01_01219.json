@@ -1,0 +1,112 @@
+{
+  "id": "cv_01_01219",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Özge Karaca",
+        "email": "okaraca@gmail.com",
+        "phone": "+90 542 815 17 22",
+        "currentLocation": "Ankara",
+        "headline": "Veri Analisti",
+        "links": []
+      },
+      "skills": [
+        "scikit-learn",
+        "Airflow",
+        "BigQuery",
+        "Tableau",
+        "Excel",
+        "Pandas",
+        "PyTorch",
+        "NumPy",
+        "Looker",
+        "A/B Testi",
+        "SQL",
+        "Etkili İletişim",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "78",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Garanti BBVA",
+          "position": "Veri Analisti",
+          "startDate": "2026-02",
+          "endDate": "present",
+          "location": "Bursa",
+          "descriptionLines": []
+        },
+        {
+          "company": "Akbank",
+          "position": "Stajyer",
+          "startDate": "2024-07",
+          "endDate": "2024-09",
+          "location": "Bursa",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Özge Karaca\",\n    \"email\": \"okaraca@gmail.com\",\n    \"phone\": \"+90 542 815 17 22\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"scikit-learn\",\n    \"Airflow\",\n    \"BigQuery\",\n    \"Tableau\",\n    \"Excel\",\n    \"Pandas\",\n    \"PyTorch\",\n    \"NumPy\",\n    \"Looker\",\n    \"A/B Testi\",\n    \"SQL\",\n    \"Etkili İletişim\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"78\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2026-02\",\n      \"endDate\": \"present\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Akbank\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-07\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.4,
+    "education": 1.59,
+    "work": 2.23,
+    "total": 7.22
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 848,
+        "generated": 212,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 946,
+        "generated": 84,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 893,
+        "generated": 132,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

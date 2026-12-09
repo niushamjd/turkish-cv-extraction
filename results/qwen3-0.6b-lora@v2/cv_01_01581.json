@@ -1,0 +1,107 @@
+{
+  "id": "cv_01_01581",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ESRA ATEŞ",
+        "email": "esra.ates6@gmail.com",
+        "phone": "+90 551 813 6491",
+        "currentLocation": "Antalya",
+        "headline": "Veri Analisti",
+        "links": [
+          "github.com/esraates"
+        ]
+      },
+      "skills": [
+        "Hadoop",
+        "Spark",
+        "Tableau",
+        "Excel",
+        "A/B Testi",
+        "BigQuery",
+        "TensorFlow"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        },
+        {
+          "language": "Almanca",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yıldız Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2023",
+          "endDate": "present",
+          "gpa": "3.88/4",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Trendyol",
+          "position": "Stajyer",
+          "startDate": "2026",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": [
+            29,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ESRA ATEŞ\",\n    \"email\": \"esra.ates6@gmail.com\",\n    \"phone\": \"+90 551 813 6491\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"Veri Analisti\",\n    \"links\": [\n      \"github.com/esraates\"\n    ]\n  },\n  \"skills\": [\n    \"Hadoop\",\n    \"Spark\",\n    \"Tableau\",\n    \"Excel\",\n    \"A/B Testi\",\n    \"BigQuery\",\n    \"TensorFlow\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yıldız Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"present\",\n      \"gpa\": \"3.88/4\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        29,\n        30\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.64,
+    "education": 1.74,
+    "work": 1.62,
+    "total": 7.0
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1172,
+        "generated": 206,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1270,
+        "generated": 85,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1217,
+        "generated": 77,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "cv_01_00447",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Büşra Ali Yıldırım",
+        "email": "busrayildirim98@gmail.com",
+        "phone": "0 (555) 718 25 15",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/busrayildirim",
+          "busrayildirim.dev"
+        ]
+      },
+      "skills": [
+        "Swift",
+        "Go",
+        "AWS",
+        "Docker",
+        "Linux"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        },
+        {
+          "language": "Almanca",
+          "level": "A1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Karadeniz Teknik Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Elektrik-Elektronik Mühendisliği",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": "Trabzon"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Takım Lideri",
+          "startDate": "2026-08",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            7,
+            11
+          ]
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Frontend Geliştirici",
+          "startDate": "2024-08",
+          "endDate": "2026-08",
+          "location": "",
+          "descriptionLines": [
+            13,
+            17
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Backend Developer",
+          "startDate": "2022-10",
+          "endDate": "2024-02",
+          "location": "",
+          "descriptionLines": [
+            19,
+            21
+          ]
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2026-1 yıl",
+          "endDate": "2024-11 ay",
+          "location": "",
+          "descriptionLines": [
+            23,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Büşra Ali Yıldırım\",\n    \"email\": \"busrayildirim98@gmail.com\",\n    \"phone\": \"0 (555) 718 25 15\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/busrayildirim\",\n      \"busrayildirim.dev\"\n    ]\n  },\n  \"skills\": [\n    \"Swift\",\n    \"Go\",\n    \"AWS\",\n    \"Docker\",\n    \"Linux\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"A1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Karadeniz Teknik Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Elektrik-Elektronik Mühendisliği\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"Trabzon\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2026-08\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        7,\n        11\n      ]\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2024-08\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        17\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2022-10\",\n      \"endDate\": \"2024-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        21\n      ]\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2026-1 yıl\",\n      \"endDate\": \"2024-11 ay\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        23,\n        27\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.33,
+    "education": 1.89,
+    "work": 4.85,
+    "total": 10.07
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1253,
+        "generated": 200,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1351,
+        "generated": 93,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1298,
+        "generated": 305,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

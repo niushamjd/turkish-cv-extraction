@@ -1,0 +1,164 @@
+{
+  "id": "cv_01_00487",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "SELİN KILIÇ",
+        "email": "selinkilic@gmail.com",
+        "phone": "+90 (554) 250 2836",
+        "currentLocation": "",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/selinkilic",
+          "https://github.com/selininkilic"
+        ]
+      },
+      "skills": [
+        "Looker",
+        "BigQuery",
+        "PyTorch",
+        "Airflow"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Yapay Zeka",
+          "degree": "Master",
+          "major": "EYL",
+          "startDate": "2018",
+          "endDate": "2020",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2014",
+          "endDate": "2018",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2011",
+          "endDate": "2018",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "KAS",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2025",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2024",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2016",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Türk Telekom",
+          "position": "Veri Analisti",
+          "startDate": "2017",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Stajyer Veri Analisti",
+          "startDate": "2016",
+          "endDate": "2016",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2017",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Koç Sistem",
+          "position": "Tezler ve Bildiriler",
+          "startDate": "2020",
+          "endDate": "2020",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"SELİN KILIÇ\",\n    \"email\": \"selinkilic@gmail.com\",\n    \"phone\": \"+90 (554) 250 2836\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/selinkilic\",\n      \"https://github.com/selininkilic\"\n    ]\n  },\n  \"skills\": [\n    \"Looker\",\n    \"BigQuery\",\n    \"PyTorch\",\n    \"Airflow\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Yapay Zeka\",\n      \"degree\": \"Master\",\n      \"major\": \"EYL\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2020\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2018\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2018\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"KAS\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2024\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Türk Telekom\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Stajyer Veri Analisti\",\n      \"startDate\": \"2016\",\n      \"endDate\": \"2016\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Koç Sistem\",\n      \"position\": \"Tezler ve Bildiriler\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2020\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.03,
+    "education": 3.42,
+    "work": 6.78,
+    "total": 13.23
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1059,
+        "generated": 187,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1157,
+        "generated": 195,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1104,
+        "generated": 414,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

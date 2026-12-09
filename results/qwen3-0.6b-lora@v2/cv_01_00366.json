@@ -1,0 +1,118 @@
+{
+  "id": "cv_01_00366",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Europass AHMET UZUN",
+        "email": "ahmet_uzun@hotmail.com",
+        "phone": "05391086655",
+        "currentLocation": "Eskişehir",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/ahmetuzun"
+        ]
+      },
+      "skills": [
+        "Adobe Photoshop",
+        "Marka Yönetimi",
+        "Canva",
+        "Google Analytics",
+        "E-posta Pazarlaması",
+        "SEM",
+        "Meta Ads",
+        "Hootsuite",
+        "SEO",
+        "Problem Çözme",
+        "Takım Çalışması"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        },
+        {
+          "language": "Almanca",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Pazarlama",
+          "startDate": "2020-09",
+          "endDate": "2024-06",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ogilvy İstanbul",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2024-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            12,
+            12
+          ]
+        },
+        {
+          "company": "Ülker",
+          "position": "Stajyer",
+          "startDate": "2023-06",
+          "endDate": "2023-08",
+          "location": "",
+          "descriptionLines": [
+            16,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Europass AHMET UZUN\",\n    \"email\": \"ahmet_uzun@hotmail.com\",\n    \"phone\": \"05391086655\",\n    \"currentLocation\": \"Eskişehir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/ahmetuzun\"\n    ]\n  },\n  \"skills\": [\n    \"Adobe Photoshop\",\n    \"Marka Yönetimi\",\n    \"Canva\",\n    \"Google Analytics\",\n    \"E-posta Pazarlaması\",\n    \"SEM\",\n    \"Meta Ads\",\n    \"Hootsuite\",\n    \"SEO\",\n    \"Problem Çözme\",\n    \"Takım Çalışması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Pazarlama\",\n      \"startDate\": \"2020-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Ogilvy İstanbul\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2024-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        12\n      ]\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2023-06\",\n      \"endDate\": \"2023-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        16,\n        16\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.27,
+    "education": 1.55,
+    "work": 2.53,
+    "total": 7.35
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 979,
+        "generated": 208,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1077,
+        "generated": 80,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1024,
+        "generated": 153,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

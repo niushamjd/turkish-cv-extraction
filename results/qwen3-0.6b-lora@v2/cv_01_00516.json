@@ -1,0 +1,145 @@
+{
+  "id": "cv_01_00516",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "DOĞAN ŞAHİN",
+        "email": "dsahin@gmail.com",
+        "phone": "0 (553) 882 54 82",
+        "currentLocation": "Antalya",
+        "headline": "",
+        "links": [
+          "https://linkedin.com/in/dogansahin"
+        ]
+      },
+      "skills": [
+        "Workday",
+        "Excel",
+        "İşe Alım",
+        "Bordro",
+        "İş Hukuku",
+        "Eğitim ve Gelişim",
+        "LinkedIn Recruiter"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Sosyoloji",
+          "startDate": "2007-04",
+          "endDate": "2012-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Tekirdağ Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2004-09",
+          "endDate": "2008-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BİM",
+          "position": "Yetenek Kazanımı Takım Lideri",
+          "startDate": "2017-11",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            6,
+            10
+          ]
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "Kıdemli İK İş Ortağı",
+          "startDate": "2016-07",
+          "endDate": "2017-07",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            14,
+            17
+          ]
+        },
+        {
+          "company": "Şok Marketler",
+          "position": "İşe Alım Uzmanı",
+          "startDate": "2012-16",
+          "endDate": "2016-01",
+          "location": "Antalya",
+          "descriptionLines": [
+            21,
+            25
+          ]
+        },
+        {
+          "company": "Türk Hava Yolları",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2011-07",
+          "endDate": "2011-08",
+          "location": "Antalya",
+          "descriptionLines": [
+            29,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"DOĞAN ŞAHİN\",\n    \"email\": \"dsahin@gmail.com\",\n    \"phone\": \"0 (553) 882 54 82\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://linkedin.com/in/dogansahin\"\n    ]\n  },\n  \"skills\": [\n    \"Workday\",\n    \"Excel\",\n    \"İşe Alım\",\n    \"Bordro\",\n    \"İş Hukuku\",\n    \"Eğitim ve Gelişim\",\n    \"LinkedIn Recruiter\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Sosyoloji\",\n      \"startDate\": \"2007-04\",\n      \"endDate\": \"2012-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Tekirdağ Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2004-09\",\n      \"endDate\": \"2008-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"BİM\",\n      \"position\": \"Yetenek Kazanımı Takım Lideri\",\n      \"startDate\": \"2017-11\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        6,\n        10\n      ]\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"Kıdemli İK İş Ortağı\",\n      \"startDate\": \"2016-07\",\n      \"endDate\": \"2017-07\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        14,\n        17\n      ]\n    },\n    {\n      \"company\": \"Şok Marketler\",\n      \"position\": \"İşe Alım Uzmanı\",\n      \"startDate\": \"2012-16\",\n      \"endDate\": \"2016-01\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        21,\n        25\n      ]\n    },\n    {\n      \"company\": \"Türk Hava Yolları\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2011-07\",\n      \"endDate\": \"2011-08\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        29,\n        32\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.55,
+    "education": 2.8,
+    "work": 5.63,
+    "total": 11.98
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1435,
+        "generated": 196,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1533,
+        "generated": 145,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1480,
+        "generated": 336,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

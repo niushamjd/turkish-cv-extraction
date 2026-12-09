@@ -1,0 +1,136 @@
+{
+  "id": "cv_01_01568",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Büşra Sarı",
+        "email": "busrasari98@gmail.com",
+        "phone": "+90 506 645 3344",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "https://busrasari.com"
+        ]
+      },
+      "skills": [
+        "Logo Tiger",
+        "Excel",
+        "Maliyet Muhasebesi",
+        "VUK",
+        "Nakit Akış Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Master",
+          "major": "Finans",
+          "startDate": "2009",
+          "endDate": "2009",
+          "gpa": "",
+          "location": "Kocaeli"
+        },
+        {
+          "school": "Kocaeli Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Maliye",
+          "startDate": "2003",
+          "endDate": "2007",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Koç Holding",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2013-02",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Finansal Analist",
+          "startDate": "2010-09",
+          "endDate": "2012-14",
+          "location": "",
+          "descriptionLines": [
+            18,
+            21
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Muhasebe Uzmanı",
+          "startDate": "2007-10",
+          "endDate": "2010-08",
+          "location": "",
+          "descriptionLines": [
+            25,
+            26
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetim Stajyeri",
+          "startDate": "2006-01",
+          "endDate": "2006-08",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Büşra Sarı\",\n    \"email\": \"busrasari98@gmail.com\",\n    \"phone\": \"+90 506 645 3344\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://busrasari.com\"\n    ]\n  },\n  \"skills\": [\n    \"Logo Tiger\",\n    \"Excel\",\n    \"Maliyet Muhasebesi\",\n    \"VUK\",\n    \"Nakit Akış Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Finans\",\n      \"startDate\": \"2009\",\n      \"endDate\": \"2009\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    },\n    {\n      \"school\": \"Kocaeli Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Maliye\",\n      \"startDate\": \"2003\",\n      \"endDate\": \"2007\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Koç Holding\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2013-02\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        14\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Finansal Analist\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2012-14\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        21\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Muhasebe Uzmanı\",\n      \"startDate\": \"2007-10\",\n      \"endDate\": \"2010-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        26\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetim Stajyeri\",\n      \"startDate\": \"2006-01\",\n      \"endDate\": \"2006-08\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.81,
+    "education": 2.68,
+    "work": 4.9,
+    "total": 10.39
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1304,
+        "generated": 156,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1402,
+        "generated": 143,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1349,
+        "generated": 296,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

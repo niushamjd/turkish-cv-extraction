@@ -1,0 +1,146 @@
+{
+  "id": "cv_01_01277",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ebru Erkan",
+        "email": "ebru.erkan@gmail.com",
+        "phone": "+90 551 660 9377",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "https://www.ebruerkan.com"
+        ]
+      },
+      "skills": [
+        "Canva",
+        "Google Ads",
+        "E-posta Pazarlaması",
+        "Marka Yönetimi",
+        "Google Analytics",
+        "Adobe Photoshop",
+        "İçerik Pazarlaması",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Başlangıç"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Halkla İlişkiler",
+          "startDate": "2009",
+          "endDate": "2011",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Erdoğan Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2004",
+          "endDate": "2008",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "DeFacto",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2021",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Mavi",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2018",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2014",
+          "endDate": "2017",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2011",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Medianova",
+          "position": "Pazarlama Stajyeri",
+          "startDate": "2010",
+          "endDate": "2010",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ebru Erkan\",\n    \"email\": \"ebru.erkan@gmail.com\",\n    \"phone\": \"+90 551 660 9377\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.ebruerkan.com\"\n    ]\n  },\n  \"skills\": [\n    \"Canva\",\n    \"Google Ads\",\n    \"E-posta Pazarlaması\",\n    \"Marka Yönetimi\",\n    \"Google Analytics\",\n    \"Adobe Photoshop\",\n    \"İçerik Pazarlaması\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Başlangıç\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Orta Doğu Teknik Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Halkla İlişkiler\",\n      \"startDate\": \"2009\",\n      \"endDate\": \"2011\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Erdoğan Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2004\",\n      \"endDate\": \"2008\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2017\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Medianova\",\n      \"position\": \"Pazarlama Stajyeri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2010\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.56,
+    "education": 2.54,
+    "work": 4.65,
+    "total": 10.75
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 950,
+        "generated": 224,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1048,
+        "generated": 148,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 995,
+        "generated": 299,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

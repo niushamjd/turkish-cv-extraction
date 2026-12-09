@@ -1,0 +1,143 @@
+{
+  "id": "cv_01_01652",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Kaan Acar",
+        "email": "kaanacar85@icloud.com",
+        "phone": "05462697231",
+        "currentLocation": "İstanbul",
+        "headline": "Marka Yöneticisi",
+        "links": []
+      },
+      "skills": [
+        "Google Ads",
+        "Hootsuite",
+        "Adobe Photoshop",
+        "SEM",
+        "E-posta Pazarlaması"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İyi, Yazma: Orta, Konuşma: Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2006-09",
+          "endDate": "2010-01",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mavi",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2021-09",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            6,
+            8
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2019-11",
+          "endDate": "2021-06",
+          "location": "",
+          "descriptionLines": [
+            11,
+            14
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "Dijital Pazarlama Takım Lideri",
+          "startDate": "2017-10",
+          "endDate": "2019-06",
+          "location": "",
+          "descriptionLines": [
+            17,
+            18
+          ]
+        },
+        {
+          "company": "DeFacto",
+          "position": "Kıdemli Marka Yöneticisi",
+          "startDate": "2014-03",
+          "endDate": "2017-04",
+          "location": "",
+          "descriptionLines": [
+            21,
+            22
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2011-01",
+          "endDate": "2014-02",
+          "location": "",
+          "descriptionLines": [
+            25,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Kaan Acar\",\n    \"email\": \"kaanacar85@icloud.com\",\n    \"phone\": \"05462697231\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Marka Yöneticisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Google Ads\",\n    \"Hootsuite\",\n    \"Adobe Photoshop\",\n    \"SEM\",\n    \"E-posta Pazarlaması\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İyi, Yazma: Orta, Konuşma: Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        6,\n        8\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2019-11\",\n      \"endDate\": \"2021-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        11,\n        14\n      ]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"Dijital Pazarlama Takım Lideri\",\n      \"startDate\": \"2017-10\",\n      \"endDate\": \"2019-06\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        17,\n        18\n      ]\n    },\n    {\n      \"company\": \"DeFacto\",\n      \"position\": \"Kıdemli Marka Yöneticisi\",\n      \"startDate\": \"2014-03\",\n      \"endDate\": \"2017-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        21,\n        22\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2011-01\",\n      \"endDate\": \"2014-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        28\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.35,
+    "education": 1.77,
+    "work": 6.62,
+    "total": 11.74
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1163,
+        "generated": 183,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1261,
+        "generated": 77,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1208,
+        "generated": 391,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "cv_01_00313",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Tolga Doğan",
+        "email": "tolga_dogan@gmail.com",
+        "phone": "+90 539 691 1437",
+        "currentLocation": "Kocaeli",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "MATLAB",
+        "Lean Manufacturing",
+        "PLC",
+        "GD&T",
+        "SAP PP",
+        "Kaizen",
+        "AutoCAD",
+        "ANSYS",
+        "Microsoft Office",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Temel"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2019-09",
+          "endDate": "2019-12",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Arçelik",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2026-03",
+          "endDate": "present",
+          "location": "İzmir",
+          "descriptionLines": [
+            32,
+            35
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2022-02",
+          "endDate": "2025-10",
+          "location": "İzmir",
+          "descriptionLines": [
+            39,
+            42
+          ]
+        },
+        {
+          "company": "Kordsa",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2020-10",
+          "endDate": "2021-11",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            46,
+            50
+          ]
+        },
+        {
+          "company": "BSH Türkiye",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2016-08",
+          "endDate": "2020-06",
+          "location": "Ankara",
+          "descriptionLines": [
+            54,
+            57
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Stajyer",
+          "startDate": "2015-07",
+          "endDate": "2015-08",
+          "location": "Ankara",
+          "descriptionLines": [
+            61,
+            70
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Tolga Doğan\",\n    \"email\": \"tolga_dogan@gmail.com\",\n    \"phone\": \"+90 539 691 1437\",\n    \"currentLocation\": \"Kocaeli\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"MATLAB\",\n    \"Lean Manufacturing\",\n    \"PLC\",\n    \"GD&T\",\n    \"SAP PP\",\n    \"Kaizen\",\n    \"AutoCAD\",\n    \"ANSYS\",\n    \"Microsoft Office\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Temel\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2019-12\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2026-03\",\n      \"endDate\": \"present\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        32,\n        35\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2022-02\",\n      \"endDate\": \"2025-10\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        39,\n        42\n      ]\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2020-10\",\n      \"endDate\": \"2021-11\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        46,\n        50\n      ]\n    },\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2016-08\",\n      \"endDate\": \"2020-06\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        54,\n        57\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        61,\n        70\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.0,
+    "education": 1.91,
+    "work": 6.45,
+    "total": 11.36
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1504,
+        "generated": 166,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1602,
+        "generated": 86,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1549,
+        "generated": 401,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

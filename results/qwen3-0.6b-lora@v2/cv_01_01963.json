@@ -1,0 +1,126 @@
+{
+  "id": "cv_01_01963",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ESRA YILMAZ",
+        "email": "esrayilmaz@icloud.com",
+        "phone": "0544-424-96-85",
+        "currentLocation": "İzmir",
+        "headline": "Makine Mühendisi",
+        "links": [
+          "https://www.linkedin.com/in/esrayilmaz"
+        ]
+      },
+      "skills": [
+        "MATLAB",
+        "SAP PP",
+        "Minitab",
+        "CATIA",
+        "Six Sigma",
+        "ISO 9001",
+        "Kaizen",
+        "AutoCAD"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2021-09",
+          "endDate": "2025-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan",
+          "position": "Üretim Mühendisi",
+          "startDate": "2025-08",
+          "endDate": "present",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            13,
+            16
+          ]
+        },
+        {
+          "company": "Beko",
+          "position": "Stajyer",
+          "startDate": "2023-06",
+          "endDate": "2023-08",
+          "location": "İstanbul",
+          "descriptionLines": [
+            18,
+            20
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Stajyer Mühendis",
+          "startDate": "2024-0YAZ",
+          "endDate": "2024-08",
+          "location": "Antalya",
+          "descriptionLines": [
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"ESRA YILMAZ\",\n    \"email\": \"esrayilmaz@icloud.com\",\n    \"phone\": \"0544-424-96-85\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Makine Mühendisi\",\n    \"links\": [\n      \"https://www.linkedin.com/in/esrayilmaz\"\n    ]\n  },\n  \"skills\": [\n    \"MATLAB\",\n    \"SAP PP\",\n    \"Minitab\",\n    \"CATIA\",\n    \"Six Sigma\",\n    \"ISO 9001\",\n    \"Kaizen\",\n    \"AutoCAD\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2025-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2025-08\",\n      \"endDate\": \"present\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        13,\n        16\n      ]\n    },\n    {\n      \"company\": \"Beko\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2023-06\",\n      \"endDate\": \"2023-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        18,\n        20\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2024-0YAZ\",\n      \"endDate\": \"2024-08\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        22,\n        23\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.58,
+    "education": 1.81,
+    "work": 4.1,
+    "total": 9.49
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 977,
+        "generated": 205,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1075,
+        "generated": 86,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1022,
+        "generated": 240,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

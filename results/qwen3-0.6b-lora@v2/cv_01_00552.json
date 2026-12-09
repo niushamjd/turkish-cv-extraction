@@ -1,0 +1,150 @@
+{
+  "id": "cv_01_00552",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Eren Doğan",
+        "email": "eren_dogan@outlook.com",
+        "phone": "+90 555 468 44 20",
+        "currentLocation": "",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": [
+          "https://linkedin.com/in/eren_dogan"
+        ]
+      },
+      "skills": [
+        "Mülakat Teknikleri",
+        "SAP HR",
+        "İş Hukuku",
+        "Performans Yönetimi",
+        "Microsoft Office",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        },
+        {
+          "language": "Rusça",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Master",
+          "major": "İnsan Kaynakları Yönetimi",
+          "startDate": "2026-01",
+          "endDate": "present",
+          "gpa": "2.96/4",
+          "location": "Ankara"
+        },
+        {
+          "school": "Sosyoloji",
+          "degree": "Bachelor",
+          "major": "",
+          "startDate": "2022-09",
+          "endDate": "2026-01",
+          "gpa": "2.48 / 4.00",
+          "location": "Ankara"
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2027-01",
+          "gpa": "2.48 / 4.00",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Migros",
+          "position": "Stajyer",
+          "startDate": "2024-01",
+          "endDate": "2024-01",
+          "location": "Şehir",
+          "descriptionLines": [
+            35,
+            37
+          ]
+        },
+        {
+          "company": "Randstad",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2025-06",
+          "endDate": "2025-01",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            41,
+            42
+          ]
+        },
+        {
+          "company": "Oryantasyon Programı Tasarımı",
+          "position": "Teknik ve Araştırma Projeleri",
+          "startDate": "2027-01",
+          "endDate": "2027-07",
+          "location": "",
+          "descriptionLines": [
+            45,
+            48
+          ]
+        },
+        {
+          "company": "Yazılırmış Yüksek Lisistanı",
+          "position": "Yapılar",
+          "startDate": "2026-01",
+          "endDate": "2026-06",
+          "location": "Gazi Üniversitesi",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Eren Doğan\",\n    \"email\": \"eren_dogan@outlook.com\",\n    \"phone\": \"+90 555 468 44 20\",\n    \"currentLocation\": \"\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"https://linkedin.com/in/eren_dogan\"\n    ]\n  },\n  \"skills\": [\n    \"Mülakat Teknikleri\",\n    \"SAP HR\",\n    \"İş Hukuku\",\n    \"Performans Yönetimi\",\n    \"Microsoft Office\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    },\n    {\n      \"language\": \"Rusça\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"İnsan Kaynakları Yönetimi\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"present\",\n      \"gpa\": \"2.96/4\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Sosyoloji\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2026-01\",\n      \"gpa\": \"2.48 / 4.00\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2027-01\",\n      \"gpa\": \"2.48 / 4.00\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"Şehir\",\n      \"descriptionLines\": [\n        35,\n        37\n      ]\n    },\n    {\n      \"company\": \"Randstad\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2025-06\",\n      \"endDate\": \"2025-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        41,\n        42\n      ]\n    },\n    {\n      \"company\": \"Oryantasyon Programı Tasarımı\",\n      \"position\": \"Teknik ve Araştırma Projeleri\",\n      \"startDate\": \"2027-01\",\n      \"endDate\": \"2027-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        45,\n        48\n      ]\n    },\n    {\n      \"company\": \"Yazılırmış Yüksek Lisistanı\",\n      \"position\": \"Yapılar\",\n      \"startDate\": \"2026-01\",\n      \"endDate\": \"2026-06\",\n      \"location\": \"Gazi Üniversitesi\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.92,
+    "education": 4.51,
+    "work": 5.39,
+    "total": 13.82
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1280,
+        "generated": 193,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1378,
+        "generated": 235,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1325,
+        "generated": 319,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

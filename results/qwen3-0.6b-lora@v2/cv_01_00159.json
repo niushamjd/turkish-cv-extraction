@@ -1,0 +1,144 @@
+{
+  "id": "cv_01_00159",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Oğuz Tekin",
+        "email": "oguztekin@gmail.com",
+        "phone": "+90 532 475 96 75",
+        "currentLocation": "Konya",
+        "headline": "Kalite Mühendisi",
+        "links": [
+          "www.linkedin.com/in/oguztekin"
+        ]
+      },
+      "skills": [
+        "CATIA",
+        "MATLAB",
+        "ANSYS",
+        "Kaizen",
+        "AutoCAD",
+        "Six Sigma",
+        "Lean Manufacturing",
+        "5S",
+        "GD&T",
+        "PLC",
+        "Minitab"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sakarya Üniversitesi Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Muhasebe ve Vergi Uygulamaları",
+          "startDate": "2013-09",
+          "endDate": "2015-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vestel",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2023-09",
+          "endDate": "2025-08",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Arçelik",
+          "position": "Fabrika Müdürü",
+          "startDate": "2019-01",
+          "endDate": "2021-04",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "BSH Türkiye",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2019-03",
+          "endDate": "2021-12",
+          "location": "İzmir",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Üretim Mühendisi",
+          "startDate": "2018-02",
+          "endDate": "2018-10",
+          "location": "Ankara",
+          "descriptionLines": [
+            17,
+            20
+          ]
+        },
+        {
+          "company": "Tofaş",
+          "position": "Üretim Mühendisi",
+          "startDate": "2016-02",
+          "endDate": "2018-01",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            23,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Oğuz Tekin\",\n    \"email\": \"oguztekin@gmail.com\",\n    \"phone\": \"+90 532 475 96 75\",\n    \"currentLocation\": \"Konya\",\n    \"headline\": \"Kalite Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/oguztekin\"\n    ]\n  },\n  \"skills\": [\n    \"CATIA\",\n    \"MATLAB\",\n    \"ANSYS\",\n    \"Kaizen\",\n    \"AutoCAD\",\n    \"Six Sigma\",\n    \"Lean Manufacturing\",\n    \"5S\",\n    \"GD&T\",\n    \"PLC\",\n    \"Minitab\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sakarya Üniversitesi Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Muhasebe ve Vergi Uygulamaları\",\n      \"startDate\": \"2013-09\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2019-01\",\n      \"endDate\": \"2021-04\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2019-03\",\n      \"endDate\": \"2021-12\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        12,\n        14\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2018-02\",\n      \"endDate\": \"2018-10\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        17,\n        20\n      ]\n    },\n    {\n      \"company\": \"Tofaş\",\n      \"position\": \"Üretim Mühendisi\",\n      \"startDate\": \"2016-02\",\n      \"endDate\": \"2018-01\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        23,\n        24\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.06,
+    "education": 1.78,
+    "work": 6.0,
+    "total": 10.84
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1065,
+        "generated": 189,
+        "peak_memory_gb": 2.68,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1163,
+        "generated": 93,
+        "peak_memory_gb": 2.68,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1110,
+        "generated": 396,
+        "peak_memory_gb": 2.68,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

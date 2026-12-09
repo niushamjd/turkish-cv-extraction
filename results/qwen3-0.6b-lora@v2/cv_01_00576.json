@@ -1,0 +1,162 @@
+{
+  "id": "cv_01_00576",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Pınar Tekin",
+        "email": "pinartekin86@yahoo.com",
+        "phone": "+905528275477",
+        "currentLocation": "Antalya",
+        "headline": "Üretim Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "CATIA",
+        "SolidWorks",
+        "Minitab",
+        "5S",
+        "GD&T",
+        "PLC",
+        "MATLAB",
+        "Kaizen",
+        "Zaman Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Master",
+          "major": "Makine Mühendisliği",
+          "startDate": "2015-01",
+          "endDate": "2015-06",
+          "gpa": "3.27",
+          "location": ""
+        },
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2009-09",
+          "endDate": "2013-01",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Trabzon Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Karsan",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2024-04",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            12,
+            16
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2024-02",
+          "endDate": "2024-01",
+          "location": "",
+          "descriptionLines": [
+            20,
+            22
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Fabrika Müdürü",
+          "startDate": "2024-01",
+          "endDate": "2024-02",
+          "location": "",
+          "descriptionLines": [
+            26,
+            30
+          ]
+        },
+        {
+          "company": "Ford Otosan",
+          "position": "Proses Mühendisi",
+          "startDate": "2016-03",
+          "endDate": "2017-01",
+          "location": "",
+          "descriptionLines": [
+            34,
+            36
+          ]
+        },
+        {
+          "company": "Baykar",
+          "position": "Proses Mühendisi",
+          "startDate": "2013-01",
+          "endDate": "2016-03",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Pınar Tekin\",\n    \"email\": \"pinartekin86@yahoo.com\",\n    \"phone\": \"+905528275477\",\n    \"currentLocation\": \"Antalya\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"CATIA\",\n    \"SolidWorks\",\n    \"Minitab\",\n    \"5S\",\n    \"GD&T\",\n    \"PLC\",\n    \"MATLAB\",\n    \"Kaizen\",\n    \"Zaman Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2015-06\",\n      \"gpa\": \"3.27\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2009-09\",\n      \"endDate\": \"2013-01\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Trabzon Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2024-04\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        16\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2024-02\",\n      \"endDate\": \"2024-01\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        22\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"2024-02\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        30\n      ]\n    },\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2016-03\",\n      \"endDate\": \"2017-01\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        34,\n        36\n      ]\n    },\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2013-01\",\n      \"endDate\": \"2016-03\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.61,
+    "education": 4.07,
+    "work": 6.99,
+    "total": 14.67
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1478,
+        "generated": 189,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1576,
+        "generated": 221,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1523,
+        "generated": 367,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

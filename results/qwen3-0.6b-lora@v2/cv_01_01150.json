@@ -1,0 +1,164 @@
+{
+  "id": "cv_01_01150",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Esra Arslan",
+        "email": "esraarslan@gmail.com",
+        "phone": "+90 (537) 509 3218",
+        "currentLocation": "Kayseri",
+        "headline": "",
+        "links": [
+          "https://www.linkedin.com/in/esraarslan"
+        ]
+      },
+      "skills": [
+        "Tableau",
+        "Power BI",
+        "PyTorch",
+        "R",
+        "scikit-learn",
+        "Pandas",
+        "Airflow",
+        "Hadoop",
+        "Excel",
+        "NumPy",
+        "Spark",
+        "İstatistiksel Modelleme",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Advanced"
+        },
+        {
+          "language": "Almanca",
+          "level": "Fluent"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bachelor",
+          "major": "Ekonometri",
+          "startDate": "2011",
+          "endDate": "2015",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "LC Waikiki KAS",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2025",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            10,
+            12
+          ]
+        },
+        {
+          "company": "Yapı Kredi",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2022",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": [
+            14,
+            16
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Kıdemli Veri Bilimci",
+          "startDate": "2019",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            18,
+            20
+          ]
+        },
+        {
+          "company": "Türk Telekom",
+          "position": "Veri Analisti",
+          "startDate": "2017",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": [
+            22,
+            24
+          ]
+        },
+        {
+          "company": "Pegasus Hava Yolları",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2014",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": [
+            26,
+            30
+          ]
+        },
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Stajyer",
+          "startDate": "2014",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": [
+            32,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Esra Arslan\",\n    \"email\": \"esraarslan@gmail.com\",\n    \"phone\": \"+90 (537) 509 3218\",\n    \"currentLocation\": \"Kayseri\",\n    \"headline\": \"\",\n    \"links\": [\n      \"https://www.linkedin.com/in/esraarslan\"\n    ]\n  },\n  \"skills\": [\n    \"Tableau\",\n    \"Power BI\",\n    \"PyTorch\",\n    \"R\",\n    \"scikit-learn\",\n    \"Pandas\",\n    \"Airflow\",\n    \"Hadoop\",\n    \"Excel\",\n    \"NumPy\",\n    \"Spark\",\n    \"İstatistiksel Modelleme\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Advanced\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"Fluent\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Ekonometri\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"LC Waikiki KAS\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        12\n      ]\n    },\n    {\n      \"company\": \"Yapı Kredi\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        14,\n        16\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Kıdemli Veri Bilimci\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        18,\n        20\n      ]\n    },\n    {\n      \"company\": \"Türk Telekom\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        22,\n        24\n      ]\n    },\n    {\n      \"company\": \"Pegasus Hava Yolları\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        26,\n        30\n      ]\n    },\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        32,\n        34\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.86,
+    "education": 1.87,
+    "work": 7.07,
+    "total": 12.8
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1517,
+        "generated": 219,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1615,
+        "generated": 79,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1562,
+        "generated": 436,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

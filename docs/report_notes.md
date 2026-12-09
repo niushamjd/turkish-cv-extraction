@@ -235,3 +235,35 @@ Same model and prompts; lines from `extract.py`; outputs kept out of git (real d
 - **Conclusion:**
   - fine-tuning fixed the format on data like the training data, but the model overfits to our 4 templates (classic, timeline, banner, sidebar);
   - next: add these layouts and date styles to the generator (sidebar contact, Europass, DD/MM/YYYY ranges, "Yaz 2025", durations, projects next to jobs), escape quotes, and score the real CVs once they're labeled.
+
+## 11. Generator v2: layouts from the real CVs, and a second test set
+
+- `python -m synth.generate --v2` (`synth/v2.py`, own random generator, so v1 data is reproduced byte-for-byte; checked 40/40).
+- 4 new templates, each modeled on one real CV:
+  - europass: "Şehir: X | Ülke: Y" lines, CEFR grids;
+  - sidebar_bottom: contact at the bottom of a narrow column; e-mail and links broken over two lines; name over two lines;
+  - compact: "Company | City | Yaz 2025" on one line, birth date in the header;
+  - stacked: school, dates, degree and city each on their own line.
+- New unlabeled sections in all templates: projects, theses/conference talks with quoted titles, awards.
+- New date forms:
+  - DD/MM/YYYY and DD.MM.YYYY;
+  - "EKİ 2024";
+  - "2024 –" with nothing after the dash (= present);
+  - "2021" alone for a same-year range;
+  - "Yaz 2025" (label: 2025–2025);
+  - a job with only a duration "4 yıl" (label: empty dates).
+- 2,000 CVs (seed 1), 0 ungrounded labels, 0 alignment failures. Frozen second test set `benchmark/synth_test_v2` (15 per template = 120 CVs); splits in `splits/v2/` (1,760 train / 120 val / 120 test).
+
+**First fine-tuned model (run 1, v1 data only) on the v2 test set:** overall F1 **0.869** (basic 0.955, education 0.874, work 0.800), hallucination 7.5%, description pointers exact 90.9%.
+
+| template | F1 |
+|---|---|
+| classic / timeline / banner / sidebar (old layouts, new content) | 0.91–0.92 |
+| compact (new) | 0.91 |
+| europass (new) | 0.80 |
+| sidebar_bottom (new) | 0.80 |
+| stacked (new) | 0.79 |
+
+So the 0.999 of run 1 drops to 0.87 on unseen layouts and content, as the real CVs suggested.
+
+**Run 2** (`training/lora_qwen3_mix.yaml`): same settings, data = half of the v1 training CVs (900) + half of the v2 ones (880), shuffled; 5,340 examples, 2,670 steps, max length 2,600 tokens.

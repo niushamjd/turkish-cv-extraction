@@ -1,0 +1,140 @@
+{
+  "id": "cv_01_00544",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Duygu Bozkurt",
+        "email": "duygu.bozkurt10@ gmail.com",
+        "phone": "+90 543 236 84 29",
+        "currentLocation": "İstanbul",
+        "headline": "Üretim Mühendisi",
+        "links": []
+      },
+      "skills": [
+        "5S",
+        "SAP PP",
+        "AutoCAD",
+        "CATIA",
+        "SolidWorks",
+        "Kaizen",
+        "Minitab",
+        "ANSYS",
+        "ISO 9001"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Okuma: İleri, Yazma: İleri, Konuşma: İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "gpa": "",
+          "location": "Ankara"
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2017-09",
+          "endDate": "2021-06",
+          "gpa": "",
+          "location": "Antalya"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Eki",
+          "position": "Kalite Mühendisi",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": [
+            30,
+            36
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim hattında Minitab çalışmalarıyla verimliliğin",
+          "startDate": "2024",
+          "endDate": "2024-09",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Stajyer Mühendis",
+          "startDate": "2025",
+          "endDate": "2025-09",
+          "location": "İzmir",
+          "descriptionLines": []
+        },
+        {
+          "company": "Bosch Türkiye",
+          "position": "Yeni üretim hattı kurulum projesinin yürütülmesi",
+          "startDate": "2025",
+          "endDate": "2025-08",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Bosch Türkiye",
+          "position": "Stajyer",
+          "startDate": "2023",
+          "endDate": "2023-08",
+          "location": "Ankara",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Duygu Bozkurt\",\n    \"email\": \"duygu.bozkurt10@ gmail.com\",\n    \"phone\": \"+90 543 236 84 29\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"Üretim Mühendisi\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"5S\",\n    \"SAP PP\",\n    \"AutoCAD\",\n    \"CATIA\",\n    \"SolidWorks\",\n    \"Kaizen\",\n    \"Minitab\",\n    \"ANSYS\",\n    \"ISO 9001\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Okuma: İleri, Yazma: İleri, Konuşma: İyi\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2021-06\",\n      \"gpa\": \"\",\n      \"location\": \"Antalya\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Eki\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": [\n        30,\n        36\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim hattında Minitab çalışmalarıyla verimliliğin\",\n        \"startDate\": \"2024\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Yeni üretim hattı kurulum projesinin yürütülmesi\",\n      \"startDate\": \"2025\",\n      \"endDate\": \"2025-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2023-08\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 4.17,
+    "education": 3.24,
+    "work": 6.76,
+    "total": 14.17
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1231,
+        "generated": 192,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1329,
+        "generated": 158,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1276,
+        "generated": 349,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

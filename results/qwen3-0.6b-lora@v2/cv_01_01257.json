@@ -1,0 +1,129 @@
+{
+  "id": "cv_01_01257",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Halil Uçar",
+        "email": "halilucar@gmail.com",
+        "phone": "0551 583 51 60",
+        "currentLocation": "Tekirdağ",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "https://github.com/halilucar"
+        ]
+      },
+      "skills": [
+        "SQL",
+        "NLP",
+        "Spark",
+        "Makine Öğrenmesi",
+        "Looker",
+        "Hadoop",
+        "NumPy",
+        "İstatistiksel Modelleme",
+        "TensorFlow",
+        "R",
+        "PyTorch"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        },
+        {
+          "language": "Almanca",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Özyeğin Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Matematik",
+          "startDate": "2015",
+          "endDate": "2019",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Kayseri Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "Kayseri"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Migros",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "Veri Mühendisi",
+          "startDate": "2022",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Arçelik",
+          "position": "Veri Mühendisi",
+          "startDate": "2020",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Halil Uçar\",\n    \"email\": \"halilucar@gmail.com\",\n    \"phone\": \"0551 583 51 60\",\n    \"currentLocation\": \"Tekirdağ\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"https://github.com/halilucar\"\n    ]\n  },\n  \"skills\": [\n    \"SQL\",\n    \"NLP\",\n    \"Spark\",\n    \"Makine Öğrenmesi\",\n    \"Looker\",\n    \"Hadoop\",\n    \"NumPy\",\n    \"İstatistiksel Modelleme\",\n    \"TensorFlow\",\n    \"R\",\n    \"PyTorch\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"Almanca\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Özyeğin Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Matematik\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Kayseri Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"Kayseri\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2020\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.41,
+    "education": 2.28,
+    "work": 2.91,
+    "total": 8.6
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 852,
+        "generated": 217,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 950,
+        "generated": 133,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 897,
+        "generated": 180,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

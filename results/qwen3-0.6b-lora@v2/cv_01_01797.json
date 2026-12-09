@@ -1,0 +1,176 @@
+{
+  "id": "cv_01_01797",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ayşe Çelik",
+        "email": "acelik@hotmail.com",
+        "phone": "0531 224 11 28",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "PLC",
+        "SAP PP",
+        "FMEA",
+        "ISO 9001",
+        "ANSYS",
+        "GD&T",
+        "Six Sigma",
+        "SolidWorks",
+        "AutoCAD",
+        "CATIA",
+        "Liderlik",
+        "Zaman Yönetimi",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": ""
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Otomotiv Mühendisliği",
+          "startDate": "2010-09",
+          "endDate": "2014-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2010-06",
+          "gpa": "78/100",
+          "location": ""
+        },
+        {
+          "school": "Kaya Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2010-08",
+          "endDate": "2014-09",
+          "gpa": "78/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Bosch Türkiye",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2021-11",
+          "endDate": "2020-05",
+          "location": "Bursa",
+          "descriptionLines": [
+            8,
+            9
+          ]
+        },
+        {
+          "company": "BSH Türkiye",
+          "position": "Ar-Ge Takım Lideri",
+          "startDate": "2019-08",
+          "endDate": "2020-09",
+          "location": "Bursa",
+          "descriptionLines": [
+            14,
+            15
+          ]
+        },
+        {
+          "company": "Kordsa",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2018-13",
+          "endDate": "2019-08",
+          "location": "İzmir",
+          "descriptionLines": [
+            20,
+            24
+          ]
+        },
+        {
+          "company": "Bosch Türkiye",
+          "position": "Proses Mühendisi",
+          "startDate": "2014-07",
+          "endDate": "2018-03",
+          "location": "Bursa",
+          "descriptionLines": [
+            29,
+            31
+          ]
+        },
+        {
+          "company": "Otokar",
+          "position": "Stajyer Mühendis",
+          "startDate": "2012-07",
+          "endDate": "2012-09",
+          "location": "Antalya",
+          "descriptionLines": [
+            36,
+            39
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Üretim Stajyeri",
+          "startDate": "2012-01",
+          "endDate": "2012-04",
+          "location": "Ankara",
+          "descriptionLines": [
+            44,
+            47
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ayşe Çelik\",\n    \"email\": \"acelik@hotmail.com\",\n    \"phone\": \"0531 224 11 28\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"PLC\",\n    \"SAP PP\",\n    \"FMEA\",\n    \"ISO 9001\",\n    \"ANSYS\",\n    \"GD&T\",\n    \"Six Sigma\",\n    \"SolidWorks\",\n    \"AutoCAD\",\n    \"CATIA\",\n    \"Liderlik\",\n    \"Zaman Yönetimi\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Otomotiv Mühendisliği\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"78/100\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Kaya Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2010-08\",\n      \"endDate\": \"2014-09\",\n      \"gpa\": \"78/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2021-11\",\n      \"endDate\": \"2020-05\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        8,\n        9\n      ]\n    },\n    {\n      \"company\": \"BSH Türkiye\",\n      \"position\": \"Ar-Ge Takım Lideri\",\n      \"startDate\": \"2019-08\",\n      \"endDate\": \"2020-09\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        14,\n        15\n      ]\n    },\n    {\n      \"company\": \"Kordsa\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2018-13\",\n      \"endDate\": \"2019-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        20,\n        24\n      ]\n    },\n    {\n      \"company\": \"Bosch Türkiye\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2014-07\",\n      \"endDate\": \"2018-03\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        29,\n        31\n      ]\n    },\n    {\n      \"company\": \"Otokar\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2012-07\",\n      \"endDate\": \"2012-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        36,\n        39\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2012-01\",\n      \"endDate\": \"2012-04\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [\n        44,\n        47\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.64,
+    "education": 4.46,
+    "work": 8.62,
+    "total": 16.72
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1659,
+        "generated": 181,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1757,
+        "generated": 229,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1704,
+        "generated": 491,
+        "peak_memory_gb": 2.79,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

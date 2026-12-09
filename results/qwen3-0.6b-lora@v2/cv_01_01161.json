@@ -1,0 +1,140 @@
+{
+  "id": "cv_01_01161",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "FATMA YILDIRIM",
+        "email": "fatma.yildirim@gmail.com",
+        "phone": "0541-564-37-45",
+        "currentLocation": "",
+        "headline": "Makine Mühendisi",
+        "links": [
+          "linkedin.com/in/fatmayildirim"
+        ]
+      },
+      "skills": [
+        "FMEA",
+        "ISO 9001",
+        "SAP PP",
+        "Lean Manufacturing",
+        "Minitab",
+        "CATIA",
+        "Six Sigma",
+        "SolidWorks",
+        "ANSYS",
+        "GD&T",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Master",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2017-0Y",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Boğaziçi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Makine Mühendisliği",
+          "startDate": "2012-0Y",
+          "endDate": "2016-06",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2007-0Y",
+          "endDate": "2011-06",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Karsan",
+          "position": "Makine Mühendisi",
+          "startDate": "2019-10",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            9,
+            10
+          ]
+        },
+        {
+          "company": "Şişecam",
+          "position": "Makine Mühendisi",
+          "startDate": "2016-12",
+          "endDate": "2019-04",
+          "location": "",
+          "descriptionLines": [
+            13,
+            17
+          ]
+        },
+        {
+          "company": "Kariyer Hedefi",
+          "position": "Üretim hattında FMEA çalışmalarıyla verimliliğin %12 artırılması",
+          "startDate": "2015-07",
+          "endDate": "2015-09",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"FATMA YILDIRIM\",\n    \"email\": \"fatma.yildirim@gmail.com\",\n    \"phone\": \"0541-564-37-45\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Makine Mühendisi\",\n    \"links\": [\n      \"linkedin.com/in/fatmayildirim\"\n    ]\n  },\n  \"skills\": [\n    \"FMEA\",\n    \"ISO 9001\",\n    \"SAP PP\",\n    \"Lean Manufacturing\",\n    \"Minitab\",\n    \"CATIA\",\n    \"Six Sigma\",\n    \"SolidWorks\",\n    \"ANSYS\",\n    \"GD&T\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2017-0Y\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Boğaziçi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2012-0Y\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2007-0Y\",\n      \"endDate\": \"2011-06\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2019-10\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        9,\n        10\n      ]\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Makine Mühendisi\",\n      \"startDate\": \"2016-12\",\n      \"endDate\": \"2019-04\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        17\n      ]\n    },\n    {\n      \"company\": \"Kariyer Hedefi\",\n      \"position\": \"Üretim hattında FMEA çalışmalarıyla verimliliğin %12 artırılması\",\n      \"startDate\": \"2015-07\",\n      \"endDate\": \"2015-09\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.23,
+    "education": 3.88,
+    "work": 3.93,
+    "total": 11.04
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1140,
+        "generated": 193,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1238,
+        "generated": 233,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1185,
+        "generated": 235,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

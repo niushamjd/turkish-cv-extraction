@@ -1,0 +1,134 @@
+{
+  "id": "cv_01_00854",
+  "method": "qwen3-0.6b-lora@v2",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Mustafa Kılıç",
+        "email": "mustafakilic@outlook.com",
+        "phone": "+905411976440",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "Six Sigma",
+        "Minitab",
+        "Kaizen",
+        "GD&T",
+        "CATIA",
+        "AutoCAD",
+        "Lean Manufacturing",
+        "FMEA",
+        "MATLAB",
+        "SolidWorks"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Beginner"
+        },
+        {
+          "language": "İspanyolca",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Sabancı Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2018",
+          "endDate": "2022",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Şişecam",
+          "position": "Fabrika Müdürü",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            7,
+            9
+          ]
+        },
+        {
+          "company": "TUSAŞ",
+          "position": "Kalite Mühendisi",
+          "startDate": "2011",
+          "endDate": "2015",
+          "location": "",
+          "descriptionLines": [
+            13,
+            15
+          ]
+        },
+        {
+          "company": "Şişecam",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2021",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": [
+            19,
+            21
+          ]
+        },
+        {
+          "company": "Vestel",
+          "position": "Stajyer Mühendis",
+          "startDate": "2021",
+          "endDate": "2021",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Mustafa Kılıç\",\n    \"email\": \"mustafakilic@outlook.com\",\n    \"phone\": \"+905411976440\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"Six Sigma\",\n    \"Minitab\",\n    \"Kaizen\",\n    \"GD&T\",\n    \"CATIA\",\n    \"AutoCAD\",\n    \"Lean Manufacturing\",\n    \"FMEA\",\n    \"MATLAB\",\n    \"SolidWorks\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Beginner\"\n    },\n    {\n      \"language\": \"İspanyolca\",\n      \"level\": \"Intermediate\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Sabancı Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2022\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Fabrika Müdürü\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        7,\n        9\n      ]\n    },\n    {\n      \"company\": \"TUSAŞ\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        13,\n        15\n      ]\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        19,\n        21\n      ]\n    },\n    {\n      \"company\": \"Vestel\",\n      \"position\": \"Stajyer Mühendis\",\n      \"startDate\": \"2021\",\n      \"endDate\": \"2021\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 2.99,
+    "education": 1.52,
+    "work": 4.12,
+    "total": 8.63
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 982,
+        "generated": 181,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1080,
+        "generated": 76,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1027,
+        "generated": 267,
+        "peak_memory_gb": 2.78,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}
