@@ -73,3 +73,18 @@ def test_europass_label_column_read_row_by_row():
              right(165, "uygulama geliştirdik."), left(185, "ÖDÜLLER"), left(202, "01/06/2020"),
              right(202, "Onur Öğrencisi")]
     assert [l.text for l in xy_cut(lines)] == [l.text for l in sorted(lines, key=lambda l: (l.y0, l.x0))]
+
+
+def test_europass_label_column_with_smaller_dates():
+    # Dates 1 pt smaller than the content, top-aligned: baselines differ by more than 2 pt.
+    def left(y, text, h=14):
+        return Line(173 - 6 * len(text), y, 173, y + h, text, 10)
+
+    def right(y, text):
+        return Line(183, y, 520, y + 15.2, text, 11)
+
+    lines = [left(42, "09/2004 – 06/2008", 13.8), right(43.1, "Endüstri Mühendisliği (Lisans)"),
+             right(55.2, "Yıldız Teknik Üniversitesi"), left(92.7, "DİL BECERİLERİ"), right(111.8, "Ana dil: Türkçe"),
+             right(130, "Diğer diller: İngilizce"), left(225, "DİJİTAL BECERİLER"), right(244, "NLP | SQL"),
+             left(282, "ONUR VE ÖDÜLLER"), left(301.2, "2006", 13.8), right(302.1, "Onur Öğrencisi")]
+    assert [l.text for l in xy_cut(lines)] == [l.text for l in sorted(lines, key=lambda l: (l.y0, l.x0))]

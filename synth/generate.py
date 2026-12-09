@@ -2,6 +2,7 @@
 
     python -m synth.generate --n 500 --out data/synth --seed 0
     python -m synth.generate --n 2000 --out data/synth_v2 --seed 1 --v2   # + layouts from real CVs (synth/v2.py)
+    python -m synth.generate --n 400 --out data/synth_europass --seed 2 --v2 --template europass_labels
 
 Writes per CV: <id>.pdf (the input) and <id>.json (profile + render metadata; "label" is the
 ground truth). Also writes manifest.jsonl with one line per CV.
@@ -20,6 +21,7 @@ import pymupdf as fitz
 from synth.profiles import random_profile
 from synth import v2 as V2
 from synth.render import ALL_TEMPLATES, render_pdf
+from synth.v2 import EXTRA_TEMPLATES
 from turkish import normalize_pdf_text
 
 
@@ -47,7 +49,7 @@ def main() -> None:
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--out", type=Path, default=Path("data/synth"))
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--template", choices=ALL_TEMPLATES, help="force one template (default: random)")
+    ap.add_argument("--template", choices=ALL_TEMPLATES + EXTRA_TEMPLATES, help="force one template (default: random)")
     ap.add_argument("--v2", action="store_true", help="version-2 variation and templates (synth/v2.py)")
     args = ap.parse_args()
 

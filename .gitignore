@@ -247,6 +247,7 @@ __pycache__/
 # Generated synthetic data (regenerate: python -m synth.generate --n 2000 --seed 0 --out data/synth)
 data/synth/
 data/synth_v2/
+data/synth_europass/
 data/sft/
 data/sft_mix/
 adapters/

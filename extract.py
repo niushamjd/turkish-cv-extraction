@@ -93,7 +93,7 @@ def _is_table_row_split(left: list[Line], right: list[Line], row_gaps: list[tupl
 
 def _is_label_column(left: list[Line], right: list[Line]) -> bool:
     """True for a Europass-style label column: section names and dates set right-aligned against the
-    gutter, each either on the same baseline as a content line or on a row of its own (a section
+    gutter, each either on the same line (top or baseline) as a content line or on a row of its own (a section
     heading above its content). Such a page is read row by row, not column by column. Sidebars are
     left-aligned and run beside the content, so they do not match."""
     if len(left) < 2 or len(right) < len(left):
@@ -103,7 +103,8 @@ def _is_label_column(left: list[Line], right: list[Line]) -> bool:
         return False
     for a in left:
         beside = [b for b in right if b.y0 < a.y1 - 1 and a.y0 + 1 < b.y1]
-        if beside and not any(abs(a.baseline - b.baseline) < 2.0 for b in beside):
+        # Smaller date labels sit top-aligned with their entry, so their baselines can differ by 2+ pt.
+        if beside and not any(abs(a.baseline - b.baseline) < 2.0 or abs(a.y0 - b.y0) < 2.0 for b in beside):
             return False
     return True
 

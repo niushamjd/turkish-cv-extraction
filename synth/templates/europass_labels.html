@@ -1,0 +1,55 @@
+{% import "_macros.html" as m %}
+{# v2 extra: Europass with a label column (like real CV 4): section names and dates right-aligned in a
+   narrow left column, content on the right; headings sit on a row of their own. Generate with
+   --template europass_labels (not in the random template pool, so earlier v2 data stays the same). #}
+{% macro head(text) %}
+<tr><td style="width:29%;text-align:right;vertical-align:top;padding:8px 8px 2px 0;color:{{ cv.accent }}"><b>{{ text }}</b></td><td style="padding:8px 0 2px 0"></td></tr>
+{% endmacro %}
+{% macro row(label, last=False) %}
+<tr><td style="width:29%;text-align:right;vertical-align:top;padding:3px 8px 0 0;color:#777777;font-size:{{ cv.size - 1.5 }}pt">{{ label }}</td>
+<td style="vertical-align:top;padding:3px 0 0 0">{{ caller() }}</td></tr>
+{% endmacro %}
+<body style="font-family:{{ cv.font }};font-size:{{ cv.size }}pt">
+{% if cv.europass_logo %}<p style="margin:0;text-align:right;color:#004494;font-size:{{ cv.size + 6 }}pt"><b>Europass</b></p>{% endif %}
+<h1 style="font-size:{{ cv.size + 7 }}pt;margin:2px 0 4px 0">{{ cv.name }}</h1>
+{% if cv.location %}<p style="margin:0">Adres: {{ cv.location }}</p>{% endif %}
+<p style="margin:0">E-posta: {{ cv.email }}{% if cv.phone %} | Telefon: {{ cv.phone }}{% endif %}</p>
+{% for l in cv.links %}<p style="margin:0">{{ "LinkedIn" if "linkedin" in l else "Web sitesi" }}: {{ l }}</p>{% endfor %}
+{% if cv.birth %}<p style="margin:0">Doğum tarihi: {{ cv.birth }} | Uyruk: T.C.</p>{% endif %}
+<table style="width:100%">
+{% if cv.headline or cv.summary %}{{ head("HAKKIMDA") }}
+{% call row("") %}{% if cv.headline %}<b>{{ cv.headline }}</b><br/>{% endif %}{{ cv.summary }}{% endcall %}{% endif %}
+{% for sec in cv.order %}
+{% if sec == "work" and cv.work %}{{ head("İŞ DENEYİMİ") }}
+{% for w in cv.work %}
+{% call row(w.dates) %}<b>{{ w.position }}</b><br/>{{ w.company }}{% if w.city %}<br/>Şehir: {{ w.city }} | Ülke: Türkiye{% endif %}
+{% for b in w.bullets %}<br/>{{ b }}{% endfor %}{% endcall %}
+{% endfor %}
+{% endif %}
+{% if sec == "edu" and cv.edu %}{{ head("EĞİTİM VE ÖĞRENİM") }}
+{% for e in cv.edu %}
+{% call row(e.dates) %}{% if e.degree_line %}<b>{{ e.degree_line }}</b><br/>{% endif %}{{ e.school }}
+{% set bits = (["Şehir: " + e.city, "Ülke: Türkiye"] if e.city else []) + ([e.gpa] if e.gpa else []) %}{% if bits %}<br/>{{ bits | join(" | ") }}{% endif %}{% endcall %}
+{% endfor %}
+{% endif %}
+{% endfor %}
+{% if cv.lang_items %}{{ head("DİL BECERİLERİ") }}
+{% for x in cv.lang_items if x.level == "Ana dil" %}{% call row("") %}Ana dil: {{ x.language }}{% endcall %}{% endfor %}
+{% for x in cv.lang_items | rejectattr("level", "equalto", "Ana dil") %}
+{% call row("") %}{% if loop.first %}Diğer diller: {% endif %}<b>{{ x.language }}</b>{% if x.level %}<br/>DİNLEME {{ x.level }} | OKUMA {{ x.level }} | YAZMA {{ x.level }}<br/>SÖZLÜ ANLATIM {{ x.level }} | SÖZLÜ ETKİLEŞİM {{ x.level }}{% endif %}{% endcall %}
+{% endfor %}
+{% if cv.cefr_note %}{% call row("") %}A1 ve A2: Temel kullanıcı; B1 ve B2: Bağımsız kullanıcı; C1 ve C2: Yetkin kullanıcı{% endcall %}{% endif %}
+{% endif %}
+{% if cv.skills %}{{ head("DİJİTAL BECERİLER") }}{% call row("") %}{{ cv.skills | join(" | ") }}{% endcall %}{% endif %}
+{% if cv.projects %}{{ head(cv.h.projects | upper) }}
+{% for p in cv.projects %}{% call row(p.year or "") %}<b>{{ p.name }}</b>{% for b in p.bullets %}<br/>{{ b }}{% endfor %}{% if p.link %}<br/>Bağlantı: {{ p.link }}{% endif %}{% endcall %}{% endfor %}
+{% endif %}
+{% if cv.publications %}{{ head(cv.h.publications | upper) }}
+{% for p in cv.publications %}{% call row(p.year) %}<b>{{ p.head }}</b><br/>{{ p.text }}{% endcall %}{% endfor %}
+{% endif %}
+{% if cv.awards %}{{ head("ONUR VE ÖDÜLLER") }}
+{% for a in cv.awards %}{% call row(a.year) %}<b>{{ a.name }}</b>{% if a.by %}<br/>Veren kurum: {{ a.by }}{% endif %}{% endcall %}{% endfor %}
+{% endif %}
+{% if cv.hobbies %}{{ head("HOBİLER VE İLGİ ALANLARI") }}{% call row("") %}{{ cv.hobbies | join(", ") }}{% endcall %}{% endif %}
+</table>
+</body>

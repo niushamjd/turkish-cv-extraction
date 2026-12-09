@@ -14,12 +14,12 @@ import pymupdf as fitz
 from jinja2 import Environment, FileSystemLoader
 
 from synth import v2 as V2
-from synth.v2 import V2_TEMPLATES
+from synth.v2 import EXTRA_TEMPLATES, V2_TEMPLATES
 from turkish import MONTHS, MONTHS_SHORT, tr_upper
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
 TEMPLATES = ["banner", "classic", "sidebar", "timeline"]  # version 1: fixed, so seed-0 data stays reproducible
-ALL_TEMPLATES = TEMPLATES + V2_TEMPLATES
+ALL_TEMPLATES = TEMPLATES + V2_TEMPLATES  # random pool with --v2
 _env = Environment(loader=FileSystemLoader(TEMPLATE_DIR), autoescape=True, trim_blocks=True, lstrip_blocks=True)
 
 HEADINGS = {

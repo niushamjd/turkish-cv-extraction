@@ -17,6 +17,8 @@ from synth import pools as P
 from turkish import MONTHS, MONTHS_SHORT, tr_upper
 
 V2_TEMPLATES = ["compact", "europass", "sidebar_bottom", "stacked"]
+# Only with --template (kept out of the random pool so the seed-1 v2 data is reproduced exactly).
+EXTRA_TEMPLATES = ["europass_labels"]
 
 PROJECT_NAMES = {
     "software": ["Kelime Tahmin Oyunu", "Masaüstü Simülatörü", "Seyahat Rotası Öneri Uygulaması", "Kütüphane Otomasyonu",
@@ -116,7 +118,7 @@ def augment(profile: dict, rng: random.Random, template: str) -> dict:
                                   "by": uni["school"] if rng.random() < 0.6 else ""})
 
     ext["birth"] = ""
-    if rng.random() < (0.8 if template == "europass" else 0.2):
+    if rng.random() < (0.8 if template.startswith("europass") else 0.2):
         d, m, y = rng.randint(1, 28), rng.randint(1, 12), rng.randint(1975, 2004)
         ext["birth"] = rng.choice([f"{d:02d}/{m:02d}/{y}", f"{d:02d}.{m:02d}.{y}", f"{MONTHS[m - 1]} {y}"])
 
@@ -132,7 +134,7 @@ def augment(profile: dict, rng: random.Random, template: str) -> dict:
             ext["work_dates"][i] = f"{rng.choice(['Yaz', 'Yaz Dönemi', 'YAZ'])} {s[:4]}"
             w["startDate"] = w["endDate"] = s[:4]
 
-    if template == "europass":  # Europass prints CEFR grids; the label keeps the overall level
+    if template.startswith("europass"):  # Europass prints CEFR grids; the label keeps the overall level
         for x in lab["languages"]:
             x["level"] = "Ana dil" if x["language"] == "Türkçe" else rng.choice(CEFR)
         if not any(x["language"] == "Türkçe" for x in lab["languages"]) and rng.random() < 0.7:
