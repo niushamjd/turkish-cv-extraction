@@ -1,0 +1,135 @@
+{
+  "id": "cv_02_00296",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Okan Aktaş",
+        "email": "okanaktas@hotmail.com",
+        "phone": "05445975277",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/okanaktas",
+          "github.com/okanaktas",
+          "okanaktas.com"
+        ]
+      },
+      "skills": [
+        "Looker",
+        "Excel",
+        "A/B Testi",
+        "PyTorch",
+        "R",
+        "Python"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2019",
+          "endDate": "2023",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2015",
+          "endDate": "2019",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "İş Zekası Uzmanı",
+          "startDate": "2026",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            15,
+            16
+          ]
+        },
+        {
+          "company": "Arçelik",
+          "position": "Veri Analisti",
+          "startDate": "2023",
+          "endDate": "2025",
+          "location": "",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Trendyol",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            25,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Okan Aktaş\",\n    \"email\": \"okanaktas@hotmail.com\",\n    \"phone\": \"05445975277\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/okanaktas\",\n      \"github.com/okanaktas\",\n      \"okanaktas.com\"\n    ]\n  },\n  \"skills\": [\n    \"Looker\",\n    \"Excel\",\n    \"A/B Testi\",\n    \"PyTorch\",\n    \"R\",\n    \"Python\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"2023\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2019\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"İş Zekası Uzmanı\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        15,\n        16\n      ]\n    },\n    {\n      \"company\": \"Arçelik\",\n      \"position\": \"Veri Analisti\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"2025\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    },\n    {\n      \"company\": \"Trendyol\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        25,\n        27\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 31.88,
+    "education": 2.47,
+    "work": 3.56,
+    "total": 37.91
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1211,
+        "generated": 189,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1309,
+        "generated": 138,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1256,
+        "generated": 217,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

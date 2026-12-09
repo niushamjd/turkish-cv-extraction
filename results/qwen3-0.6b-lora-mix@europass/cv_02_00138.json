@@ -1,0 +1,114 @@
+{
+  "id": "cv_02_00138",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Berk Işık",
+        "email": "berk_isik@gmail.com",
+        "phone": "0545-861-27-86",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/berkisik"
+        ]
+      },
+      "skills": [
+        "ISO 9001",
+        "ANSYS",
+        "SolidWorks",
+        "PLC",
+        "Kaizen",
+        "AutoCAD",
+        "5S",
+        "Six Sigma",
+        "CATIA"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Çukurova Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Otomotiv Mühendisliği",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Eskişehir Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2019-09",
+          "endDate": "2023-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Aselsan",
+          "position": "Üretim Stajyeri",
+          "startDate": "2026",
+          "endDate": "2026",
+          "location": "",
+          "descriptionLines": [
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Berk Işık\",\n    \"email\": \"berk_isik@gmail.com\",\n    \"phone\": \"0545-861-27-86\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/berkisik\"\n    ]\n  },\n  \"skills\": [\n    \"ISO 9001\",\n    \"ANSYS\",\n    \"SolidWorks\",\n    \"PLC\",\n    \"Kaizen\",\n    \"AutoCAD\",\n    \"5S\",\n    \"Six Sigma\",\n    \"CATIA\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Çukurova Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Otomotiv Mühendisliği\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Eskişehir Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2026\",\n      \"endDate\": \"2026\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        11\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.26,
+    "education": 2.6,
+    "work": 1.66,
+    "total": 7.52
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1159,
+        "generated": 192,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1257,
+        "generated": 144,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1204,
+        "generated": 80,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

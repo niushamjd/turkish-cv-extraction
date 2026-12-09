@@ -331,3 +331,15 @@ A labeled real-CV score is still needed to put a number on this.
   - new unit test (fails without the fix); 58 tests pass.
 - **Effect on real CV 4 (run 2 model):** languages go from wrong ("Almanca C2", "A1 ve A2 → B1") to correct (Türkçe Ana dil, İngilizce C2, Almanca B1). The skills list is cleaner. Education and jobs are unchanged.
 - Our synthetic Europass template is one column, so the generator never produced this label-column layout. A label-column variant would be a useful addition.
+
+### 11d. Label-column Europass in the generator
+
+- New template `europass_labels` (like real CV 4):
+  - section names and dates right-aligned in a narrow left column, content on the right;
+  - headings on a row of their own; dates 1.5 pt smaller than the content.
+  - It is only used with `--template europass_labels`, so the random v2 pool (and the seed-1 data) is unchanged (40/40 regenerated identically).
+- **It found a gap in the 11c fix:** with dates 1 pt smaller and top-aligned, label and content baselines differ by 2.3 pt (2.0 allowed), so generated page 2 scrambled exactly like the real CV. The rule now accepts a match at the top **or** the baseline (new unit test).
+  - Checks: real CVs unchanged (CV 4 as after 11c); 0 of 4,000 v1/v2 synthetic CVs changed; 59 tests pass.
+- About a quarter of the CVs have a date range wrapped over two lines in the narrow column ("Eylül 2004 – Haziran" / "2009"). This is kept as realistic variation; reading order keeps both halves together.
+- 400 CVs (seed 2), 0 ungrounded labels, 0 alignment failures. Split `splits/europass/` (370 train / 15 val / 15 test); frozen test `benchmark/synth_test_europass`.
+- **Run 2 model (never saw this layout) on the 15 test CVs:** overall F1 0.987 (basic 1.000, education 1.000, work 0.967), hallucination 1.7%. With the reading order fixed, the layout reads like the one-column Europass the model was trained on. So most of the real-CV 4 problem was reading order, not the model. The remaining errors are in work entries. The mean time of 74 s per CV is from one or two very slow CVs (median 11 s; all outputs ended normally), probably the machine pausing.

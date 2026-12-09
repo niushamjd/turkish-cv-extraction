@@ -1,0 +1,316 @@
+{
+  "fields": {
+    "basic.currentLocation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 7,
+      "halluc_rate": 0.0
+    },
+    "basic.email": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "basic.headline": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 10,
+      "halluc_rate": 0.0
+    },
+    "basic.links": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "basic.name": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "basic.phone": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "education.#entries": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "education.degree": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "education.endDate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "education.gpa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 22,
+      "halluc_rate": 0.0
+    },
+    "education.location": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 14,
+      "halluc_rate": 0.0
+    },
+    "education.major": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 19,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 11,
+      "halluc_rate": 0.0
+    },
+    "education.school": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "education.startDate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 28,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 2,
+      "halluc_rate": 0.0
+    },
+    "languages.#entries": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 33,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "languages.language": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 33,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "languages.level": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 33,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "skills": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 142,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "work.#entries": {
+      "precision": 1.0,
+      "recall": 0.9824561403508771,
+      "f1": 0.9911504424778761,
+      "tp": 56,
+      "fp": 0,
+      "fn": 1,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "work.company": {
+      "precision": 0.9821428571428571,
+      "recall": 0.9649122807017544,
+      "f1": 0.9734513274336283,
+      "tp": 55,
+      "fp": 1,
+      "fn": 2,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "work.description": {
+      "precision": 0.9743589743589743,
+      "recall": 0.95,
+      "f1": 0.9620253164556962,
+      "tp": 38,
+      "fp": 1,
+      "fn": 2,
+      "halluc": 0,
+      "gold_empty": 17,
+      "halluc_rate": 0.0
+    },
+    "work.endDate": {
+      "precision": 0.9411764705882353,
+      "recall": 0.9411764705882353,
+      "f1": 0.9411764705882353,
+      "tp": 48,
+      "fp": 3,
+      "fn": 3,
+      "halluc": 1,
+      "gold_empty": 6,
+      "halluc_rate": 0.16666666666666666
+    },
+    "work.location": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 31,
+      "fp": 0,
+      "fn": 0,
+      "halluc": 0,
+      "gold_empty": 26,
+      "halluc_rate": 0.0
+    },
+    "work.position": {
+      "precision": 1.0,
+      "recall": 0.9824561403508771,
+      "f1": 0.9911504424778761,
+      "tp": 56,
+      "fp": 0,
+      "fn": 1,
+      "halluc": 0,
+      "gold_empty": 0,
+      "halluc_rate": null
+    },
+    "work.startDate": {
+      "precision": 0.9411764705882353,
+      "recall": 0.9411764705882353,
+      "f1": 0.9411764705882353,
+      "tp": 48,
+      "fp": 3,
+      "fn": 3,
+      "halluc": 1,
+      "gold_empty": 6,
+      "halluc_rate": 0.16666666666666666
+    }
+  },
+  "tasks": {
+    "basic": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "education": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "work": {
+      "precision": 0.971830985915493,
+      "recall": 0.9616724738675958,
+      "f1": 0.9667250437828371
+    }
+  },
+  "overall": {
+    "precision": 0.9889807162534435,
+    "recall": 0.9849108367626886,
+    "f1": 0.9869415807560139
+  },
+  "hallucination_rate": 0.01652892561983471,
+  "description_similarity": 0.9734375,
+  "pointer_exact": 0.9743589743589743,
+  "pointer_iou": 0.9871794871794872,
+  "parse_failure_rate": {
+    "basic": 0.0,
+    "education": 0.0,
+    "work": 0.0
+  },
+  "seconds_per_cv": {
+    "mean": 73.81400000000001,
+    "median": 11.24
+  },
+  "n_cvs": 15,
+  "missing_results": []
+}

@@ -1,0 +1,150 @@
+{
+  "id": "cv_02_00028",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Doğan Arslan",
+        "email": "darslan@gmail.com",
+        "phone": "0 (530) 904 58 33",
+        "currentLocation": "",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "SEM",
+        "SEO",
+        "CRM",
+        "Marka Yönetimi",
+        "Excel",
+        "Hootsuite",
+        "Adobe Photoshop",
+        "Canva",
+        "HubSpot",
+        "Google Analytics"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "C1"
+        },
+        {
+          "language": "Arapça",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "İşletme",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Bursa Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2014-09",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": "Bursa"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mavi",
+          "position": "Pazarlama Müdürü",
+          "startDate": "2026-06",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": [
+            12,
+            14
+          ]
+        },
+        {
+          "company": "Coca-Cola İçecek",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2024-03",
+          "endDate": "2026-04",
+          "location": "Antalya",
+          "descriptionLines": [
+            20,
+            21
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Pazarlama Uzman Yardımcısı",
+          "startDate": "2022-12",
+          "endDate": "2024-03",
+          "location": "İzmir",
+          "descriptionLines": [
+            27,
+            31
+          ]
+        },
+        {
+          "company": "Eti Gıda",
+          "position": "Stajyer",
+          "startDate": "2021-06",
+          "endDate": "2021-07",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            37,
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Doğan Arslan\",\n    \"email\": \"darslan@gmail.com\",\n    \"phone\": \"0 (530) 904 58 33\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"SEM\",\n    \"SEO\",\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"Excel\",\n    \"Hootsuite\",\n    \"Adobe Photoshop\",\n    \"Canva\",\n    \"HubSpot\",\n    \"Google Analytics\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C1\"\n    },\n    {\n      \"language\": \"Arapça\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"İşletme\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Bursa Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Mavi\",\n      \"position\": \"Pazarlama Müdürü\",\n      \"startDate\": \"2026-06\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        12,\n        14\n      ]\n    },\n    {\n      \"company\": \"Coca-Cola İçecek\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2024-03\",\n      \"endDate\": \"2026-04\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        20,\n        21\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Pazarlama Uzman Yardımcısı\",\n      \"startDate\": \"2022-12\",\n      \"endDate\": \"2024-03\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        27,\n        31\n      ]\n    },\n    {\n      \"company\": \"Eti Gıda\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2021-06\",\n      \"endDate\": \"2021-07\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        37,\n        40\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.63,
+    "education": 3.1,
+    "work": 5.45,
+    "total": 12.18
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1541,
+        "generated": 200,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1639,
+        "generated": 159,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1586,
+        "generated": 323,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

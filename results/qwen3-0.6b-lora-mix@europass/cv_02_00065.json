@@ -1,0 +1,140 @@
+{
+  "id": "cv_02_00065",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Merve Doğan",
+        "email": "mervedogan97@gmail.com",
+        "phone": "0 (507) 853 69 90",
+        "currentLocation": "",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/mervedogan",
+          "github.com/mervedogan"
+        ]
+      },
+      "skills": [
+        "Kotlin",
+        "C#",
+        "Go",
+        "RabbitMQ",
+        "Swift",
+        "React",
+        "TypeScript",
+        ".NET Core",
+        "Linux",
+        "CI/CD",
+        "Jira",
+        "Problem Çözme",
+        "Proje Yönetimi"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "C2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Pamukkale Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2019-09",
+          "endDate": "2023-06",
+          "gpa": "",
+          "location": "Denizli"
+        },
+        {
+          "school": "Cumhuriyet Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2015-09",
+          "endDate": "2019-06",
+          "gpa": "",
+          "location": "Gaziantep"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Turkcell Teknoloji",
+          "position": "Takım Lideri",
+          "startDate": "2026-09",
+          "endDate": "present",
+          "location": "İstanbul",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Yazılım Geliştirici",
+          "startDate": "2025-06",
+          "endDate": "2026-08",
+          "location": "Kocaeli",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA Teknoloji",
+          "position": "Backend Developer",
+          "startDate": "2024-01",
+          "endDate": "2025-01",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Papara",
+          "position": "Stajyer Yazılım Geliştirici",
+          "startDate": "2022-07",
+          "endDate": "2022-08",
+          "location": "İzmir",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Merve Doğan\",\n    \"email\": \"mervedogan97@gmail.com\",\n    \"phone\": \"0 (507) 853 69 90\",\n    \"currentLocation\": \"\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/mervedogan\",\n      \"github.com/mervedogan\"\n    ]\n  },\n  \"skills\": [\n    \"Kotlin\",\n    \"C#\",\n    \"Go\",\n    \"RabbitMQ\",\n    \"Swift\",\n    \"React\",\n    \"TypeScript\",\n    \".NET Core\",\n    \"Linux\",\n    \"CI/CD\",\n    \"Jira\",\n    \"Problem Çözme\",\n    \"Proje Yönetimi\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Pamukkale Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2019-09\",\n      \"endDate\": \"2023-06\",\n      \"gpa\": \"\",\n      \"location\": \"Denizli\"\n    },\n    {\n      \"school\": \"Cumhuriyet Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2015-09\",\n      \"endDate\": \"2019-06\",\n      \"gpa\": \"\",\n      \"location\": \"Gaziantep\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Turkcell Teknoloji\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2026-09\",\n      \"endDate\": \"present\",\n      \"location\": \"İstanbul\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Yazılım Geliştirici\",\n      \"startDate\": \"2025-06\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA Teknoloji\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2024-01\",\n      \"endDate\": \"2025-01\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Papara\",\n      \"position\": \"Stajyer Yazılım Geliştirici\",\n      \"startDate\": \"2022-07\",\n      \"endDate\": \"2022-08\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.7,
+    "education": 2.93,
+    "work": 4.61,
+    "total": 11.24
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1266,
+        "generated": 217,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1364,
+        "generated": 160,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1311,
+        "generated": 278,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

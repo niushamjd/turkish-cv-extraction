@@ -1,0 +1,147 @@
+{
+  "id": "cv_02_00053",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Ilgın Yılmaz",
+        "email": "ilginyilmaz@hotmail.com",
+        "phone": "+90 (535) 237 6887",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": []
+      },
+      "skills": [
+        "SolidWorks",
+        "5S",
+        "FMEA",
+        "Minitab",
+        "ANSYS",
+        "Kaizen"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "B1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "PhD",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2017",
+          "endDate": "2021",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "İstanbul Üniversitesi",
+          "degree": "Master",
+          "major": "Makine Mühendisliği",
+          "startDate": "2015",
+          "endDate": "2017",
+          "gpa": "",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Koç Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2011",
+          "endDate": "2015",
+          "gpa": "",
+          "location": "İstanbul"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Baykar",
+          "position": "Kıdemli Proje Mühendisi",
+          "startDate": "2019",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Otokar",
+          "position": "Kalite Mühendisi",
+          "startDate": "",
+          "endDate": "",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Aselsan",
+          "position": "Proses Mühendisi",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Karsan",
+          "position": "Stajyer",
+          "startDate": "2014",
+          "endDate": "2014",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Şişecam",
+          "position": "Üretim Stajyeri",
+          "startDate": "2022",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": []
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Ilgın Yılmaz\",\n    \"email\": \"ilginyilmaz@hotmail.com\",\n    \"phone\": \"+90 (535) 237 6887\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"SolidWorks\",\n    \"5S\",\n    \"FMEA\",\n    \"Minitab\",\n    \"ANSYS\",\n    \"Kaizen\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"B1\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"PhD\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2017\",\n      \"endDate\": \"2021\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"İstanbul Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"2017\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Koç Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2011\",\n      \"endDate\": \"2015\",\n      \"gpa\": \"\",\n      \"location\": \"İstanbul\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Baykar\",\n      \"position\": \"Kıdemli Proje Mühendisi\",\n      \"startDate\": \"2019\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Otokar\",\n      \"position\": \"Kalite Mühendisi\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2014\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Şişecam\",\n      \"position\": \"Üretim Stajyeri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.05,
+    "education": 3.85,
+    "work": 4.75,
+    "total": 11.65
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1413,
+        "generated": 166,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1511,
+        "generated": 217,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1458,
+        "generated": 280,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

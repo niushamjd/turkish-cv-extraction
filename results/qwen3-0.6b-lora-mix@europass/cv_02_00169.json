@@ -1,0 +1,117 @@
+{
+  "id": "cv_02_00169",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Esra Ali Erdoğan",
+        "email": "esra.erdogan88@yahoo.com",
+        "phone": "05413076653",
+        "currentLocation": "",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "linkedin.com/in/esraerdogan",
+          "github.com/esraerdogan"
+        ]
+      },
+      "skills": [
+        "Python",
+        "Node.js",
+        "Java",
+        "REST API",
+        ".NET Core",
+        "AWS",
+        "React",
+        "Docker",
+        "Flutter",
+        "Git",
+        "Kafka",
+        "Go"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Eskişehir Osmangazi Üniversitesi Teknik Bilimler Meslek Yüksekokulu",
+          "degree": "Associate",
+          "major": "Bilgisayar Programcılığı",
+          "startDate": "2011-09",
+          "endDate": "2013-06",
+          "gpa": "",
+          "location": "Eskişehir"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Insider",
+          "position": "Senior Backend Developer",
+          "startDate": "2017-05",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Yemeksepeti",
+          "position": "Backend Developer",
+          "startDate": "2013-10",
+          "endDate": "2017-05",
+          "location": "Bursa",
+          "descriptionLines": [
+            19,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Esra Ali Erdoğan\",\n    \"email\": \"esra.erdogan88@yahoo.com\",\n    \"phone\": \"05413076653\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"linkedin.com/in/esraerdogan\",\n      \"github.com/esraerdogan\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"Node.js\",\n    \"Java\",\n    \"REST API\",\n    \".NET Core\",\n    \"AWS\",\n    \"React\",\n    \"Docker\",\n    \"Flutter\",\n    \"Git\",\n    \"Kafka\",\n    \"Go\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Eskişehir Osmangazi Üniversitesi Teknik Bilimler Meslek Yüksekokulu\",\n      \"degree\": \"Associate\",\n      \"major\": \"Bilgisayar Programcılığı\",\n      \"startDate\": \"2011-09\",\n      \"endDate\": \"2013-06\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Insider\",\n      \"position\": \"Senior Backend Developer\",\n      \"startDate\": \"2017-05\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Yemeksepeti\",\n      \"position\": \"Backend Developer\",\n      \"startDate\": \"2013-10\",\n      \"endDate\": \"2017-05\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        19,\n        22\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.45,
+    "education": 1.98,
+    "work": 2.58,
+    "total": 8.01
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1158,
+        "generated": 207,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1256,
+        "generated": 100,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1203,
+        "generated": 144,
+        "peak_memory_gb": 2.75,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

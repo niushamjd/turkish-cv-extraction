@@ -1,0 +1,146 @@
+{
+  "id": "cv_02_00346",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Melis Su Şahin",
+        "email": "melis.sahin@outlook.com",
+        "phone": "0535 485 79 10",
+        "currentLocation": "Adana",
+        "headline": "Mali Müşavir",
+        "links": [
+          "linkedin.com/in/melissahin"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "Finansal Modelleme",
+        "Netsis",
+        "UFRS",
+        "Power BI",
+        "SQL"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Ana dil"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Master",
+          "major": "Muhasebe ve Denetim",
+          "startDate": "2014-09",
+          "endDate": "2016-06",
+          "gpa": "3,71/4,00",
+          "location": ""
+        },
+        {
+          "school": "Gazi Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Uluslararası Ticaret ve Finansman",
+          "startDate": "2010-09",
+          "endDate": "2014-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Atatürk Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2006-09",
+          "endDate": "2010-06",
+          "gpa": "94/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "PwC Türkiye",
+          "position": "Bütçe ve Raporlama Müdürü",
+          "startDate": "2021-08",
+          "endDate": "present",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Garanti BBVA",
+          "position": "Kıdemli Denetçi",
+          "startDate": "2018-02",
+          "endDate": "2021-06",
+          "location": "Antalya",
+          "descriptionLines": [
+            36,
+            37
+          ]
+        },
+        {
+          "company": "İş Bankası",
+          "position": "Denetçi Yardımcısı",
+          "startDate": "2015-01",
+          "endDate": "2017-12",
+          "location": "İzmir",
+          "descriptionLines": [
+            43,
+            45
+          ]
+        },
+        {
+          "company": "Sabancı Holding",
+          "position": "Stajyer",
+          "startDate": "",
+          "endDate": "",
+          "location": "Bursa",
+          "descriptionLines": [
+            50,
+            52
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Melis Su Şahin\",\n    \"email\": \"melis.sahin@outlook.com\",\n    \"phone\": \"0535 485 79 10\",\n    \"currentLocation\": \"Adana\",\n    \"headline\": \"Mali Müşavir\",\n    \"links\": [\n      \"linkedin.com/in/melissahin\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Finansal Modelleme\",\n    \"Netsis\",\n    \"UFRS\",\n    \"Power BI\",\n    \"SQL\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Ana dil\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Muhasebe ve Denetim\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2016-06\",\n      \"gpa\": \"3,71/4,00\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Gazi Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Uluslararası Ticaret ve Finansman\",\n      \"startDate\": \"2010-09\",\n      \"endDate\": \"2014-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Atatürk Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2006-09\",\n      \"endDate\": \"2010-06\",\n      \"gpa\": \"94/100\",\n      \"location\": \"\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"PwC Türkiye\",\n      \"position\": \"Bütçe ve Raporlama Müdürü\",\n      \"startDate\": \"2021-08\",\n      \"endDate\": \"present\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Garanti BBVA\",\n      \"position\": \"Kıdemli Denetçi\",\n      \"startDate\": \"2018-02\",\n      \"endDate\": \"2021-06\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        36,\n        37\n      ]\n    },\n    {\n      \"company\": \"İş Bankası\",\n      \"position\": \"Denetçi Yardımcısı\",\n      \"startDate\": \"2015-01\",\n      \"endDate\": \"2017-12\",\n      \"location\": \"İzmir\",\n      \"descriptionLines\": [\n        43,\n        45\n      ]\n    },\n    {\n      \"company\": \"Sabancı Holding\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"\",\n      \"endDate\": \"\",\n      \"location\": \"Bursa\",\n      \"descriptionLines\": [\n        50,\n        52\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.02,
+    "education": 4.06,
+    "work": 4.82,
+    "total": 11.9
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1511,
+        "generated": 166,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1609,
+        "generated": 236,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1556,
+        "generated": 294,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}

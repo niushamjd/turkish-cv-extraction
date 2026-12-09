@@ -1,0 +1,162 @@
+{
+  "id": "cv_02_00305",
+  "method": "qwen3-0.6b-lora-mix@europass",
+  "model": "Qwen/Qwen3-0.6B",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Merve Yıldız",
+        "email": "merveyildiz@gmail.com",
+        "phone": "+90 544 504 39 61",
+        "currentLocation": "",
+        "headline": "Veri Mühendisi",
+        "links": [
+          "www.linkedin.com/in/merveyildiz"
+        ]
+      },
+      "skills": [
+        "R",
+        "PyTorch",
+        "BigQuery",
+        "Python",
+        "scikit-learn",
+        "Pandas",
+        "Power BI",
+        "Looker",
+        "Excel",
+        "NumPy",
+        "TensorFlow",
+        "Airflow"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "A2"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Uludağ Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Endüstri Mühendisliği",
+          "startDate": "2005-09",
+          "endDate": "2009-06",
+          "gpa": "",
+          "location": "Bursa"
+        },
+        {
+          "school": "Ankara Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2001-09",
+          "endDate": "2005-06",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Vodafone Türkiye",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2021-01",
+          "endDate": "2023-10",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            14,
+            16
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2018-08",
+          "endDate": "2020-11",
+          "location": "Antalya",
+          "descriptionLines": [
+            21,
+            25
+          ]
+        },
+        {
+          "company": "LC Waikiki",
+          "position": "Makine Öğrenmesi Mühendisi",
+          "startDate": "2015-02",
+          "endDate": "2018-05",
+          "location": "Ankara",
+          "descriptionLines": []
+        },
+        {
+          "company": "Migros",
+          "position": "Veri Bilimi Takım Lideri",
+          "startDate": "2013-02",
+          "endDate": "2015-01",
+          "location": "Antalya",
+          "descriptionLines": []
+        },
+        {
+          "company": "Turkcell",
+          "position": "Veri Mühendisi",
+          "startDate": "2009-10",
+          "endDate": "2012-10",
+          "location": "Antalya",
+          "descriptionLines": [
+            38,
+            39
+          ]
+        },
+        {
+          "company": "Turkcell",
+          "position": "Veri Bilimi Stajyeri",
+          "startDate": "2008-06",
+          "endDate": "2008-08",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            44,
+            46
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "{\n  \"basicInfo\": {\n    \"name\": \"Merve Yıldız\",\n    \"email\": \"merveyildiz@gmail.com\",\n    \"phone\": \"+90 544 504 39 61\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Veri Mühendisi\",\n    \"links\": [\n      \"www.linkedin.com/in/merveyildiz\"\n    ]\n  },\n  \"skills\": [\n    \"R\",\n    \"PyTorch\",\n    \"BigQuery\",\n    \"Python\",\n    \"scikit-learn\",\n    \"Pandas\",\n    \"Power BI\",\n    \"Looker\",\n    \"Excel\",\n    \"NumPy\",\n    \"TensorFlow\",\n    \"Airflow\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"A2\"\n    }\n  ]\n}",
+    "education": "{\n  \"education\": [\n    {\n      \"school\": \"Uludağ Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Endüstri Mühendisliği\",\n      \"startDate\": \"2005-09\",\n      \"endDate\": \"2009-06\",\n      \"gpa\": \"\",\n      \"location\": \"Bursa\"\n    },\n    {\n      \"school\": \"Ankara Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2001-09\",\n      \"endDate\": \"2005-06\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}",
+    "work": "{\n  \"workExperience\": [\n    {\n      \"company\": \"Vodafone Türkiye\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2023-10\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        14,\n        16\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2018-08\",\n      \"endDate\": \"2020-11\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        21,\n        25\n      ]\n    },\n    {\n      \"company\": \"LC Waikiki\",\n      \"position\": \"Makine Öğrenmesi Mühendisi\",\n      \"startDate\": \"2015-02\",\n      \"endDate\": \"2018-05\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Migros\",\n      \"position\": \"Veri Bilimi Takım Lideri\",\n      \"startDate\": \"2013-02\",\n      \"endDate\": \"2015-01\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Veri Mühendisi\",\n      \"startDate\": \"2009-10\",\n      \"endDate\": \"2012-10\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [\n        38,\n        39\n      ]\n    },\n    {\n      \"company\": \"Turkcell\",\n      \"position\": \"Veri Bilimi Stajyeri\",\n      \"startDate\": \"2008-06\",\n      \"endDate\": \"2008-08\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [\n        44,\n        46\n      ]\n    }\n  ]\n}"
+  },
+  "seconds": {
+    "basic": 3.34,
+    "education": 2.92,
+    "work": 7.55,
+    "total": 13.809999999999999
+  },
+  "meta": {
+    "adapter": "adapters/qwen3-0.6b-cv-mix",
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 2048,
+    "tokens": {
+      "basic": {
+        "prompt": 1561,
+        "generated": 190,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1659,
+        "generated": 156,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1606,
+        "generated": 481,
+        "peak_memory_gb": 2.76,
+        "finish_reason": "stop"
+      }
+    }
+  }
+}
