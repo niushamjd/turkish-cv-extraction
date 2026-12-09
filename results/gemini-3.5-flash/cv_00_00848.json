@@ -1,0 +1,131 @@
+{
+  "id": "cv_00_00848",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Gökhan Nur Şimşek",
+        "email": "gokhan_simsek@gmail.com",
+        "phone": "0544 550 98 70",
+        "currentLocation": "İstanbul",
+        "headline": "",
+        "links": [
+          "linkedin.com/in/gokhansimsek"
+        ]
+      },
+      "skills": [
+        "FMEA",
+        "SAP PP",
+        "Minitab",
+        "CATIA",
+        "ANSYS",
+        "AutoCAD",
+        "ISO 9001",
+        "GD&T",
+        "Lean Manufacturing"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "İleri"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Bilkent Üniversitesi",
+          "degree": "Master",
+          "major": "Makine Mühendisliği",
+          "startDate": "2022-09",
+          "endDate": "2024-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Ege Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Otomotiv Mühendisliği",
+          "startDate": "2017-09",
+          "endDate": "2022-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Cumhuriyet Anadolu Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2014-09",
+          "endDate": "2018-06",
+          "gpa": "",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Ford Otosan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2025-03",
+          "endDate": "present",
+          "location": "Ankara",
+          "descriptionLines": [
+            6,
+            10
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Proses Mühendisi",
+          "startDate": "2023-01",
+          "endDate": "2024-09",
+          "location": "Antalya",
+          "descriptionLines": [
+            14,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Gökhan Nur Şimşek\",\n    \"email\": \"gokhan_simsek@gmail.com\",\n    \"phone\": \"0544 550 98 70\",\n    \"currentLocation\": \"İstanbul\",\n    \"headline\": \"\",\n    \"links\": [\n      \"linkedin.com/in/gokhansimsek\"\n    ]\n  },\n  \"skills\": [\n    \"FMEA\",\n    \"SAP PP\",\n    \"Minitab\",\n    \"CATIA\",\n    \"ANSYS\",\n    \"AutoCAD\",\n    \"ISO 9001\",\n    \"GD&T\",\n    \"Lean Manufacturing\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"İleri\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Bilkent Üniversitesi\",\n      \"degree\": \"Master\",\n      \"major\": \"Makine Mühendisliği\",\n      \"startDate\": \"2022-09\",\n      \"endDate\": \"2024-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Ege Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Otomotiv Mühendisliği\",\n      \"startDate\": \"2017-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Cumhuriyet Anadolu Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2014-09\",\n      \"endDate\": \"2018-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Ford Otosan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2025-03\",\n      \"endDate\": \"present\",\n      \"location\": \"Ankara\",\n      \"descriptionLines\": [6, 10]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Proses Mühendisi\",\n      \"startDate\": \"2023-01\",\n      \"endDate\": \"2024-09\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [14, 16]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 6.34,
+    "education": 5.1,
+    "work": 5.05,
+    "total": 16.49
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 997,
+        "generated": 213,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1076,
+        "generated": 249,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1022,
+        "generated": 170,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
