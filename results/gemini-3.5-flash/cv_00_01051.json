@@ -1,0 +1,161 @@
+{
+  "id": "cv_00_01051",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "DERYA AYDIN",
+        "email": "derya_aydin@gmail.com",
+        "phone": "+905352782899",
+        "currentLocation": "Ankara",
+        "headline": "Full Stack Geliştirici",
+        "links": [
+          "https://github.com/ deryaaydin"
+        ]
+      },
+      "skills": [
+        "C#",
+        "Swift",
+        "Go",
+        "CI/CD"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "C1"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Anadolu Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Bilimleri",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "",
+          "location": "Eskişehir"
+        },
+        {
+          "school": "Denizli Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2006",
+          "endDate": "2010",
+          "gpa": "",
+          "location": "Denizli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Hepsiburada",
+          "position": "Yazılım Mimarı",
+          "startDate": "2023",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            24,
+            26
+          ]
+        },
+        {
+          "company": "Aselsan",
+          "position": "Takım Lideri",
+          "startDate": "2022",
+          "endDate": "2023",
+          "location": "",
+          "descriptionLines": [
+            30,
+            35
+          ]
+        },
+        {
+          "company": "Getir",
+          "position": "Yazılım Mimarı",
+          "startDate": "2018",
+          "endDate": "2022",
+          "location": "",
+          "descriptionLines": [
+            39,
+            40
+          ]
+        },
+        {
+          "company": "Logo Yazılım",
+          "position": "Frontend Geliştirici",
+          "startDate": "2014",
+          "endDate": "2018",
+          "location": "",
+          "descriptionLines": [
+            44,
+            46
+          ]
+        },
+        {
+          "company": "Kafein Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": [
+            50,
+            53
+          ]
+        },
+        {
+          "company": "Havelsan",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": [
+            57,
+            58
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"DERYA AYDIN\",\n    \"email\": \"derya_aydin@gmail.com\",\n    \"phone\": \"+905352782899\",\n    \"currentLocation\": \"Ankara\",\n    \"headline\": \"Full Stack Geliştirici\",\n    \"links\": [\n      \"https://github.com/ deryaaydin\"\n    ]\n  },\n  \"skills\": [\n    \"C#\",\n    \"Swift\",\n    \"Go\",\n    \"CI/CD\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"C1\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Anadolu Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Bilimleri\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"\",\n      \"location\": \"Eskişehir\"\n    },\n    {\n      \"school\": \"Denizli Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2006\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"Denizli\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Hepsiburada\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2023\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        24,\n        26\n      ]\n    },\n    {\n      \"company\": \"Aselsan\",\n      \"position\": \"Takım Lideri\",\n      \"startDate\": \"2022\",\n      \"endDate\": \"2023\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        30,\n        35\n      ]\n    },\n    {\n      \"company\": \"Getir\",\n      \"position\": \"Yazılım Mimarı\",\n      \"startDate\": \"2018\",\n      \"endDate\": \"2022\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        39,\n        40\n      ]\n    },\n    {\n      \"company\": \"Logo Yazılım\",\n      \"position\": \"Frontend Geliştirici\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2018\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        44,\n        46\n      ]\n    },\n    {\n      \"company\": \"Kafein Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        50,\n        53\n      ]\n    },\n    {\n      \"company\": \"Havelsan\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        57,\n        58\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 2.71,
+    "education": 127.84,
+    "work": 2.67,
+    "total": 133.22
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1321,
+        "generated": 178,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1400,
+        "generated": 164,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1346,
+        "generated": 470,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
