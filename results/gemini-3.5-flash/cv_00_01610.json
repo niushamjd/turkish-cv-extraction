@@ -1,0 +1,130 @@
+{
+  "id": "cv_00_01610",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "Hüseyin Bozkurt",
+        "email": "huseyinbozkurt81@hotmail.com",
+        "phone": "+90 542 575 5986",
+        "currentLocation": "İzmir",
+        "headline": "",
+        "links": [
+          "github.com/huseyinbozkurt"
+        ]
+      },
+      "skills": [
+        "Python",
+        "TypeScript",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Kotlin",
+        "Spring Boot",
+        "REST API",
+        "SQL",
+        "Kafka",
+        "AWS",
+        "Node.js",
+        "Proje Yönetimi",
+        "Etkili İletişim"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "İzmir Yüksek Teknoloji Enstitüsü",
+          "degree": "Bachelor",
+          "major": "Bilgisayar Mühendisliği",
+          "startDate": "2021-09",
+          "endDate": "2026-06",
+          "gpa": "",
+          "location": ""
+        },
+        {
+          "school": "Denizli Fen Lisesi",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "2018-09",
+          "endDate": "2022-06",
+          "gpa": "82/100",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Mobven",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2024-06",
+          "endDate": "2024-07",
+          "location": "Antalya",
+          "descriptionLines": [
+            6,
+            9
+          ]
+        },
+        {
+          "company": "Akbank Teknoloji",
+          "position": "Yazılım Stajyeri",
+          "startDate": "2025-07",
+          "endDate": "2025-09",
+          "location": "Kocaeli",
+          "descriptionLines": [
+            13,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"Hüseyin Bozkurt\",\n    \"email\": \"huseyinbozkurt81@hotmail.com\",\n    \"phone\": \"+90 542 575 5986\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"\",\n    \"links\": [\n      \"github.com/huseyinbozkurt\"\n    ]\n  },\n  \"skills\": [\n    \"Python\",\n    \"TypeScript\",\n    \"PostgreSQL\",\n    \"RabbitMQ\",\n    \"Kotlin\",\n    \"Spring Boot\",\n    \"REST API\",\n    \"SQL\",\n    \"Kafka\",\n    \"AWS\",\n    \"Node.js\",\n    \"Proje Yönetimi\",\n    \"Etkili İletişim\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"İzmir Yüksek Teknoloji Enstitüsü\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Bilgisayar Mühendisliği\",\n      \"startDate\": \"2021-09\",\n      \"endDate\": \"2026-06\",\n      \"gpa\": \"\",\n      \"location\": \"\"\n    },\n    {\n      \"school\": \"Denizli Fen Lisesi\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"2018-09\",\n      \"endDate\": \"2022-06\",\n      \"gpa\": \"82/100\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Mobven\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2024-06\",\n      \"endDate\": \"2024-07\",\n      \"location\": \"Antalya\",\n      \"descriptionLines\": [6, 9]\n    },\n    {\n      \"company\": \"Akbank Teknoloji\",\n      \"position\": \"Yazılım Stajyeri\",\n      \"startDate\": \"2025-07\",\n      \"endDate\": \"2025-09\",\n      \"location\": \"Kocaeli\",\n      \"descriptionLines\": [13, 17]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 1.44,
+    "education": 1.71,
+    "work": 3.39,
+    "total": 6.54
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 1050,
+        "generated": 260,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 1129,
+        "generated": 186,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 1075,
+        "generated": 178,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}

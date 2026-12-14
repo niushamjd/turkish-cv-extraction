@@ -1,0 +1,137 @@
+{
+  "id": "cv_00_01837",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ZEYNEP ÖZKAN",
+        "email": "zeynep.ozkan25@gmail.com",
+        "phone": "+90 530 976 38 48",
+        "currentLocation": "",
+        "headline": "Sosyal Medya Uzmanı",
+        "links": []
+      },
+      "skills": [
+        "CRM",
+        "Marka Yönetimi",
+        "E-posta Pazarlaması",
+        "İçerik Pazarlaması",
+        "Adobe Photoshop",
+        "Canva",
+        "Hootsuite"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Orta"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Marmara Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Reklamcılık",
+          "startDate": "2010",
+          "endDate": "2014",
+          "gpa": "2.31",
+          "location": "İstanbul"
+        },
+        {
+          "school": "Cumhuriyet Koleji",
+          "degree": "HighSchool",
+          "major": "",
+          "startDate": "",
+          "endDate": "2010",
+          "gpa": "",
+          "location": "Kocaeli"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Boyner",
+          "position": "Sosyal Medya Uzmanı",
+          "startDate": "2015",
+          "endDate": "present",
+          "location": "",
+          "descriptionLines": [
+            9,
+            9
+          ]
+        },
+        {
+          "company": "Hürriyet",
+          "position": "İçerik Editörü",
+          "startDate": "2014",
+          "endDate": "2015",
+          "location": "",
+          "descriptionLines": []
+        },
+        {
+          "company": "Procter & Gamble",
+          "position": "Stajyer",
+          "startDate": "2012",
+          "endDate": "2012",
+          "location": "",
+          "descriptionLines": [
+            12,
+            13
+          ]
+        },
+        {
+          "company": "Ülker",
+          "position": "Stajyer",
+          "startDate": "2013",
+          "endDate": "2013",
+          "location": "",
+          "descriptionLines": [
+            15,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"ZEYNEP ÖZKAN\",\n    \"email\": \"zeynep.ozkan25@gmail.com\",\n    \"phone\": \"+90 530 976 38 48\",\n    \"currentLocation\": \"\",\n    \"headline\": \"Sosyal Medya Uzmanı\",\n    \"links\": []\n  },\n  \"skills\": [\n    \"CRM\",\n    \"Marka Yönetimi\",\n    \"E-posta Pazarlaması\",\n    \"İçerik Pazarlaması\",\n    \"Adobe Photoshop\",\n    \"Canva\",\n    \"Hootsuite\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Orta\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Marmara Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Reklamcılık\",\n      \"startDate\": \"2010\",\n      \"endDate\": \"2014\",\n      \"gpa\": \"2.31\",\n      \"location\": \"İstanbul\"\n    },\n    {\n      \"school\": \"Cumhuriyet Koleji\",\n      \"degree\": \"HighSchool\",\n      \"major\": \"\",\n      \"startDate\": \"\",\n      \"endDate\": \"2010\",\n      \"gpa\": \"\",\n      \"location\": \"Kocaeli\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Boyner\",\n      \"position\": \"Sosyal Medya Uzmanı\",\n      \"startDate\": \"2015\",\n      \"endDate\": \"present\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        9,\n        9\n      ]\n    },\n    {\n      \"company\": \"Hürriyet\",\n      \"position\": \"İçerik Editörü\",\n      \"startDate\": \"2014\",\n      \"endDate\": \"2015\",\n      \"location\": \"\",\n      \"descriptionLines\": []\n    },\n    {\n      \"company\": \"Procter & Gamble\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2012\",\n      \"endDate\": \"2012\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        12,\n        13\n      ]\n    },\n    {\n      \"company\": \"Ülker\",\n      \"position\": \"Stajyer\",\n      \"startDate\": \"2013\",\n      \"endDate\": \"2013\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        15,\n        15\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 17.82,
+    "education": 71.18,
+    "work": 112.51,
+    "total": 201.51000000000002
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 915,
+        "generated": 198,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 994,
+        "generated": 162,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 940,
+        "generated": 300,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}

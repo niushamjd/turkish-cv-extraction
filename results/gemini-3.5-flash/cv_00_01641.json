@@ -1,0 +1,122 @@
+{
+  "id": "cv_00_01641",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ÇAĞLA KAYA",
+        "email": "ckaya@gmail.com",
+        "phone": "",
+        "currentLocation": "İzmir",
+        "headline": "Kalite Mühendisi",
+        "links": [
+          "https://linkedin.com/in/caglakaya"
+        ]
+      },
+      "skills": [
+        "ISO 9001",
+        "SAP PP",
+        "Minitab",
+        "Kaizen",
+        "Six Sigma",
+        "CATIA",
+        "Lean Manufacturing",
+        "MATLAB",
+        "FMEA",
+        "SolidWorks",
+        "AutoCAD",
+        "Jira",
+        "Microsoft Office",
+        "Liderlik"
+      ],
+      "languages": [
+        {
+          "language": "Türkçe",
+          "level": "Anadil"
+        },
+        {
+          "language": "İngilizce",
+          "level": "Upper-Intermediate"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "Akdeniz Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Mekatronik Mühendisliği",
+          "startDate": "2016-09",
+          "endDate": "2020-06",
+          "gpa": "2.42",
+          "location": ""
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "Roketsan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2022-08",
+          "endDate": "2026-07",
+          "location": "",
+          "descriptionLines": [
+            7,
+            8
+          ]
+        },
+        {
+          "company": "Karsan",
+          "position": "Ar-Ge Mühendisi",
+          "startDate": "2021-01",
+          "endDate": "2022-05",
+          "location": "",
+          "descriptionLines": [
+            10,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"ÇAĞLA KAYA\",\n    \"email\": \"ckaya@gmail.com\",\n    \"phone\": \"\",\n    \"currentLocation\": \"İzmir\",\n    \"headline\": \"Kalite Mühendisi\",\n    \"links\": [\n      \"https://linkedin.com/in/caglakaya\"\n    ]\n  },\n  \"skills\": [\n    \"ISO 9001\",\n    \"SAP PP\",\n    \"Minitab\",\n    \"Kaizen\",\n    \"Six Sigma\",\n    \"CATIA\",\n    \"Lean Manufacturing\",\n    \"MATLAB\",\n    \"FMEA\",\n    \"SolidWorks\",\n    \"AutoCAD\",\n    \"Jira\",\n    \"Microsoft Office\",\n    \"Liderlik\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"Türkçe\",\n      \"level\": \"Anadil\"\n    },\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Upper-Intermediate\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"Akdeniz Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Mekatronik Mühendisliği\",\n      \"startDate\": \"2016-09\",\n      \"endDate\": \"2020-06\",\n      \"gpa\": \"2.42\",\n      \"location\": \"\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"Roketsan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2022-08\",\n      \"endDate\": \"2026-07\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        7,\n        8\n      ]\n    },\n    {\n      \"company\": \"Karsan\",\n      \"position\": \"Ar-Ge Mühendisi\",\n      \"startDate\": \"2021-01\",\n      \"endDate\": \"2022-05\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        14\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 451.89,
+    "education": 34.09,
+    "work": 160.17,
+    "total": 646.15
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 835,
+        "generated": 255,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 914,
+        "generated": 102,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 860,
+        "generated": 180,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}

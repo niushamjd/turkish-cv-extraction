@@ -1,0 +1,105 @@
+{
+  "id": "cv_00_01637",
+  "method": "gemini-3.5-flash",
+  "model": "models/gemini-3.5-flash",
+  "prediction": {
+    "basic": {
+      "basicInfo": {
+        "name": "ELİF YILDIZ",
+        "email": "elif_yildiz@hotmail.com",
+        "phone": "+905074555944",
+        "currentLocation": "Ankara, Türkiye",
+        "headline": "İnsan Kaynakları Uzmanı",
+        "links": [
+          "linkedin.com/in/elifyildiz"
+        ]
+      },
+      "skills": [
+        "Excel",
+        "Performans Yönetimi",
+        "Workday",
+        "İşe Alım",
+        "Mülakat Teknikleri",
+        "LinkedIn Recruiter",
+        "SAP HR",
+        "Yetkinlik Bazlı Mülakat",
+        "İş Hukuku",
+        "Proje Yönetimi",
+        "Microsoft Office",
+        "Jira"
+      ],
+      "languages": [
+        {
+          "language": "İngilizce",
+          "level": "Çok İyi"
+        }
+      ]
+    },
+    "education": {
+      "education": [
+        {
+          "school": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+          "degree": "Bachelor",
+          "major": "Psikoloji",
+          "startDate": "2023-09",
+          "endDate": "present",
+          "gpa": "",
+          "location": "Ankara"
+        }
+      ]
+    },
+    "work": {
+      "workExperience": [
+        {
+          "company": "BİM",
+          "position": "İnsan Kaynakları Stajyeri",
+          "startDate": "2026-06",
+          "endDate": "2026-08",
+          "location": "",
+          "descriptionLines": [
+            10,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "basic": "```json\n{\n  \"basicInfo\": {\n    \"name\": \"ELİF YILDIZ\",\n    \"email\": \"elif_yildiz@hotmail.com\",\n    \"phone\": \"+905074555944\",\n    \"currentLocation\": \"Ankara, Türkiye\",\n    \"headline\": \"İnsan Kaynakları Uzmanı\",\n    \"links\": [\n      \"linkedin.com/in/elifyildiz\"\n    ]\n  },\n  \"skills\": [\n    \"Excel\",\n    \"Performans Yönetimi\",\n    \"Workday\",\n    \"İşe Alım\",\n    \"Mülakat Teknikleri\",\n    \"LinkedIn Recruiter\",\n    \"SAP HR\",\n    \"Yetkinlik Bazlı Mülakat\",\n    \"İş Hukuku\",\n    \"Proje Yönetimi\",\n    \"Microsoft Office\",\n    \"Jira\"\n  ],\n  \"languages\": [\n    {\n      \"language\": \"İngilizce\",\n      \"level\": \"Çok İyi\"\n    }\n  ]\n}\n```",
+    "education": "```json\n{\n  \"education\": [\n    {\n      \"school\": \"TOBB Ekonomi ve Teknoloji Üniversitesi\",\n      \"degree\": \"Bachelor\",\n      \"major\": \"Psikoloji\",\n      \"startDate\": \"2023-09\",\n      \"endDate\": \"present\",\n      \"gpa\": \"\",\n      \"location\": \"Ankara\"\n    }\n  ]\n}\n```",
+    "work": "```json\n{\n  \"workExperience\": [\n    {\n      \"company\": \"BİM\",\n      \"position\": \"İnsan Kaynakları Stajyeri\",\n      \"startDate\": \"2026-06\",\n      \"endDate\": \"2026-08\",\n      \"location\": \"\",\n      \"descriptionLines\": [\n        10,\n        10\n      ]\n    }\n  ]\n}\n```"
+  },
+  "seconds": {
+    "basic": 20.7,
+    "education": 490.71,
+    "work": 350.42,
+    "total": 861.83
+  },
+  "meta": {
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "max_tokens": 4096,
+    "tokens": {
+      "basic": {
+        "prompt": 770,
+        "generated": 250,
+        "finish_reason": "stop"
+      },
+      "education": {
+        "prompt": 849,
+        "generated": 94,
+        "finish_reason": "stop"
+      },
+      "work": {
+        "prompt": 795,
+        "generated": 101,
+        "finish_reason": "stop"
+      }
+    },
+    "rate_limit_wait_s": {
+      "basic": 0.0,
+      "education": 0.0,
+      "work": 0.0
+    }
+  }
+}
